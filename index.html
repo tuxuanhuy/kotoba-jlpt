@@ -29,6 +29,11 @@
           <span class="brand-name">kotoba<span class="brand-period">.</span></span>
         </a>
         <div class="topbar-note"><span class="status-dot"></span> Từ vựng JLPT N5–N1</div>
+        <div class="language-toggle" role="group" aria-label="Ngôn ngữ câu ví dụ">
+          <button id="language-vi" class="language-option" type="button" aria-label="Hiển thị câu ví dụ bằng tiếng Việt" aria-pressed="false">VI</button>
+          <span class="language-divider" aria-hidden="true">|</span>
+          <button id="language-en" class="language-option" type="button" aria-label="Hiển thị câu ví dụ bằng tiếng Anh" aria-pressed="true">EN</button>
+        </div>
         <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Bật giao diện tối" aria-pressed="false">
           <svg class="theme-icon theme-icon-dark" aria-hidden="true" viewBox="0 0 24 24" fill="none">
             <path d="M20.2 15.3A8.3 8.3 0 0 1 8.7 3.8 8.5 8.5 0 1 0 20.2 15.3Z"></path>
@@ -65,6 +70,7 @@
               </div>
               <span id="word-count" class="word-count" aria-live="polite"></span>
             </div>
+            <p id="language-status" class="language-status" role="status" aria-live="polite" hidden></p>
 
             <label class="search-box" for="search-input">
               <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">

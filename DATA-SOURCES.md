@@ -31,6 +31,10 @@ The EDRDG files (JMdict, KANJIDIC2) are the property of the Electronic Dictionar
 Development Group, and are used in conformance with the Group's
 [licence](https://www.edrdg.org/edrdg/licence.html).
 
+Vietnamese example translations in Kotoba's `vi` fields are original translations by Kotoba
+contributors. They are distributed with this derived dataset under CC BY-SA 4.0. English
+translations remain attributed to the Tatoeba source records.
+
 Example sentences from [Tatoeba](https://tatoeba.org) are licensed
 [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). Each carries its Tatoeba
 sentence ID (`tatoeba_id`), which links to the sentence and its contributors at

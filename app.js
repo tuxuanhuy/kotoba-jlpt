@@ -20,8 +20,28 @@ const elements = {
   retry: document.querySelector("#retry-button"),
   themeToggle: document.querySelector("#theme-toggle"),
   backToTop: document.querySelector("#back-to-top"),
+  languageVi: document.querySelector("#language-vi"),
+  languageEn: document.querySelector("#language-en"),
+  languageStatus: document.querySelector("#language-status"),
 };
-const state = { level: "N5", words: [], query: "", page: 1, requestId: 0 };
+function readSavedLanguage() {
+  try {
+    return localStorage.getItem("kotoba-language") === "vi" ? "vi" : "en";
+  } catch (error) {
+    console.warn("Không thể đọc tùy chọn ngôn ngữ đã lưu.", error);
+    return "en";
+  }
+}
+
+const state = {
+  level: "N5",
+  words: [],
+  query: "",
+  page: 1,
+  requestId: 0,
+  language: readSavedLanguage(),
+  vietnameseAvailable: false,
+};
 const themeQuery = window.matchMedia("(prefers-color-scheme: dark)");
 
 function currentTheme() {
@@ -73,6 +93,36 @@ elements.backToTop.addEventListener("click", () => {
 });
 updateBackToTop();
 
+function renderLanguageControls() {
+  const examples = state.words.flatMap((word) => word.examples ?? []);
+  const translatedCount = examples.filter((example) => typeof example.vi === "string" && example.vi.trim()).length;
+  state.vietnameseAvailable = examples.length > 0 && translatedCount === examples.length;
+  const showingVietnamese = state.language === "vi" && state.vietnameseAvailable;
+  elements.languageVi.disabled = !state.vietnameseAvailable;
+  elements.languageVi.setAttribute("aria-pressed", String(showingVietnamese));
+  elements.languageEn.setAttribute("aria-pressed", String(!showingVietnamese));
+  elements.languageStatus.hidden = !state.words.length || state.vietnameseAvailable;
+  elements.languageStatus.textContent = elements.languageStatus.hidden
+    ? ""
+    : `Bản dịch tiếng Việt của ${state.level}: ${translatedCount}/${examples.length} câu; câu ví dụ hiển thị bằng tiếng Anh cho đến khi hoàn tất.`;
+}
+
+function selectLanguage(language) {
+  if (language === "vi" && !state.vietnameseAvailable) return;
+  state.language = language;
+  try {
+    localStorage.setItem("kotoba-language", language);
+  } catch (error) {
+    console.warn("Không thể lưu tùy chọn ngôn ngữ.", error);
+  }
+  renderLanguageControls();
+  if (state.words.length) renderWords();
+}
+
+elements.languageVi.addEventListener("click", () => selectLanguage("vi"));
+elements.languageEn.addEventListener("click", () => selectLanguage("en"));
+renderLanguageControls();
+
 function makeElement(tag, className, text) {
   const element = document.createElement(tag);
   if (className) element.className = className;
@@ -111,6 +161,10 @@ async function loadLevel() {
   const requestId = ++state.requestId;
   elements.error.hidden = true;
   elements.empty.hidden = true;
+  renderLanguageControls();
+  if (!state.words.length && state.language === "vi") {
+    elements.languageStatus.hidden = true;
+  }
   const loading = makeElement("div", "loading-state");
   loading.setAttribute("role", "status");
   loading.setAttribute("aria-live", "polite");
@@ -131,6 +185,7 @@ async function loadLevel() {
     if (!Array.isArray(words)) throw new Error(`Dữ liệu ${state.level} không đúng định dạng.`);
     if (requestId !== state.requestId) return;
     state.words = words;
+    renderLanguageControls();
     renderWords();
   } catch (error) {
     if (requestId !== state.requestId) return;
@@ -162,7 +217,7 @@ function renderFurigana(container, source) {
   container.append(document.createTextNode(source.slice(start)));
 }
 
-function createWordCard(word) {
+function createWordCard(word, translationLanguage) {
   const card = makeElement("article", "word-card");
   const top = makeElement("div", "word-top");
   const heading = makeElement("div", "word-heading");
@@ -170,17 +225,25 @@ function createWordCard(word) {
   titleLine.append(makeElement("span", "word-title", word.word), makeElement("span", "word-romaji", word.romaji ?? ""));
   heading.append(titleLine, makeElement("div", "word-reading", word.reading));
   top.append(heading, makeElement("span", "word-badge", word.level));
-  card.append(top, makeElement("p", "word-meanings", word.meanings.join(" · ")));
+  const meanings = makeElement("p", "word-meanings", word.meanings.join(" · "));
+  meanings.lang = "en";
+  card.append(top, meanings);
 
   if (word.examples?.length) {
     const examples = makeElement("div", "examples");
     for (const item of word.examples) {
       const example = makeElement("div", "example");
       const japanese = makeElement("p", "example-ja");
+      japanese.lang = "ja";
       if (item.furigana) renderFurigana(japanese, item.furigana);
       else japanese.textContent = item.ja;
       example.append(japanese);
-      if (item.en) example.append(makeElement("p", "example-en", item.en));
+      const translation = item[translationLanguage];
+      if (translation) {
+        const translationElement = makeElement("p", "example-translation", translation);
+        translationElement.lang = translationLanguage;
+        example.append(translationElement);
+      }
       const citation = makeElement("a", "example-source", `Tatoeba #${item.tatoeba_id}`);
       citation.href = `https://tatoeba.org/sentences/show/${encodeURIComponent(item.tatoeba_id)}`;
       citation.target = "_blank";
@@ -211,11 +274,12 @@ function renderPagination(totalPages) {
 
 function renderWords() {
   const results = state.words.filter((word) => matchesSearch(word, state.query));
+  const translationLanguage = state.language === "vi" && state.vietnameseAvailable ? "vi" : "en";
   const totalPages = Math.ceil(results.length / pageSize);
   state.page = Math.min(state.page, Math.max(totalPages, 1));
   const start = (state.page - 1) * pageSize;
   elements.list.setAttribute("aria-busy", "false");
-  elements.list.replaceChildren(...results.slice(start, start + pageSize).map(createWordCard));
+  elements.list.replaceChildren(...results.slice(start, start + pageSize).map((word) => createWordCard(word, translationLanguage)));
   elements.empty.hidden = results.length !== 0;
   elements.summary.textContent = state.query
     ? `${results.length.toLocaleString("vi-VN")} kết quả phù hợp`

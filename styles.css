@@ -152,6 +152,39 @@ button { -webkit-tap-highlight-color: transparent; }
 
 .status-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green); }
 
+.language-toggle {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--card);
+}
+
+.language-option {
+  min-width: 32px;
+  min-height: 31px;
+  padding: 4px 6px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 11px;
+  font-weight: 500;
+  opacity: .58;
+  cursor: pointer;
+  transition: background-color .2s ease, color .2s ease, opacity .2s ease, transform .2s ease;
+}
+
+.language-option:hover:not(:disabled) { background: var(--hover); opacity: .85; }
+.language-option:active:not(:disabled) { transform: scale(.96); }
+.language-option[aria-pressed="true"] { background: var(--green-pale); color: var(--green); font-weight: 700; opacity: 1; }
+.language-option:disabled { opacity: .3; cursor: not-allowed; }
+.language-divider { color: var(--muted); font-size: 11px; opacity: .6; }
+.language-status { margin: -4px 0 12px; color: var(--muted); font-size: 11px; line-height: 1.5; }
+
 .theme-toggle {
   display: grid;
   width: 40px;
@@ -306,7 +339,7 @@ h1 span { color: var(--green); }
 .example-ja { margin: 0; color: var(--ink); font-family: "Noto Sans JP", sans-serif; font-size: 12px; line-height: 1.9; overflow-wrap: anywhere; }
 .example-ja ruby { ruby-position: over; }
 .example-ja rt { color: var(--muted); font-family: "Noto Sans JP", sans-serif; font-size: 8px; }
-.example-en { margin: 2px 0 0; color: var(--muted); font-size: 10px; line-height: 1.55; }
+.example-translation { margin: 2px 0 0; color: var(--muted); font-size: 10px; line-height: 1.55; }
 .example-source, .furigana-note { display: inline-block; margin-top: 5px; color: var(--muted); font-size: 9px; }
 .example-source { text-decoration-color: var(--line); text-underline-offset: 2px; }
 .furigana-note { margin-left: 9px; }
@@ -379,6 +412,7 @@ h1 span { color: var(--green); }
   :root { --header-height: 82px; }
   .app-shell { width: min(100% - 64px, 1120px); }
   .topbar-note { display: flex; margin-left: auto; }
+  .language-toggle { margin-left: 8px; }
   .theme-toggle { margin-left: 10px; }
   .intro { padding: 62px 0 48px; }
   h1 { font-size: clamp(48px, 6vw, 61px); letter-spacing: -3.2px; }
