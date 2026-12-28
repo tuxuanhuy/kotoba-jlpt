@@ -131,7 +131,7 @@ function createWordCard(word) {
       examples.append(example);
     }
     card.append(examples);
-  }
+  } else card.append(makeElement("p", "no-examples", "Dữ liệu nguồn chưa có câu ví dụ cho từ này."));
   return card;
 }
 

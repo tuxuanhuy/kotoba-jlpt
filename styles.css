@@ -197,6 +197,7 @@ h1 span { color: var(--green); }
 .example-source, .furigana-note { display: inline-block; margin-top: 5px; color: #9aa49d; font-size: 9px; }
 .example-source { text-decoration-color: #d3dbd4; text-underline-offset: 2px; }
 .furigana-note { margin-left: 9px; }
+.no-examples { margin: 14px 0 0; padding-top: 12px; border-top: 1px solid #eff1ed; color: #9aa49d; font-size: 10px; }
 
 .empty-state, .error-state { padding: 48px 20px; border: 1px dashed #dfe5dc; border-radius: 12px; text-align: center; }
 .empty-state > span { color: #9ead9f; font-size: 25px; }

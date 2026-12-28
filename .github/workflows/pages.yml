@@ -26,7 +26,7 @@ jobs:
       - name: Validate static app and vocabulary data
         run: |
           node --check app.js
-          node -e "const fs=require('node:fs'); const manifest=JSON.parse(fs.readFileSync('data/manifest.json','utf8')); for(const level of ['n5','n4','n3','n2','n1']) { const data=JSON.parse(fs.readFileSync('data/'+level+'.json','utf8')); const expected=manifest.counts[level.toUpperCase()]; if(!Array.isArray(data)||data.length!==expected||data.some(w=>!w.word||!w.reading||!Array.isArray(w.meanings)||w.examples?.some(e=>!e.ja||!Number.isInteger(e.tatoeba_id)))) throw new Error('Invalid vocabulary data: '+level); console.log(level.toUpperCase()+': '+data.length+' entries'); }"
+          node -e "const fs=require('node:fs'); const manifest=JSON.parse(fs.readFileSync('data/manifest.json','utf8')); let withExamples=0,withFurigana=0; for(const level of ['n5','n4','n3','n2','n1']) { const data=JSON.parse(fs.readFileSync('data/'+level+'.json','utf8')); const expected=manifest.counts[level.toUpperCase()]; if(!Array.isArray(data)||data.length!==expected||data.some(w=>!w.word||!w.reading||!Array.isArray(w.meanings)||w.examples?.some(e=>!e.ja||!Number.isInteger(e.tatoeba_id)))) throw new Error('Invalid vocabulary data: '+level); withExamples+=data.filter(w=>w.examples?.length).length; withFurigana+=data.filter(w=>w.examples?.some(e=>e.furigana)).length; console.log(level.toUpperCase()+': '+data.length+' entries'); } if(withExamples!==manifest.wordsWithExamples||withFurigana!==manifest.wordsWithFuriganaExamples) throw new Error('Vocabulary example coverage does not match manifest');"
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload static site

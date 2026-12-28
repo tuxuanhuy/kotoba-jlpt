@@ -11,6 +11,8 @@ Kotoba is a Vietnamese-language, read-only Japanese vocabulary browser for JLPT 
 - Use the responsive interface on desktop or mobile.
 - Paginate results without loading every word into the page at once.
 
+The source dataset contains examples for 7,275 entries; 6,375 entries have at least one furigana-annotated example. Entries or sentences without source-provided examples or furigana are labeled in the app rather than filled with invented material. Dictionary glosses are in English.
+
 ## Run locally
 
 Serve this folder over HTTP (the app uses `fetch` to read JSON files):
