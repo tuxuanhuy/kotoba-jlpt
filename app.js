@@ -18,8 +18,60 @@ const elements = {
   error: document.querySelector("#error-state"),
   pagination: document.querySelector("#pagination"),
   retry: document.querySelector("#retry-button"),
+  themeToggle: document.querySelector("#theme-toggle"),
+  backToTop: document.querySelector("#back-to-top"),
 };
 const state = { level: "N5", words: [], query: "", page: 1, requestId: 0 };
+const themeQuery = window.matchMedia("(prefers-color-scheme: dark)");
+
+function currentTheme() {
+  return document.documentElement.dataset.theme || (themeQuery.matches ? "dark" : "light");
+}
+
+function updateThemeButton() {
+  const dark = currentTheme() === "dark";
+  elements.themeToggle.setAttribute("aria-pressed", String(dark));
+  elements.themeToggle.setAttribute("aria-label", dark ? "Bật giao diện sáng" : "Bật giao diện tối");
+  document.querySelector('meta[name="theme-color"]').content = dark ? "#121a17" : "#f6f7f3";
+}
+
+elements.themeToggle.addEventListener("click", () => {
+  const theme = currentTheme() === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = theme;
+  updateThemeButton();
+  try {
+    localStorage.setItem("kotoba-theme", theme);
+  } catch (error) {
+    console.warn("Không thể lưu tùy chọn giao diện.", error);
+  }
+});
+
+themeQuery.addEventListener("change", () => {
+  if (!document.documentElement.dataset.theme) updateThemeButton();
+});
+updateThemeButton();
+
+function updateBackToTop() {
+  const visible = window.scrollY > 500;
+  elements.backToTop.classList.toggle("is-visible", visible);
+  elements.backToTop.setAttribute("aria-hidden", String(!visible));
+  elements.backToTop.tabIndex = visible ? 0 : -1;
+}
+
+let scrollUpdateScheduled = false;
+window.addEventListener("scroll", () => {
+  if (scrollUpdateScheduled) return;
+  scrollUpdateScheduled = true;
+  window.requestAnimationFrame(() => {
+    updateBackToTop();
+    scrollUpdateScheduled = false;
+  });
+}, { passive: true });
+
+elements.backToTop.addEventListener("click", () => {
+  window.scrollTo({ top: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+});
+updateBackToTop();
 
 function makeElement(tag, className, text) {
   const element = document.createElement(tag);
@@ -59,7 +111,13 @@ async function loadLevel() {
   const requestId = ++state.requestId;
   elements.error.hidden = true;
   elements.empty.hidden = true;
-  elements.list.replaceChildren(makeElement("p", "loading", "Đang tải từ vựng..."));
+  const loading = makeElement("div", "loading-state");
+  loading.setAttribute("role", "status");
+  loading.setAttribute("aria-live", "polite");
+  loading.append(makeElement("span", "loading-spinner"), makeElement("span", "", "Đang tải từ vựng..."));
+  loading.firstElementChild.setAttribute("aria-hidden", "true");
+  elements.list.setAttribute("aria-busy", "true");
+  elements.list.replaceChildren(loading);
   elements.pagination.replaceChildren();
   elements.summary.textContent = "";
   elements.title.textContent = `Từ vựng ${state.level}`;
@@ -77,6 +135,7 @@ async function loadLevel() {
   } catch (error) {
     if (requestId !== state.requestId) return;
     console.error(error);
+    elements.list.setAttribute("aria-busy", "false");
     elements.list.replaceChildren();
     elements.error.hidden = false;
     elements.count.textContent = "";
@@ -155,6 +214,7 @@ function renderWords() {
   const totalPages = Math.ceil(results.length / pageSize);
   state.page = Math.min(state.page, Math.max(totalPages, 1));
   const start = (state.page - 1) * pageSize;
+  elements.list.setAttribute("aria-busy", "false");
   elements.list.replaceChildren(...results.slice(start, start + pageSize).map(createWordCard));
   elements.empty.hidden = results.length !== 0;
   elements.summary.textContent = state.query

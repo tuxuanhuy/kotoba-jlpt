@@ -6,6 +6,14 @@
     <meta name="theme-color" content="#f6f7f3">
     <meta name="description" content="Tra cứu từ vựng tiếng Nhật JLPT từ N5 đến N1, kèm cách đọc và câu ví dụ có furigana.">
     <title>Kotoba — Học từ vựng tiếng Nhật</title>
+    <script>
+      try {
+        const theme = localStorage.getItem("kotoba-theme");
+        if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+      } catch (error) {
+        console.warn("Không thể đọc tùy chọn giao diện đã lưu.", error);
+      }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -13,6 +21,7 @@
     <script src="./app.js" defer></script>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Bỏ qua điều hướng</a>
     <div class="app-shell">
       <header class="topbar">
         <a class="brand" href="./" aria-label="Kotoba, về trang chủ">
@@ -20,9 +29,18 @@
           <span class="brand-name">kotoba<span class="brand-period">.</span></span>
         </a>
         <div class="topbar-note"><span class="status-dot"></span> Từ vựng JLPT N5–N1</div>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Bật giao diện tối" aria-pressed="false">
+          <svg class="theme-icon theme-icon-dark" aria-hidden="true" viewBox="0 0 24 24" fill="none">
+            <path d="M20.2 15.3A8.3 8.3 0 0 1 8.7 3.8 8.5 8.5 0 1 0 20.2 15.3Z"></path>
+          </svg>
+          <svg class="theme-icon theme-icon-light" aria-hidden="true" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+          </svg>
+        </button>
       </header>
 
-      <main>
+      <main id="main-content">
         <section class="intro" aria-labelledby="page-title">
           <div class="eyebrow"><span class="eyebrow-line"></span> HỌC TIẾNG NHẬT, TỪNG TỪ MỘT</div>
           <h1 id="page-title">Một từ mới,<br><span>một bước gần hơn.</span></h1>
@@ -58,7 +76,12 @@
             </label>
 
             <div id="results-summary" class="results-summary" aria-live="polite"></div>
-            <div id="word-list" class="word-list" aria-live="polite"></div>
+            <div id="word-list" class="word-list" aria-busy="true">
+              <div class="loading-state" role="status" aria-live="polite">
+                <span class="loading-spinner" aria-hidden="true"></span>
+                <span>Đang tải từ vựng...</span>
+              </div>
+            </div>
             <div id="empty-state" class="empty-state" hidden>
               <span aria-hidden="true">⌕</span>
               <h3>Chưa tìm thấy từ phù hợp</h3>
@@ -79,5 +102,10 @@
         </footer>
       </main>
     </div>
+    <button id="back-to-top" class="back-to-top" type="button" aria-label="Quay lại đầu trang" aria-hidden="true" tabindex="-1">
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+        <path d="m6 14 6-6 6 6"></path>
+      </svg>
+    </button>
   </body>
 </html>

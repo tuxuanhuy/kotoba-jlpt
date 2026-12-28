@@ -8,7 +8,10 @@ Kotoba is a Vietnamese-language, read-only Japanese vocabulary browser for JLPT 
 - Search by Japanese spelling, kana reading, romaji, or English meaning.
 - Read example sentences with furigana and English translations; sentences without source-provided furigana are identified clearly.
 - Open each Tatoeba example's source and contributor attribution.
-- Use the responsive interface on desktop or mobile.
+- Use a mobile-first responsive interface with sticky level navigation and search.
+- Switch between light/dark themes, follow the system setting by default, and navigate with the keyboard.
+- See loading, offline/error, and empty-search states; motion respects reduced-motion settings.
+- Return to the top of long word lists with the floating back-to-top button.
 - Paginate results without loading every word into the page at once.
 
 The source dataset contains examples for 7,275 entries; 6,375 entries have at least one furigana-annotated example. Entries or sentences without source-provided examples or furigana are labeled in the app rather than filled with invented material. Dictionary glosses are in English.
