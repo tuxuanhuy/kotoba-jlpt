@@ -1,0 +1,38 @@
+name: Deploy static site to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Validate static app and vocabulary data
+        run: |
+          node --check app.js
+          node -e "const fs=require('node:fs'); const manifest=JSON.parse(fs.readFileSync('data/manifest.json','utf8')); for(const level of ['n5','n4','n3','n2','n1']) { const data=JSON.parse(fs.readFileSync('data/'+level+'.json','utf8')); const expected=manifest.counts[level.toUpperCase()]; if(!Array.isArray(data)||data.length!==expected||data.some(w=>!w.word||!w.reading||!Array.isArray(w.meanings)||w.examples?.some(e=>!e.ja||!Number.isInteger(e.tatoeba_id)))) throw new Error('Invalid vocabulary data: '+level); console.log(level.toUpperCase()+': '+data.length+' entries'); }"
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload static site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

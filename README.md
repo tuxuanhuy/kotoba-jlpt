@@ -1,0 +1,34 @@
+# Kotoba
+
+Kotoba is a Vietnamese-language, read-only Japanese vocabulary browser for JLPT N5–N1. It is a static website: vocabulary is committed as JSON, served as files by GitHub Pages, and updated only by changing and pushing repository files. The browser has no database connection or write API.
+
+## Features
+
+- Browse all five JLPT levels (7,808 vocabulary entries).
+- Search by Japanese spelling, kana reading, romaji, or English meaning.
+- Read example sentences with furigana and English translations; sentences without source-provided furigana are identified clearly.
+- Open each Tatoeba example's source and contributor attribution.
+- Use the responsive interface on desktop or mobile.
+- Paginate results without loading every word into the page at once.
+
+## Run locally
+
+Serve this folder over HTTP (the app uses `fetch` to read JSON files):
+
+```powershell
+python -m http.server 8000
+```
+
+Open <http://localhost:8000>.
+
+## Publish on GitHub Pages
+
+Push this repository to GitHub with the default branch named `main`. In **Settings → Pages**, set the build and deployment source to **GitHub Actions**. The workflow at `.github/workflows/pages.yml` validates the static data and deploys the site on every push to `main`.
+
+## Data sources and licensing
+
+The vocabulary is based on [OpenJLPT](https://github.com/evanclan/OpenJLPT), which reconciles word entries with the [JMdict project](https://www.edrdg.org/jmdict/j_jmdict.html), uses community JLPT level lists, and includes example sentences from [Tatoeba](https://tatoeba.org). The vocabulary dataset and its derivatives are distributed under **CC BY-SA 4.0**; see [DATA-SOURCES.md](./DATA-SOURCES.md) and [LICENSE-DATA.txt](./LICENSE-DATA.txt) for required attribution and license terms.
+
+JLPT does not publish an official N5–N1 vocabulary list. The level labels are community-based approximations, not official exam guidance. This project does not claim endorsement by JLPT, EDRDG, Tatoeba, or OpenJLPT.
+
+The website's application code is MIT-licensed; see [LICENSE](./LICENSE).

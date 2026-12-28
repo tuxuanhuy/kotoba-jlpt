@@ -1,0 +1,15 @@
+{
+  "name": "OpenJLPT vocabulary",
+  "version": "0.3.0",
+  "source": "https://github.com/evanclan/OpenJLPT",
+  "sourceCommit": "cc55e75f14e911fa2ad6eb4d6fdfdf93e8779c40",
+  "downloadedAt": "2026-12-28",
+  "license": "CC-BY-SA-4.0",
+  "counts": {
+    "N5": 674,
+    "N4": 630,
+    "N3": 1658,
+    "N2": 1776,
+    "N1": 3070
+  }
+}

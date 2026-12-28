@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7f3">
+    <meta name="description" content="Tra cứu từ vựng tiếng Nhật JLPT từ N5 đến N1, kèm cách đọc và câu ví dụ có furigana.">
+    <title>Kotoba — Học từ vựng tiếng Nhật</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Kotoba, về trang chủ">
+          <span class="brand-mark" aria-hidden="true">言</span>
+          <span class="brand-name">kotoba<span class="brand-period">.</span></span>
+        </a>
+        <div class="topbar-note"><span class="status-dot"></span> Từ vựng JLPT N5–N1</div>
+      </header>
+
+      <main>
+        <section class="intro" aria-labelledby="page-title">
+          <div class="eyebrow"><span class="eyebrow-line"></span> HỌC TIẾNG NHẬT, TỪNG TỪ MỘT</div>
+          <h1 id="page-title">Một từ mới,<br><span>một bước gần hơn.</span></h1>
+          <p>Chọn trình độ, khám phá từ vựng và học cách dùng từ qua những câu ví dụ thực tế.</p>
+        </section>
+
+        <section class="study-layout" aria-label="Thư viện từ vựng">
+          <aside class="level-panel" aria-label="Chọn trình độ JLPT">
+            <div class="panel-label">TRÌNH ĐỘ JLPT</div>
+            <nav id="level-list" class="level-list" aria-label="Các trình độ"></nav>
+            <div class="level-tip">
+              <span class="tip-icon" aria-hidden="true">↗</span>
+              <p>Mới bắt đầu?<br><strong>N5 và N4</strong> là nơi tuyệt vời để khởi đầu.</p>
+            </div>
+          </aside>
+
+          <section class="vocabulary-panel" aria-labelledby="level-title">
+            <div class="section-heading">
+              <div>
+                <div class="level-kicker" id="level-kicker">SƠ CẤP · CƠ BẢN</div>
+                <h2 id="level-title">Từ vựng N5</h2>
+              </div>
+              <span id="word-count" class="word-count" aria-live="polite"></span>
+            </div>
+
+            <label class="search-box" for="search-input">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                <circle cx="10.8" cy="10.8" r="6.8"></circle>
+                <path d="m16 16 4.2 4.2"></path>
+              </svg>
+              <input id="search-input" type="search" placeholder="Tìm từ, cách đọc hoặc nghĩa tiếng Anh..." autocomplete="off">
+              <kbd>/</kbd>
+            </label>
+
+            <div id="results-summary" class="results-summary" aria-live="polite"></div>
+            <div id="word-list" class="word-list" aria-live="polite"></div>
+            <div id="empty-state" class="empty-state" hidden>
+              <span aria-hidden="true">⌕</span>
+              <h3>Chưa tìm thấy từ phù hợp</h3>
+              <p>Thử từ khóa khác bằng tiếng Nhật, kana, romaji hoặc tiếng Anh.</p>
+            </div>
+            <div id="error-state" class="error-state" role="alert" hidden>
+              <strong>Không tải được dữ liệu từ vựng.</strong>
+              <span>Hãy kiểm tra kết nối rồi thử tải lại trang.</span>
+              <button id="retry-button" type="button">Thử lại</button>
+            </div>
+            <nav id="pagination" class="pagination" aria-label="Phân trang"></nav>
+          </section>
+        </section>
+
+        <footer class="site-footer">
+          <p>© <span id="year"></span> Kotoba · Học đều đặn, tiến bộ mỗi ngày.</p>
+          <p class="source-note">Dữ liệu từ <a href="https://github.com/evanclan/OpenJLPT" target="_blank" rel="noreferrer">OpenJLPT</a> · cấp độ JLPT là ước tính không chính thức · <a href="./DATA-SOURCES.md">Nguồn &amp; giấy phép</a></p>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>
