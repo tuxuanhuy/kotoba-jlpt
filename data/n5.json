@@ -43870,7 +43870,8 @@
           "nhanh nhẹn",
           "lanh lợi",
           "vội"
-        ]
+        ],
+        "note_vi": "đặc biệt dùng 速い"
       },
       {
         "glosses": [
@@ -43918,7 +43919,8 @@
           "đơn giản",
           "nhanh",
           "mau"
-        ]
+        ],
+        "note_vi": "đặc biệt dùng 早い"
       },
       {
         "glosses": [
@@ -43934,7 +43936,8 @@
           "ngay khi",
           "ngay lúc",
           "ngay tức thì"
-        ]
+        ],
+        "note_vi": "dùng ở dạng ...するが早いか hoặc ...するより早く"
       }
     ],
     "examples": [
@@ -43984,7 +43987,17 @@
         "pos": [
           "adj-i"
         ],
-        "note": "esp. 速い"
+        "note": "esp. 速い",
+        "glosses_vi": [
+          "nhanh",
+          "mau",
+          "cấp tốc",
+          "mau lẹ",
+          "tốc độ",
+          "nhanh nhẹn",
+          "kịp thời"
+        ],
+        "note_vi": "đặc biệt dùng 速い"
       },
       {
         "glosses": [
@@ -44002,7 +44015,8 @@
           "đơn giản",
           "nhanh",
           "mau"
-        ]
+        ],
+        "note_vi": "đặc biệt dùng 早い"
       },
       {
         "glosses": [
@@ -44018,7 +44032,8 @@
           "ngay khi",
           "ngay lúc",
           "ngay tức thì"
-        ]
+        ],
+        "note_vi": "dùng ở dạng ...するが早いか hoặc ...するより早く"
       }
     ],
     "examples": [
@@ -44173,7 +44188,8 @@
           "dán",
           "gắn",
           "đính"
-        ]
+        ],
+        "note_vi": "đặc biệt dùng 貼る"
       },
       {
         "glosses": [
@@ -44187,6 +44203,13 @@
           "v5r",
           "vi",
           "vt"
+        ],
+        "glosses_vi": [
+          "căng",
+          "trải rộng",
+          "kéo căng",
+          "siết chặt",
+          "dựng lên (ví dụ: lều)"
         ]
       },
       {
@@ -44416,6 +44439,12 @@
         "pos": [
           "v1",
           "vi"
+        ],
+        "glosses_vi": [
+          "quang đãng",
+          "tan mây",
+          "trời nắng",
+          "tạnh mưa"
         ]
       },
       {
@@ -44425,6 +44454,9 @@
         "pos": [
           "v1",
           "vi"
+        ],
+        "glosses_vi": [
+          "làm sảng khoái (tinh thần)"
         ]
       },
       {
@@ -44434,6 +44466,9 @@
         "pos": [
           "v1",
           "vi"
+        ],
+        "glosses_vi": [
+          "được giải tỏa (nghi ngờ); được minh oan"
         ]
       },
       {
@@ -44444,6 +44479,10 @@
         "pos": [
           "v1",
           "vi"
+        ],
+        "glosses_vi": [
+          "xua tan",
+          "đẩy lùi"
         ]
       }
     ],
@@ -44491,6 +44530,11 @@
         "pos": [
           "n-pref",
           "n"
+        ],
+        "glosses_vi": [
+          "nửa",
+          "bán-",
+          "một phần"
         ]
       },
       {
@@ -44499,6 +44543,9 @@
         ],
         "pos": [
           "n-suf"
+        ],
+        "glosses_vi": [
+          "rưỡi (chỉ giờ)"
         ]
       },
       {
@@ -44507,6 +44554,9 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "số lẻ"
         ]
       },
       {
@@ -44518,6 +44568,9 @@
         ],
         "misc": [
           "arch"
+        ],
+        "glosses_vi": [
+          "han (đơn vị đo diện tích đất cổ, khoảng 595,8 m²)"
         ]
       }
     ],
@@ -44563,6 +44616,10 @@
         "pos": [
           "n",
           "adv"
+        ],
+        "glosses_vi": [
+          "buổi tối",
+          "ban đêm"
         ]
       },
       {
@@ -44575,6 +44632,10 @@
         ],
         "misc": [
           "abbr"
+        ],
+        "glosses_vi": [
+          "bữa tối",
+          "bữa ăn buổi tối"
         ]
       },
       {
@@ -44583,6 +44644,9 @@
         ],
         "pos": [
           "ctr"
+        ],
+        "glosses_vi": [
+          "lượng từ đếm số đêm"
         ]
       }
     ],
@@ -44628,7 +44692,12 @@
         "pos": [
           "n"
         ],
-        "note": "originally written 麺麭 or 麪包"
+        "note": "originally written 麺麭 or 麪包",
+        "glosses_vi": [
+          "bánh mì",
+          "bánh ngọt"
+        ],
+        "note_vi": "vốn viết bằng chữ Hán 麺麭 hoặc 麪包"
       },
       {
         "glosses": [
@@ -44637,6 +44706,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "kế sinh nhai",
+          "nguồn sống"
         ]
       }
     ],
@@ -44667,6 +44740,9 @@
         ],
         "misc": [
           "abbr"
+        ],
+        "glosses_vi": [
+          "khăn tay"
         ]
       }
     ],
@@ -44710,6 +44786,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "số",
+          "dãy chữ số"
         ]
       }
     ],
@@ -44754,6 +44834,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "bữa tối",
+          "bữa ăn buổi tối"
         ]
       }
     ],
@@ -44798,6 +44882,9 @@
         "pos": [
           "adv",
           "n"
+        ],
+        "glosses_vi": [
+          "một nửa"
         ]
       }
     ],
@@ -44841,6 +44928,9 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "phía đông"
         ]
       }
     ],
@@ -44888,6 +44978,11 @@
         "pos": [
           "v5k",
           "vt"
+        ],
+        "glosses_vi": [
+          "kéo",
+          "giật",
+          "dắt (ví dụ: ngựa)"
         ]
       },
       {
@@ -44899,7 +44994,12 @@
           "v5k",
           "vt"
         ],
-        "note": "also written as 惹く"
+        "note": "also written as 惹く",
+        "glosses_vi": [
+          "thu hút (sự chú ý, đồng cảm...)",
+          "hấp dẫn"
+        ],
+        "note_vi": "cũng viết là 惹く"
       },
       {
         "glosses": [
@@ -44910,6 +45010,11 @@
         "pos": [
           "v5k",
           "vt"
+        ],
+        "glosses_vi": [
+          "rút lại (tay...)",
+          "hóp vào (bụng, cằm...)",
+          "kéo vào"
         ]
       },
       {
@@ -44919,6 +45024,9 @@
         "pos": [
           "v5k",
           "vt"
+        ],
+        "glosses_vi": [
+          "rút (bài, quân mạt chược...)"
         ]
       },
       {
@@ -44928,6 +45036,9 @@
         "pos": [
           "v5k",
           "vt"
+        ],
+        "glosses_vi": [
+          "kẻ (đường thẳng); lập (kế hoạch...)"
         ]
       },
       {
@@ -44937,6 +45048,9 @@
         "pos": [
           "v5k",
           "vt"
+        ],
+        "glosses_vi": [
+          "bị cảm (lạnh)"
         ]
       },
       {
@@ -44947,7 +45061,11 @@
           "v5k",
           "vt"
         ],
-        "note": "usu. written as 弾く"
+        "note": "usu. written as 弾く",
+        "glosses_vi": [
+          "chơi (nhạc cụ dây hoặc phím)"
+        ],
+        "note_vi": "thường viết là 弾く"
       },
       {
         "glosses": [
@@ -44958,6 +45076,11 @@
         "pos": [
           "v5k",
           "vt"
+        ],
+        "glosses_vi": [
+          "tra cứu (từ điển, danh bạ...)",
+          "xem lại",
+          "kiểm tra"
         ]
       },
       {
@@ -44969,7 +45092,12 @@
           "v5k",
           "vt"
         ],
-        "note": "esp. 牽く"
+        "note": "esp. 牽く",
+        "glosses_vi": [
+          "kéo",
+          "chở (xe)"
+        ],
+        "note_vi": "đặc biệt dùng 牽く"
       },
       {
         "glosses": [
@@ -44979,6 +45107,10 @@
         "pos": [
           "v5k",
           "vt"
+        ],
+        "glosses_vi": [
+          "trừ đi",
+          "khấu trừ"
         ]
       },
       {
@@ -44990,6 +45122,11 @@
         "pos": [
           "v5k",
           "vt"
+        ],
+        "glosses_vi": [
+          "lùi lại",
+          "rút xuống (thủy triều)",
+          "phai dần"
         ]
       },
       {
@@ -45000,6 +45137,10 @@
         "pos": [
           "v5k",
           "vt"
+        ],
+        "glosses_vi": [
+          "thừa hưởng (đặc điểm di truyền)",
+          "có nguồn gốc từ"
         ]
       },
       {
@@ -45011,6 +45152,11 @@
         "pos": [
           "v5k",
           "vt"
+        ],
+        "glosses_vi": [
+          "trích dẫn",
+          "dẫn chứng",
+          "nêu ra (làm bằng chứng)"
         ]
       },
       {
@@ -45022,6 +45168,11 @@
         "pos": [
           "v5k",
           "vt"
+        ],
+        "glosses_vi": [
+          "lắp đường điện, gas...",
+          "lắp đặt (ví dụ: điện thoại)",
+          "cung cấp (ví dụ: nước...)"
         ]
       },
       {
@@ -45031,6 +45182,9 @@
         "pos": [
           "v5k",
           "vt"
+        ],
+        "glosses_vi": [
+          "ngân dài (nốt nhạc)"
         ]
       },
       {
@@ -45042,6 +45196,11 @@
         "pos": [
           "v5k",
           "vt"
+        ],
+        "glosses_vi": [
+          "thoa (son môi)",
+          "tráng dầu (chảo)",
+          "đánh bóng (sàn)"
         ]
       },
       {
@@ -45056,7 +45215,15 @@
           "v5k",
           "vi"
         ],
-        "note": "also written as 退く"
+        "note": "also written as 退く",
+        "glosses_vi": [
+          "lùi lại",
+          "lùi lại",
+          "lùi dần",
+          "rút lui",
+          "thoái lui"
+        ],
+        "note_vi": "cũng viết là 退く"
       },
       {
         "glosses": [
@@ -45069,7 +45236,14 @@
           "v5k",
           "vi"
         ],
-        "note": "also written as 退く"
+        "note": "also written as 退く",
+        "glosses_vi": [
+          "giảm bớt",
+          "dịu xuống",
+          "rút xuống (thủy triều)",
+          "xẹp xuống (chỗ sưng...)"
+        ],
+        "note_vi": "cũng viết là 退く"
       },
       {
         "glosses": [
@@ -45081,7 +45255,13 @@
           "v5k",
           "vi"
         ],
-        "note": "also written as 退く"
+        "note": "also written as 退く",
+        "glosses_vi": [
+          "từ chức",
+          "nghỉ hưu",
+          "bỏ cuộc"
+        ],
+        "note_vi": "cũng viết là 退く"
       },
       {
         "glosses": [
@@ -45096,6 +45276,12 @@
         ],
         "misc": [
           "col"
+        ],
+        "glosses_vi": [
+          "tụt hứng",
+          "mất cảm tình",
+          "e ngại",
+          "rùng mình (vì ghê tởm/sốc)"
         ]
       },
       {
@@ -45107,6 +45293,11 @@
         "pos": [
           "v5k",
           "vi"
+        ],
+        "glosses_vi": [
+          "lùi lại",
+          "kéo lùi",
+          "rút lui"
         ]
       }
     ],
@@ -45152,6 +45343,9 @@
         "pos": [
           "v5k",
           "vt"
+        ],
+        "glosses_vi": [
+          "chơi (nhạc cụ dây hoặc bàn phím)"
         ]
       }
     ],
@@ -45194,6 +45388,9 @@
         ],
         "pos": [
           "adj-i"
+        ],
+        "glosses_vi": [
+          "thấp (cấp bậc, mức độ, giá trị, chất lượng...)"
         ]
       },
       {
@@ -45203,6 +45400,10 @@
         ],
         "pos": [
           "adj-i"
+        ],
+        "glosses_vi": [
+          "thấp (vị trí)",
+          "sát mặt đất"
         ]
       },
       {
@@ -45211,6 +45412,9 @@
         ],
         "pos": [
           "adj-i"
+        ],
+        "glosses_vi": [
+          "thấp (chiều cao); lùn"
         ]
       },
       {
@@ -45221,6 +45425,11 @@
         ],
         "pos": [
           "adj-i"
+        ],
+        "glosses_vi": [
+          "trầm (giọng nói)",
+          "âm độ thấp",
+          "nhỏ (âm lượng)"
         ]
       }
     ],
@@ -45268,6 +45477,12 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "máy bay",
+          "phi cơ",
+          "máy bay",
+          "tàu bay"
         ]
       }
     ],
@@ -45314,6 +45529,10 @@
         "pos": [
           "n",
           "adj-no"
+        ],
+        "glosses_vi": [
+          "bên trái",
+          "phía trái"
         ]
       },
       {
@@ -45322,6 +45541,9 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "tay trái"
         ]
       },
       {
@@ -45331,6 +45553,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "cánh tả",
+          "người theo phe tả"
         ]
       },
       {
@@ -45340,6 +45566,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "người thích uống rượu",
+          "bợm nhậu"
         ]
       }
     ],
@@ -45385,6 +45615,11 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "người",
+          "ai đó",
+          "một ai đó"
         ]
       },
       {
@@ -45397,6 +45632,13 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "loài người",
+          "nhân loại",
+          "con người",
+          "mọi người",
+          "con người"
         ]
       },
       {
@@ -45409,7 +45651,11 @@
         "misc": [
           "uk"
         ],
-        "note": "usu. ヒト"
+        "note": "usu. ヒト",
+        "glosses_vi": [
+          "loài người (Homo sapiens)"
+        ],
+        "note_vi": "thường viết là ヒト"
       },
       {
         "glosses": [
@@ -45418,6 +45664,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "người khác",
+          "những người khác"
         ]
       },
       {
@@ -45428,6 +45678,11 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "tính cách",
+          "nhân phẩm",
+          "bản chất"
         ]
       },
       {
@@ -45439,6 +45694,12 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "người có năng lực",
+          "người có chuyên môn",
+          "người phù hợp",
+          "đúng người"
         ]
       },
       {
@@ -45448,6 +45709,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "người lớn",
+          "người trưởng thành"
         ]
       },
       {
@@ -45459,7 +45724,13 @@
         "pos": [
           "n"
         ],
-        "note": "used when rebuking or criticizing someone"
+        "note": "used when rebuking or criticizing someone",
+        "glosses_vi": [
+          "tôi",
+          "mình",
+          "người ta"
+        ],
+        "note_vi": "dùng khi trách móc hoặc chỉ trích ai đó"
       }
     ],
     "examples": [
@@ -45502,6 +45773,9 @@
         ],
         "pos": [
           "num"
+        ],
+        "glosses_vi": [
+          "một"
         ]
       },
       {
@@ -45511,7 +45785,11 @@
         "pos": [
           "n"
         ],
-        "note": "often used in itemized lists"
+        "note": "often used in itemized lists",
+        "glosses_vi": [
+          "một là; trước hết"
+        ],
+        "note_vi": "thường dùng khi liệt kê"
       },
       {
         "glosses": [
@@ -45520,7 +45798,11 @@
         "pos": [
           "n"
         ],
-        "note": "after a noun"
+        "note": "after a noun",
+        "glosses_vi": [
+          "chỉ; duy nhất"
+        ],
+        "note_vi": "đứng sau danh từ"
       },
       {
         "glosses": [
@@ -45529,7 +45811,11 @@
         "pos": [
           "n"
         ],
-        "note": "with a verb in negative form"
+        "note": "with a verb in negative form",
+        "glosses_vi": [
+          "(thậm chí) không một..."
+        ],
+        "note_vi": "dùng với động từ phủ định"
       },
       {
         "glosses": [
@@ -45538,6 +45824,9 @@
         "pos": [
           "n",
           "adv"
+        ],
+        "glosses_vi": [
+          "cứ thử xem sao; thử một chút"
         ]
       },
       {
