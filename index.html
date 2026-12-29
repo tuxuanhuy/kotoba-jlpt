@@ -72,14 +72,19 @@
             </div>
             <p id="language-status" class="language-status" role="status" aria-live="polite" hidden></p>
 
-            <label class="search-box" for="search-input">
-              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
-                <circle cx="10.8" cy="10.8" r="6.8"></circle>
-                <path d="m16 16 4.2 4.2"></path>
-              </svg>
-              <input id="search-input" type="search" placeholder="Tìm từ, cách đọc hoặc nghĩa tiếng Anh / tiếng Việt..." autocomplete="off">
-              <kbd>/</kbd>
-            </label>
+            <div class="search-toolbar">
+              <label class="search-box" for="search-input">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                  <circle cx="10.8" cy="10.8" r="6.8"></circle>
+                  <path d="m16 16 4.2 4.2"></path>
+                </svg>
+                <input id="search-input" type="search" placeholder="Tìm từ, cách đọc hoặc nghĩa tiếng Anh / tiếng Việt..." autocomplete="off">
+                <kbd>/</kbd>
+              </label>
+              <button id="random-word-button" class="random-word-button" type="button" aria-label="Xáo trộn, chọn từ ngẫu nhiên tiếp theo" title="Xáo trộn từ" aria-controls="word-list" disabled>
+                <img src="./shuffle.png" alt="" width="32" height="32">
+              </button>
+            </div>
 
             <div id="results-summary" class="results-summary" aria-live="polite"></div>
             <div id="word-list" class="word-list" aria-busy="true">
@@ -98,9 +103,6 @@
               <span>Hãy kiểm tra kết nối rồi thử tải lại trang.</span>
               <button id="retry-button" type="button">Thử lại</button>
             </div>
-            <button id="random-word-button" class="random-word-button" type="button" aria-label="Xáo trộn, chọn từ ngẫu nhiên tiếp theo" title="Xáo trộn từ" aria-controls="word-list" disabled>
-              <img src="./shuffle.png" alt="" width="32" height="32">
-            </button>
           </section>
         </section>
 
