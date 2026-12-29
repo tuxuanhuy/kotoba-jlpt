@@ -308,8 +308,26 @@ h1 span { color: var(--green); }
 .search-box input::placeholder { color: var(--muted); opacity: 1; }
 .search-box kbd { display: none; min-width: 20px; padding: 2px 6px; border: 1px solid var(--line); border-radius: 5px; color: var(--muted); font: 11px "DM Sans", sans-serif; text-align: center; }
 .results-summary { min-height: 38px; padding: 12px 0 8px; color: var(--muted); font-size: 10px; }
+.random-word-button {
+  min-height: 42px;
+  margin-top: 12px;
+  padding: 9px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--green-dark);
+  color: var(--paper);
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: transform .2s ease, background-color .2s ease, opacity .2s ease;
+}
+.random-word-button:hover:not(:disabled) { background: var(--green); }
+.random-word-button:active:not(:disabled) { transform: scale(.97); }
+.random-word-button:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+.random-word-button:disabled { opacity: .55; cursor: not-allowed; }
 
-.word-list { display: grid; min-height: min(34rem, 70svh); align-content: start; gap: 11px; }
+.word-list { display: grid; align-content: start; }
 .word-card {
   min-width: 0;
   padding: 16px 14px;
@@ -372,13 +390,6 @@ h1 span { color: var(--green); }
 .error-state button:hover { opacity: .88; }
 .error-state button:active { transform: scale(.97); }
 [hidden] { display: none !important; }
-
-.pagination { display: flex; align-items: center; justify-content: center; gap: 12px; padding: 20px 0 0; }
-.pagination button { min-width: 76px; min-height: 40px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); font-size: 11px; cursor: pointer; touch-action: manipulation; transition: transform .2s ease, background-color .2s ease, border-color .2s ease; }
-.pagination button:hover:not(:disabled) { border-color: var(--green); background: var(--green-pale); }
-.pagination button:active:not(:disabled) { transform: scale(.97); }
-.pagination button:disabled { color: var(--muted); opacity: .7; cursor: not-allowed; }
-.page-indicator { color: var(--muted); font-size: 11px; }
 
 .site-footer { display: grid; gap: 10px; margin-top: 38px; padding: 17px 0 22px; border-top: 1px solid var(--line); color: var(--muted); font-size: 10px; line-height: 1.7; }
 .site-footer p { margin: 0; }

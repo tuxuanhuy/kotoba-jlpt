@@ -4,7 +4,7 @@ Kotoba is a Vietnamese-language, read-only Japanese vocabulary browser for JLPT 
 
 ## Features
 
-- Browse all five JLPT levels (7,808 vocabulary entries).
+- Browse all five JLPT levels (7,808 vocabulary entries), one randomly selected word at a time.
 - Search by Japanese spelling, kana reading, romaji, or English/Vietnamese meanings and glosses.
 - Read example sentences with furigana and English or Vietnamese translations; sentences without source-provided furigana are identified clearly.
 - Expand sense details to see glosses, part-of-speech labels, usage notes, and labels for dictionary metadata.
@@ -13,8 +13,8 @@ Kotoba is a Vietnamese-language, read-only Japanese vocabulary browser for JLPT 
 - Use a mobile-first responsive interface with sticky level navigation and search.
 - Switch between light/dark themes, follow the system setting by default, and navigate with the keyboard.
 - See loading, offline/error, and empty-search states; motion respects reduced-motion settings.
-- Return to the top of long word lists with the floating back-to-top button.
-- Paginate results without loading every word into the page at once.
+- Return to the top of the page with the floating back-to-top button.
+- Search within the selected level and choose another random matching word.
 
 The source dataset contains examples for 7,275 entries; 6,375 entries have at least one furigana-annotated example. Entries or sentences without source-provided examples or furigana are labeled in the app rather than filled with invented material. The `VI`/`EN` control changes example translations, meanings, sense glosses, and notes; POS and usage codes are preserved and shown with translated labels.
 

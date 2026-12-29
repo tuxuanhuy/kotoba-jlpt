@@ -84,7 +84,6 @@ const miscLabels = {
   uk: { en: "usually written in kana", vi: "Thường viết bằng kana" },
   yoji: { en: "four-character idiom", vi: "Thành ngữ bốn chữ" },
 };
-const pageSize = 24;
 const elements = {
   levels: document.querySelector("#level-list"),
   title: document.querySelector("#level-title"),
@@ -93,9 +92,9 @@ const elements = {
   search: document.querySelector("#search-input"),
   summary: document.querySelector("#results-summary"),
   list: document.querySelector("#word-list"),
+  randomWord: document.querySelector("#random-word-button"),
   empty: document.querySelector("#empty-state"),
   error: document.querySelector("#error-state"),
-  pagination: document.querySelector("#pagination"),
   retry: document.querySelector("#retry-button"),
   themeToggle: document.querySelector("#theme-toggle"),
   backToTop: document.querySelector("#back-to-top"),
@@ -116,7 +115,7 @@ const state = {
   level: "N5",
   words: [],
   query: "",
-  page: 1,
+  selectedWord: null,
   requestId: 0,
   language: readSavedLanguage(),
   vietnameseAvailable: false,
@@ -286,8 +285,8 @@ const levelCounts = { N5: 674, N4: 630, N3: 1658, N2: 1776, N1: 3070 };
 function selectLevel(level) {
   if (state.level === level) return;
   state.level = level;
-  state.page = 1;
   state.words = [];
+  state.selectedWord = null;
   renderLevels();
   loadLevel();
 }
@@ -307,7 +306,7 @@ async function loadLevel() {
   loading.firstElementChild.setAttribute("aria-hidden", "true");
   elements.list.setAttribute("aria-busy", "true");
   elements.list.replaceChildren(loading);
-  elements.pagination.replaceChildren();
+  elements.randomWord.disabled = true;
   elements.summary.textContent = "";
   elements.title.textContent = `Từ vựng ${state.level}`;
   elements.kicker.textContent = levels.find((level) => level.id === state.level).note;
@@ -321,6 +320,7 @@ async function loadLevel() {
     if (requestId !== state.requestId) return;
     state.searchIndex = createSearchIndex(words);
     state.words = words;
+    state.selectedWord = chooseRandomWord(getMatchingWords());
     renderLanguageControls();
     renderWords();
   } catch (error) {
@@ -466,39 +466,42 @@ function createWordCard(word, translationLanguage) {
   return card;
 }
 
-function renderPagination(totalPages) {
-  elements.pagination.replaceChildren();
-  if (totalPages <= 1) return;
+function getMatchingWords() {
+  return state.words.filter((word) => matchesSearch(word, state.query));
+}
 
-  const previous = makeElement("button", "", "← Trước");
-  previous.type = "button";
-  previous.disabled = state.page === 1;
-  previous.addEventListener("click", () => { state.page -= 1; renderWords(); });
-  const next = makeElement("button", "", "Tiếp →");
-  next.type = "button";
-  next.disabled = state.page === totalPages;
-  next.addEventListener("click", () => { state.page += 1; renderWords(); });
-  elements.pagination.append(previous, makeElement("span", "page-indicator", `${state.page} / ${totalPages}`), next);
+function chooseRandomWord(words, exclude = null) {
+  if (!words.length) return null;
+  const candidates = words.length > 1 && exclude
+    ? words.filter((word) => word !== exclude)
+    : words;
+  return candidates[Math.floor(Math.random() * candidates.length)];
 }
 
 function renderWords() {
-  const results = state.words.filter((word) => matchesSearch(word, state.query));
+  const results = getMatchingWords();
+  if (!results.includes(state.selectedWord)) state.selectedWord = chooseRandomWord(results);
   const translationLanguage = state.language === "vi" && state.vietnameseAvailable ? "vi" : "en";
-  const totalPages = Math.ceil(results.length / pageSize);
-  state.page = Math.min(state.page, Math.max(totalPages, 1));
-  const start = (state.page - 1) * pageSize;
   elements.list.setAttribute("aria-busy", "false");
-  elements.list.replaceChildren(...results.slice(start, start + pageSize).map((word) => createWordCard(word, translationLanguage)));
+  elements.list.replaceChildren(
+    ...(state.selectedWord ? [createWordCard(state.selectedWord, translationLanguage)] : []),
+  );
   elements.empty.hidden = results.length !== 0;
-  elements.summary.textContent = state.query
-    ? `${results.length.toLocaleString("vi-VN")} kết quả phù hợp`
-    : `Hiển thị ${Math.min(pageSize, results.length).toLocaleString("vi-VN")} trong ${results.length.toLocaleString("vi-VN")} từ`;
-  renderPagination(totalPages);
+  elements.randomWord.disabled = results.length < 2;
+  elements.summary.textContent = state.selectedWord
+    ? `Đang học: ${state.selectedWord.word} · ${state.query
+      ? `${results.length.toLocaleString("vi-VN")} từ phù hợp`
+      : `${state.words.length.toLocaleString("vi-VN")} từ ${state.level}`}`
+    : "";
 }
+
+elements.randomWord.addEventListener("click", () => {
+  state.selectedWord = chooseRandomWord(getMatchingWords(), state.selectedWord);
+  renderWords();
+});
 
 elements.search.addEventListener("input", () => {
   state.query = elements.search.value.trim().toLocaleLowerCase();
-  state.page = 1;
   if (state.words.length) renderWords();
 });
 elements.retry.addEventListener("click", loadLevel);
@@ -511,7 +514,6 @@ document.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && document.activeElement === elements.search) {
     elements.search.value = "";
     state.query = "";
-    state.page = 1;
     renderWords();
     elements.search.blur();
   }
