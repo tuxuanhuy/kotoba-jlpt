@@ -116,6 +116,8 @@ const state = {
   words: [],
   query: "",
   selectedWord: null,
+  remainingWords: [],
+  loadController: null,
   requestId: 0,
   language: readSavedLanguage(),
   vietnameseAvailable: false,
@@ -287,12 +289,17 @@ function selectLevel(level) {
   state.level = level;
   state.words = [];
   state.selectedWord = null;
+  state.remainingWords = [];
   renderLevels();
   loadLevel();
 }
 
 async function loadLevel() {
+  state.loadController?.abort();
   const requestId = ++state.requestId;
+  const controller = new AbortController();
+  state.loadController = controller;
+  const timeoutId = window.setTimeout(() => controller.abort(), 30000);
   elements.error.hidden = true;
   elements.empty.hidden = true;
   renderLanguageControls();
@@ -313,14 +320,14 @@ async function loadLevel() {
   elements.count.textContent = `${levelCounts[state.level].toLocaleString("vi-VN")} từ`;
 
   try {
-    const response = await fetch(`./data/${state.level.toLowerCase()}.json`);
+    const response = await fetch(`./data/${state.level.toLowerCase()}.json`, { signal: controller.signal });
     if (!response.ok) throw new Error(`Tải dữ liệu ${state.level} thất bại (${response.status}).`);
     const words = await response.json();
     if (!Array.isArray(words)) throw new Error(`Dữ liệu ${state.level} không đúng định dạng.`);
     if (requestId !== state.requestId) return;
     state.searchIndex = createSearchIndex(words);
     state.words = words;
-    state.selectedWord = chooseRandomWord(getMatchingWords());
+    resetRandomSequence(getMatchingWords());
     renderLanguageControls();
     renderWords();
   } catch (error) {
@@ -329,8 +336,14 @@ async function loadLevel() {
     elements.list.setAttribute("aria-busy", "false");
     elements.list.replaceChildren();
     elements.error.hidden = false;
+    elements.error.querySelector("span").textContent = controller.signal.aborted
+      ? "Tải dữ liệu mất quá lâu. Hãy kiểm tra kết nối rồi thử lại."
+      : "Hãy kiểm tra kết nối rồi thử tải lại trang.";
     elements.count.textContent = "";
     elements.summary.textContent = "";
+  } finally {
+    window.clearTimeout(timeoutId);
+    if (state.loadController === controller) state.loadController = null;
   }
 }
 
@@ -470,17 +483,38 @@ function getMatchingWords() {
   return state.words.filter((word) => matchesSearch(word, state.query));
 }
 
-function chooseRandomWord(words, exclude = null) {
-  if (!words.length) return null;
-  const candidates = words.length > 1 && exclude
-    ? words.filter((word) => word !== exclude)
-    : words;
-  return candidates[Math.floor(Math.random() * candidates.length)];
+function shuffleWords(words) {
+  const shuffled = [...words];
+  for (let index = shuffled.length - 1; index > 0; index -= 1) {
+    const swapIndex = Math.floor(Math.random() * (index + 1));
+    [shuffled[index], shuffled[swapIndex]] = [shuffled[swapIndex], shuffled[index]];
+  }
+  return shuffled;
+}
+
+function resetRandomSequence(words, currentWord = null) {
+  if (!words.length) {
+    state.selectedWord = null;
+    state.remainingWords = [];
+    return;
+  }
+
+  if (currentWord && words.includes(currentWord)) {
+    state.selectedWord = currentWord;
+    state.remainingWords = shuffleWords(words.filter((word) => word !== currentWord));
+    return;
+  }
+
+  state.remainingWords = shuffleWords(words);
+  state.selectedWord = state.remainingWords.pop();
 }
 
 function renderWords() {
   const results = getMatchingWords();
-  if (!results.includes(state.selectedWord)) state.selectedWord = chooseRandomWord(results);
+  if (!results.includes(state.selectedWord)) resetRandomSequence(results, state.selectedWord);
+  state.remainingWords = state.remainingWords.filter(
+    (word) => results.includes(word) && word !== state.selectedWord,
+  );
   const translationLanguage = state.language === "vi" && state.vietnameseAvailable ? "vi" : "en";
   elements.list.setAttribute("aria-busy", "false");
   elements.list.replaceChildren(
@@ -496,13 +530,22 @@ function renderWords() {
 }
 
 elements.randomWord.addEventListener("click", () => {
-  state.selectedWord = chooseRandomWord(getMatchingWords(), state.selectedWord);
+  const results = getMatchingWords();
+  let remaining = state.remainingWords.filter(
+    (word) => results.includes(word) && word !== state.selectedWord,
+  );
+  if (!remaining.length) remaining = shuffleWords(results.filter((word) => word !== state.selectedWord));
+  state.selectedWord = remaining.pop() ?? null;
+  state.remainingWords = remaining;
   renderWords();
 });
 
 elements.search.addEventListener("input", () => {
   state.query = elements.search.value.trim().toLocaleLowerCase();
-  if (state.words.length) renderWords();
+  if (state.words.length) {
+    resetRandomSequence(getMatchingWords(), state.selectedWord);
+    renderWords();
+  }
 });
 elements.retry.addEventListener("click", loadLevel);
 document.querySelector("#year").textContent = String(new Date().getFullYear());
@@ -514,6 +557,7 @@ document.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && document.activeElement === elements.search) {
     elements.search.value = "";
     state.query = "";
+    resetRandomSequence(getMatchingWords(), state.selectedWord);
     renderWords();
     elements.search.blur();
   }
