@@ -316,6 +316,7 @@ async function loadLevel() {
   elements.list.setAttribute("aria-busy", "true");
   elements.list.replaceChildren(loading);
   elements.randomWord.disabled = true;
+  elements.randomWord.hidden = Boolean(state.query);
   elements.summary.textContent = "";
   elements.title.textContent = `Từ vựng ${state.level}`;
   elements.kicker.textContent = levels.find((level) => level.id === state.level).note;
@@ -518,22 +519,28 @@ function resetRandomSequence(words, currentWord = null) {
 
 function renderWords() {
   const results = getMatchingWords();
-  if (!results.includes(state.selectedWord)) resetRandomSequence(results, state.selectedWord);
-  state.remainingWords = state.remainingWords.filter(
-    (word) => results.includes(word) && word !== state.selectedWord,
-  );
+  const searching = Boolean(state.query);
+  if (!searching) {
+    if (!results.includes(state.selectedWord)) resetRandomSequence(results, state.selectedWord);
+    state.remainingWords = state.remainingWords.filter(
+      (word) => results.includes(word) && word !== state.selectedWord,
+    );
+  }
   const translationLanguage = state.language === "vi" && state.vietnameseAvailable ? "vi" : "en";
   elements.list.setAttribute("aria-busy", "false");
-  elements.list.replaceChildren(
-    ...(state.selectedWord ? [createWordCard(state.selectedWord, translationLanguage)] : []),
-  );
+  elements.list.classList.toggle("search-results", searching);
+  const visibleWords = searching ? results : state.selectedWord ? [state.selectedWord] : [];
+  const cards = document.createDocumentFragment();
+  for (const word of visibleWords) cards.append(createWordCard(word, translationLanguage));
+  elements.list.replaceChildren(cards);
   elements.empty.hidden = results.length !== 0;
-  elements.randomWord.disabled = results.length < 2;
-  elements.summary.textContent = state.selectedWord
-    ? `Đang học: ${state.selectedWord.word} · ${state.query
-      ? `${results.length.toLocaleString("vi-VN")} từ phù hợp`
-      : `${state.words.length.toLocaleString("vi-VN")} từ ${state.level}`}`
-    : "";
+  elements.randomWord.hidden = searching;
+  elements.randomWord.disabled = searching || results.length < 2;
+  elements.summary.textContent = searching
+    ? `${results.length.toLocaleString("vi-VN")} từ phù hợp`
+    : state.selectedWord
+      ? `Đang học: ${state.selectedWord.word} · ${state.words.length.toLocaleString("vi-VN")} từ ${state.level}`
+      : "";
 }
 
 elements.randomWord.addEventListener("click", () => {
@@ -549,8 +556,9 @@ elements.randomWord.addEventListener("click", () => {
 
 elements.search.addEventListener("input", () => {
   state.query = elements.search.value.trim().toLocaleLowerCase();
+  elements.randomWord.hidden = Boolean(state.query);
   if (state.words.length) {
-    resetRandomSequence(getMatchingWords(), state.selectedWord);
+    if (!state.query) resetRandomSequence(getMatchingWords(), state.selectedWord);
     renderWords();
   }
 });

@@ -343,6 +343,7 @@ h1 span { color: var(--green); }
 }
 
 .word-list { display: grid; align-content: start; }
+.word-list.search-results .word-card { animation: none; }
 .word-card {
   min-width: 0;
   padding: 16px 14px;
