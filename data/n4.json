@@ -7,6 +7,9 @@
     "meanings": [
       "Ah"
     ],
+    "meanings_vi": [
+      "Than/ôi"
+    ],
     "level": "N4",
     "pos": [
       "int"
@@ -18,19 +21,28 @@
           "ah",
           "oh"
         ],
+        "glosses_vi": [
+          "ôi",
+          "ồ"
+        ],
         "pos": [
           "int"
         ],
-        "note": "expression of surprise, recollection, etc."
+        "note": "expression of surprise, recollection, etc.",
+        "note_vi": "Thể hiện sự ngạc nhiên, nhớ ra điều gì đó, v.v."
       },
       {
         "glosses": [
           "hey!"
         ],
+        "glosses_vi": [
+          "này!"
+        ],
         "pos": [
           "int"
         ],
-        "note": "used to get someone's attention"
+        "note": "used to get someone's attention",
+        "note_vi": "Dùng để thu hút sự chú ý của ai đó"
       }
     ],
     "examples": [
@@ -45,6 +57,7 @@
         "ja": "あ、上書きしちゃった。",
         "furigana": "あ、{上書|うわが}きしちゃった。",
         "en": "Uh oh, I saved over it.",
+        "vi": "Rất tiếc, mình đã ghi đè lên nó.",
         "tatoeba_id": 234770
       }
     ]
@@ -57,6 +70,9 @@
     "meanings": [
       "like that"
     ],
+    "meanings_vi": [
+      "như vậy"
+    ],
     "level": "N4",
     "pos": [
       "adv"
@@ -68,21 +84,28 @@
           "like that",
           "so"
         ],
+        "glosses_vi": [
+          "như vậy",
+          "thế thì"
+        ],
         "pos": [
           "adv"
         ],
-        "note": "used for something or someone distant from both speaker and listener"
+        "note": "used for something or someone distant from both speaker and listener",
+        "note_vi": "Dùng cho vật hay người xa cả người nói lẫn người nghe"
       }
     ],
     "examples": [
       {
         "ja": "ああ、ああいうふうにやるんだな。",
         "en": "Oh, so that's how you do it.",
+        "vi": "Ồ, ra là người ta làm thế này.",
         "tatoeba_id": 9628722
       },
       {
         "ja": "こう言う人もいれば、ああ言う人もいる。",
         "en": "Some say this, and others say that.",
+        "vi": "Người thì nói thế này, người thì nói thế kia.",
         "tatoeba_id": 224983
       }
     ]
@@ -94,6 +117,9 @@
     "romaji": "aisatsusuru",
     "meanings": [
       "to greet"
+    ],
+    "meanings_vi": [
+      "chào hỏi"
     ],
     "level": "N4",
     "pos": [
@@ -111,6 +137,13 @@
           "salute",
           "polite set phrase used when meeting or parting from someone"
         ],
+        "glosses_vi": [
+          "lời chào",
+          "lời chào hỏi",
+          "phép xưng hô",
+          "chào",
+          "câu nói lịch sự dùng khi gặp hoặc chia tay ai đó"
+        ],
         "pos": [
           "n",
           "vs",
@@ -121,6 +154,10 @@
         "glosses": [
           "speech (congratulatory or appreciative)",
           "address"
+        ],
+        "glosses_vi": [
+          "bài phát biểu (chúc mừng hoặc tri ân)",
+          "diễn văn"
         ],
         "pos": [
           "n",
@@ -133,6 +170,10 @@
           "reply",
           "response"
         ],
+        "glosses_vi": [
+          "lời đáp",
+          "phản hồi"
+        ],
         "pos": [
           "n",
           "vs",
@@ -142,6 +183,9 @@
       {
         "glosses": [
           "courtesy visit (to offer condolences, say congratulations, pay respect, introduce oneself, etc.)"
+        ],
+        "glosses_vi": [
+          "chuyến thăm xã giao (để chia buồn, chúc mừng, bày tỏ sự kính trọng, tự giới thiệu, v.v.)"
         ],
         "pos": [
           "n",
@@ -153,6 +197,10 @@
         "glosses": [
           "revenge",
           "retaliation"
+        ],
+        "glosses_vi": [
+          "trả thù",
+          "báo thù"
         ],
         "pos": [
           "n",
@@ -167,17 +215,24 @@
         "glosses": [
           "a fine thing to say"
         ],
+        "glosses_vi": [
+          "lời nói nhạt nhẽo"
+        ],
         "pos": [
           "exp"
         ],
         "misc": [
           "joc"
         ],
-        "note": "used sarcastically as a response to a rude remark; usu. in the form of ご挨拶"
+        "note": "used sarcastically as a response to a rude remark; usu. in the form of ご挨拶",
+        "note_vi": "Dùng mỉa mai để đáp lại một lời nhận xét thô lỗ; thường dùng dưới dạng ご挨拶"
       },
       {
         "glosses": [
           "dialoging (with another Zen practitioner to ascertain their level of enlightenment)"
+        ],
+        "glosses_vi": [
+          "đối thoại (với đồng tu Thiền để xem trình độ giác ngộ)"
         ],
         "pos": [
           "n"
@@ -185,12 +240,17 @@
         "misc": [
           "arch"
         ],
-        "note": "orig. meaning"
+        "note": "orig. meaning",
+        "note_vi": "Nghĩa gốc"
       },
       {
         "glosses": [
           "relationship (between people)",
           "connection"
+        ],
+        "glosses_vi": [
+          "mối quan hệ (giữa con người)",
+          "liên hệ"
         ],
         "pos": [
           "n"
@@ -205,6 +265,11 @@
           "mediation",
           "mediator"
         ],
+        "glosses_vi": [
+          "can thiệp",
+          "hòa giải",
+          "người hòa giải"
+        ],
         "pos": [
           "n"
         ],
@@ -218,12 +283,14 @@
         "ja": "私にあいさつするような人はいない。",
         "furigana": "{私|わたし}にあいさつするような{人|ひと}はいない。",
         "en": "There is no one to greet me.",
+        "vi": "Không có ai chào mình.",
         "tatoeba_id": 164846
       },
       {
         "ja": "お別れのあいさつに来ました。",
         "furigana": "お{別|わか}れのあいさつに{来|き}ました。",
         "en": "I've come to say goodbye.",
+        "vi": "Tôi đến để nói lời tạm biệt.",
         "tatoeba_id": 226674
       }
     ]
@@ -237,6 +304,11 @@
       "between",
       "interval",
       "while"
+    ],
+    "meanings_vi": [
+      "giữa",
+      "khoảng",
+      "trong khoảng"
     ],
     "level": "N4",
     "pos": [
@@ -252,6 +324,13 @@
           "distance",
           "stretch"
         ],
+        "glosses_vi": [
+          "không gian (ở giữa)",
+          "khe hở",
+          "khoảng cách",
+          "quãng",
+          "đoạn"
+        ],
         "pos": [
           "n"
         ]
@@ -262,6 +341,11 @@
           "duration",
           "interval"
         ],
+        "glosses_vi": [
+          "khoảng thời gian (trong khi)",
+          "thời lượng",
+          "khoảng"
+        ],
         "pos": [
           "n",
           "adv"
@@ -271,6 +355,9 @@
         "glosses": [
           "between (two parties or things)"
         ],
+        "glosses_vi": [
+          "giữa (hai bên hoặc hai vật)"
+        ],
         "pos": [
           "n"
         ]
@@ -278,6 +365,9 @@
       {
         "glosses": [
           "among (a group)"
+        ],
+        "glosses_vi": [
+          "trong (một nhóm)"
         ],
         "pos": [
           "n"
@@ -287,6 +377,10 @@
         "glosses": [
           "relations (between)",
           "relationship"
+        ],
+        "glosses_vi": [
+          "quan hệ (giữa)",
+          "mối quan hệ"
         ],
         "pos": [
           "n"
@@ -299,6 +393,12 @@
           "halfway",
           "middle ground"
         ],
+        "glosses_vi": [
+          "điểm giữa",
+          "trung bình",
+          "nửa chừng",
+          "điểm dung hòa"
+        ],
         "pos": [
           "n"
         ]
@@ -307,6 +407,10 @@
         "glosses": [
           "due to",
           "because of"
+        ],
+        "glosses_vi": [
+          "do",
+          "bởi vì"
         ],
         "pos": [
           "conj"
@@ -321,12 +425,14 @@
         "ja": "二人の間がしっくり行かない。",
         "furigana": "{二人|ふたり}の{間|あいだ}がしっくり{行|い}かない。",
         "en": "They don't get along together.",
+        "vi": "Hai người không hợp nhau.",
         "tatoeba_id": 75828
       },
       {
         "ja": "テニスは学生の間で大変人気がある。",
         "furigana": "テニスは{学生|がくせい}の{間|あいだ}で{大変|たいへん}{人気|にんき}がある。",
         "en": "Tennis is very popular among students.",
+        "vi": "Quần vợt rất được học sinh yêu thích.",
         "tatoeba_id": 202194
       }
     ]
@@ -339,6 +445,7 @@
     "meanings": [
       "to match"
     ],
+    "meanings_vi": ["phù hợp"],
     "level": "N4",
     "pos": [
       "v5u",
@@ -353,6 +460,7 @@
           "to unite",
           "to meet"
         ],
+        "glosses_vi": ["hợp lại", "hòa làm một", "đoàn kết", "gặp nhau"],
         "pos": [
           "v5u",
           "vi"
@@ -366,6 +474,7 @@
           "to agree with",
           "to be correct"
         ],
+        "glosses_vi": ["vừa", "khớp", "hợp", "phù hợp", "đúng"],
         "pos": [
           "v5u",
           "vi"
@@ -376,6 +485,7 @@
           "to be profitable",
           "to be equitable"
         ],
+        "glosses_vi": ["có lợi", "công bằng"],
         "pos": [
           "v5u",
           "vi"
@@ -386,11 +496,13 @@
           "to do ... to each other",
           "to do ... together"
         ],
+        "glosses_vi": ["làm ... cho nhau", "cùng làm ..."],
         "pos": [
           "aux-v",
           "v5u"
         ],
-        "note": "after the -masu stem of a verb"
+        "note": "after the -masu stem of a verb",
+        "note_vi": "Đặt sau dạng bỏ đuôi ます của động từ"
       }
     ],
     "examples": [
@@ -398,12 +510,14 @@
         "ja": "この白いコートはあなたによく合うでしょう。",
         "furigana": "この{白|しろ}いコートはあなたによく{合|あ}うでしょう。",
         "en": "This white coat will look very nice on you.",
+        "vi": "Chiếc áo khoác trắng này chắc sẽ rất đẹp trên bạn.",
         "tatoeba_id": 220206
       },
       {
         "ja": "目と目が合った。",
         "furigana": "{目|め}と{目|め}が{合|あ}った。",
         "en": "Their eyes met.",
+        "vi": "Hai người chạm mắt nhau.",
         "tatoeba_id": 79981
       }
     ]
@@ -416,6 +530,7 @@
     "meanings": [
       "infant"
     ],
+    "meanings_vi": ["trẻ sơ sinh"],
     "level": "N4",
     "pos": [
       "n"
@@ -430,6 +545,7 @@
           "baby",
           "infant"
         ],
+        "glosses_vi": ["em bé", "trẻ sơ sinh"],
         "pos": [
           "n"
         ]
@@ -440,12 +556,14 @@
         "ja": "その赤ちゃんは歯が生えはじめている。",
         "furigana": "その{赤|あか}ちゃんは{歯|は}が{生|は}えはじめている。",
         "en": "The baby is cutting his teeth.",
+        "vi": "Em bé đang mọc răng.",
         "tatoeba_id": 208598
       },
       {
         "ja": "この赤ちゃんは男ですか女ですか。",
         "furigana": "この{赤|あか}ちゃんは{男|おとこ}ですか{女|おんな}ですか。",
         "en": "Is this baby a he or a she?",
+        "vi": "Em bé này là bé trai hay bé gái?",
         "tatoeba_id": 220868
       }
     ]
@@ -458,6 +576,7 @@
     "meanings": [
       "to rise"
     ],
+    "meanings_vi": ["tăng lên"],
     "level": "N4",
     "pos": [
       "v5r",
@@ -473,6 +592,7 @@
           "to ascend",
           "to be raised"
         ],
+        "glosses_vi": ["tăng lên", "đi lên", "lên", "leo lên", "được nâng lên"],
         "pos": [
           "v5r",
           "vi"
@@ -484,6 +604,7 @@
           "to come in",
           "to go in"
         ],
+        "glosses_vi": ["đến (đặc biệt là từ ngoài vào)", "vào", "bước vào"],
         "pos": [
           "v5r",
           "vi"
@@ -494,6 +615,7 @@
           "to enter (a school)",
           "to advance to the next grade"
         ],
+        "glosses_vi": ["vào (trường)", "lên lớp"],
         "pos": [
           "v5r",
           "vi"
@@ -505,6 +627,7 @@
           "to come ashore",
           "to be washed ashore"
         ],
+        "glosses_vi": ["lên khỏi (mặt nước)", "lên bờ", "bị sóng dạt vào bờ"],
         "pos": [
           "v5r",
           "vi"
@@ -516,6 +639,7 @@
           "to surface from the sea (e.g. of a corpse)",
           "to rise to the surface"
         ],
+        "glosses_vi": ["nổi lên mặt nước", "nổi lên trên biển (như xác chết)", "trồi lên mặt"],
         "pos": [
           "v5r",
           "vi"
@@ -527,17 +651,20 @@
           "to be raised (e.g. of a salary)",
           "to rise"
         ],
+        "glosses_vi": ["tăng", "được tăng (như lương)", "tăng lên"],
         "pos": [
           "v5r",
           "vi"
         ],
-        "note": "occ. as 騰る in ref. to money"
+        "note": "occ. as 騰る in ref. to money",
+        "note_vi": "Thỉnh thoảng dùng 騰る khi nói về tiền"
       },
       {
         "glosses": [
           "to improve",
           "to make progress"
         ],
+        "glosses_vi": ["cải thiện", "tiến bộ"],
         "pos": [
           "v5r",
           "vi"
@@ -548,6 +675,7 @@
           "to be promoted",
           "to advance"
         ],
+        "glosses_vi": ["được thăng chức", "thăng tiến"],
         "pos": [
           "v5r",
           "vi"
@@ -557,6 +685,7 @@
         "glosses": [
           "to be made (of profit, etc.)"
         ],
+        "glosses_vi": ["được tạo ra (như lợi nhuận)"],
         "pos": [
           "v5r",
           "vi"
@@ -566,6 +695,7 @@
         "glosses": [
           "to occur (esp. of a favourable result)"
         ],
+        "glosses_vi": ["xảy ra (đặc biệt là kết quả thuận lợi)"],
         "pos": [
           "v5r",
           "vi"
@@ -575,11 +705,13 @@
         "glosses": [
           "to be adequate (to cover expenses, etc.)"
         ],
+        "glosses_vi": ["đủ (để trang trải chi phí, v.v.)"],
         "pos": [
           "v5r",
           "vi"
         ],
-        "note": "often as 〜で上がる"
+        "note": "often as 〜で上がる",
+        "note_vi": "Thường dùng dưới dạng 〜で上がる"
       },
       {
         "glosses": [
@@ -587,6 +719,7 @@
           "to be done",
           "to be over"
         ],
+        "glosses_vi": ["hoàn thành", "xong", "kết thúc"],
         "pos": [
           "v5r",
           "vi"
@@ -597,6 +730,7 @@
           "to stop (of rain)",
           "to clear up (of weather)"
         ],
+        "glosses_vi": ["tạnh (mưa)", "quang đãng (thời tiết)"],
         "pos": [
           "v5r",
           "vi"
@@ -609,6 +743,7 @@
           "to give out",
           "to die"
         ],
+        "glosses_vi": ["ngừng hoạt động", "dừng", "hỏng", "chết"],
         "pos": [
           "v5r",
           "vi"
@@ -618,6 +753,7 @@
         "glosses": [
           "to win (in a card game, etc.)"
         ],
+        "glosses_vi": ["thắng (trong trò chơi bài, v.v.)"],
         "pos": [
           "v5r",
           "vi"
@@ -628,6 +764,7 @@
           "to be spoken loudly",
           "to be raised loudly (of a voice)"
         ],
+        "glosses_vi": ["được nói to", "được nâng cao (giọng nói)"],
         "pos": [
           "v5r",
           "vi"
@@ -638,6 +775,7 @@
           "to get nervous",
           "to get stage fright"
         ],
+        "glosses_vi": ["bị căng thẳng", "nổi máu sân khấu"],
         "pos": [
           "v5r",
           "vi"
@@ -645,12 +783,14 @@
         "misc": [
           "col"
         ],
-        "note": "esp. アガる"
+        "note": "esp. アガる",
+        "note_vi": "Đặc biệt là アガる"
       },
       {
         "glosses": [
           "to be offered (to the gods, etc.)"
         ],
+        "glosses_vi": ["được dâng (cho thần linh, v.v.)"],
         "pos": [
           "v5r",
           "vi"
@@ -661,6 +801,7 @@
           "to go",
           "to visit"
         ],
+        "glosses_vi": ["đi", "ghé thăm"],
         "pos": [
           "v5r",
           "vi"
@@ -674,6 +815,7 @@
           "to eat",
           "to drink"
         ],
+        "glosses_vi": ["ăn", "uống"],
         "pos": [
           "v5r",
           "vt"
@@ -686,6 +828,7 @@
         "glosses": [
           "to serve (in one's master's home)"
         ],
+        "glosses_vi": ["phụng sự (trong nhà chủ)"],
         "pos": [
           "v5r",
           "vi"
@@ -697,6 +840,7 @@
           "to amuse oneself in a red light district",
           "to visit a brothel"
         ],
+        "glosses_vi": ["vào khu đèn đỏ", "chơi bời ở khu đèn đỏ", "ghé kỹ viện"],
         "pos": [
           "v5r",
           "vi"
@@ -708,6 +852,7 @@
           "to become excited",
           "to be in uproar (e.g. of a crowd)"
         ],
+        "glosses_vi": ["dậy mạnh mẽ (như tiếng nói khi hứng khởi)", "trở nên hứng khởi", "náo động (như đám đông)"],
         "pos": [
           "v5r",
           "vi"
@@ -718,31 +863,37 @@
           "to be complete",
           "to finish"
         ],
+        "glosses_vi": ["hoàn tất", "xong"],
         "pos": [
           "suf",
           "v5r"
         ],
-        "note": "after the -masu stem of a verb"
+        "note": "after the -masu stem of a verb",
+        "note_vi": "Sau dạng bỏ đuôi ます của động từ"
       },
       {
         "glosses": [
           "adds the connotation of an action happening strongly or violently"
         ],
+        "glosses_vi": ["thêm sắc thái hành động xảy ra mạnh mẽ hoặc dữ dội"],
         "pos": [
           "suf",
           "v5r"
         ],
-        "note": "after the -masu stem of a verb"
+        "note": "after the -masu stem of a verb",
+        "note_vi": "Sau dạng bỏ đuôi ます của động từ"
       },
       {
         "glosses": [
           "above",
           "north of"
         ],
+        "glosses_vi": ["phía trên", "phía bắc"],
         "pos": [
           "exp"
         ],
-        "note": "as ～上ル; in the Kyoto address system"
+        "note": "as ～上ル; in the Kyoto address system",
+        "note_vi": "Dùng dạng ～上ル trong hệ thống địa chỉ của Kyoto"
       }
     ],
     "examples": [
@@ -750,12 +901,14 @@
         "ja": "車のバッテリーが上がってるよ。",
         "furigana": "{車|くるま}のバッテリーが{上|あ}がってるよ。",
         "en": "The car battery is dead.",
+        "vi": "Ắc quy xe hết điện rồi.",
         "tatoeba_id": 149063
       },
       {
         "ja": "死体はまだ上がらない。",
         "furigana": "{死体|したい}はまだ{上|あ}がらない。",
         "en": "The drowned body has not been recovered.",
+        "vi": "Xác chết chìm vẫn chưa được trục vớt.",
         "tatoeba_id": 168122
       }
     ]
@@ -768,6 +921,7 @@
     "meanings": [
       "baby"
     ],
+    "meanings_vi": ["em bé"],
     "level": "N4",
     "pos": [
       "n"
@@ -782,6 +936,7 @@
           "baby",
           "infant"
         ],
+        "glosses_vi": ["em bé", "trẻ sơ sinh"],
         "pos": [
           "n"
         ]
@@ -791,12 +946,14 @@
       {
         "ja": "うちの赤ん坊は口をきくようになってきました。",
         "en": "Our baby is learning to speak.",
+        "vi": "Em bé nhà mình đã bắt đầu biết nói.",
         "tatoeba_id": 228187
       },
       {
         "ja": "赤ん坊はまだ歩くことができない。",
         "furigana": "{赤|あか}ん{坊|ぼう}はまだ{歩|ある}くことができない。",
         "en": "The baby is not capable of walking yet.",
+        "vi": "Em bé vẫn chưa thể tự đi.",
         "tatoeba_id": 142193
       }
     ]
@@ -810,6 +967,7 @@
       "to become empty",
       "to become vacant"
     ],
+    "meanings_vi": ["trống", "còn trống"],
     "level": "N4",
     "pos": [
       "v5k",
@@ -821,31 +979,37 @@
         "glosses": [
           "to open (e.g. doors)"
         ],
+        "glosses_vi": ["mở ra (như cửa)"],
         "pos": [
           "v5k",
           "vi"
         ],
-        "note": "esp. 開く"
+        "note": "esp. 開く",
+        "note_vi": "Đặc biệt là 開く"
       },
       {
         "glosses": [
           "to open (e.g. business, etc.)"
         ],
+        "glosses_vi": ["mở cửa (như kinh doanh, v.v.)"],
         "pos": [
           "v5k",
           "vi"
         ],
-        "note": "esp. 開く"
+        "note": "esp. 開く",
+        "note_vi": "Đặc biệt là 開く"
       },
       {
         "glosses": [
           "to be empty"
         ],
+        "glosses_vi": ["trống"],
         "pos": [
           "v5k",
           "vi"
         ],
-        "note": "esp. 空く"
+        "note": "esp. 空く",
+        "note_vi": "Đặc biệt là 空く"
       },
       {
         "glosses": [
@@ -853,51 +1017,61 @@
           "to be available",
           "to be free"
         ],
+        "glosses_vi": ["còn trống", "còn chỗ", "rảnh"],
         "pos": [
           "v5k",
           "vi"
         ],
-        "note": "esp. 空く"
+        "note": "esp. 空く",
+        "note_vi": "Đặc biệt là 空く"
       },
       {
         "glosses": [
           "to be open (e.g. neckline, etc.)"
         ],
+        "glosses_vi": ["hở (như cổ áo)"],
         "pos": [
           "v5k",
           "vi"
         ],
-        "note": "esp. 明く"
+        "note": "esp. 明く",
+        "note_vi": "Đặc biệt là 明く"
       },
       {
         "glosses": [
           "to have been opened (of one's eyes, mouth, etc.)"
         ],
+        "glosses_vi": ["đã mở (như mắt, miệng, v.v.)"],
         "pos": [
           "v5k",
           "vi"
         ],
-        "note": "esp. 明く"
+        "note": "esp. 明く",
+        "note_vi": "Đặc biệt là 明く"
       },
       {
         "glosses": [
           "to come to an end"
         ],
+        "glosses_vi": ["chấm dứt"],
         "pos": [
           "v5k",
           "vi"
         ],
-        "note": "esp. 明く"
+        "note": "esp. 明く",
+        "note_vi": "Đặc biệt là 明く"
       },
       {
         "glosses": [
           "to open (one's eyes, mouth, etc.)"
         ],
+        "glosses_vi": ["mở (mắt, miệng, v.v.)"],
         "pos": [
           "v5k",
           "vt"
         ],
-        "note": "esp. 明く"
+        "note": "esp. 明く",
+        "note_vi": "Đặc biệt là 明く"
       },
       {
         "glosses": [
@@ -905,6 +1079,7 @@
           "to form a gap",
           "to have an interval (between events)"
         ],
+        "glosses_vi": ["có lỗ", "tạo khe hở", "có khoảng trống (giữa các sự kiện)"],
         "pos": [
           "v5k",
           "vi"
@@ -916,11 +1091,13 @@
         "ja": "放課後は空いてますか？",
         "furigana": "{放課後|ほうかご}は{空|あ}いてますか？",
         "en": "Are you free after school?",
+        "vi": "Sau giờ học bạn có rảnh không?",
         "tatoeba_id": 82709
       },
       {
         "ja": "いつも何曜日なら空いていますか？",
         "en": "What day are you usually free?",
+        "vi": "Ngày nào trong tuần bạn thường rảnh?",
         "tatoeba_id": 74746
       }
     ]
@@ -933,6 +1110,7 @@
     "meanings": [
       "accessory"
     ],
+    "meanings_vi": ["phụ kiện"],
     "level": "N4",
     "pos": [
       "n"
@@ -944,6 +1122,7 @@
           "accessory (fashion)",
           "jewelry"
         ],
+        "glosses_vi": ["phụ kiện (thời trang)", "đồ trang sức"],
         "pos": [
           "n"
         ]
@@ -952,6 +1131,7 @@
         "glosses": [
           "accessory (audio, car, camera, etc.)"
         ],
+        "glosses_vi": ["phụ kiện (âm thanh, ô tô, máy ảnh, v.v.)"],
         "pos": [
           "n"
         ]
@@ -962,12 +1142,14 @@
         "ja": "この服にはどんなアクセサリーを付けるの？",
         "furigana": "この{服|ふく}にはどんなアクセサリーを{付|つ}けるの？",
         "en": "What sort of jewelry are you going to wear with this dress?",
+        "vi": "Bạn định đeo phụ kiện gì với chiếc váy này?",
         "tatoeba_id": 219960
       },
       {
         "ja": "彼女は服にアクセサリーを付けている。",
         "furigana": "{彼女|かのじょ}は{服|ふく}にアクセサリーを{付|つ}けている。",
         "en": "She is wearing accessories.",
+        "vi": "Cô ấy đang đeo phụ kiện.",
         "tatoeba_id": 86846
       }
     ]
@@ -981,6 +1163,7 @@
       "shallow",
       "superficial"
     ],
+    "meanings_vi": ["nông", "nông cạn"],
     "level": "N4",
     "pos": [
       "adj-i"
@@ -992,6 +1175,7 @@
           "shallow",
           "superficial"
         ],
+        "glosses_vi": ["nông", "nông cạn"],
         "pos": [
           "adj-i"
         ]
@@ -1003,6 +1187,7 @@
           "pale (colour)",
           "inadequate (knowledge)"
         ],
+        "glosses_vi": ["nhẹ (vết thương)", "nông (giấc ngủ)", "nhạt (màu sắc)", "chưa đầy đủ (kiến thức)"],
         "pos": [
           "adj-i"
         ]
@@ -1013,6 +1198,7 @@
           "early",
           "young"
         ],
+        "glosses_vi": ["ngắn (thời gian)", "sớm", "non trẻ"],
         "pos": [
           "adj-i"
         ]
@@ -1023,12 +1209,14 @@
         "ja": "この川はあそこで浅くなっている。",
         "furigana": "この{川|かわ}はあそこで{浅|あさ}くなっている。",
         "en": "This river becomes shallow at that point.",
+        "vi": "Con sông này nông dần ở chỗ đó.",
         "tatoeba_id": 220819
       },
       {
         "ja": "春はまだ浅かった。",
         "furigana": "{春|はる}はまだ{浅|あさ}かった。",
         "en": "The spring was still young.",
+        "vi": "Mùa xuân lúc đó vẫn còn non.",
         "tatoeba_id": 147609
       }
     ]
@@ -1041,6 +1229,7 @@
     "meanings": [
       "flavour"
     ],
+    "meanings_vi": ["hương vị"],
     "level": "N4",
     "pos": [
       "n"
@@ -1053,6 +1242,7 @@
           "flavour",
           "taste"
         ],
+        "glosses_vi": ["hương vị", "vị", "mùi vị"],
         "pos": [
           "n"
         ]
@@ -1064,6 +1254,7 @@
           "uniqueness",
           "attractiveness"
         ],
+        "glosses_vi": ["sức hút", "lôi cuốn", "tính độc đáo", "hấp dẫn"],
         "pos": [
           "n"
         ]
@@ -1073,6 +1264,7 @@
           "experience",
           "taste (e.g. of victory)"
         ],
+        "glosses_vi": ["trải nghiệm", "vị (như vị chiến thắng)"],
         "pos": [
           "n"
         ]
@@ -1084,6 +1276,7 @@
           "witty",
           "strange"
         ],
+        "glosses_vi": ["lanh lợi", "thông minh", "hóm hỉnh", "kỳ lạ"],
         "pos": [
           "adj-na"
         ]
@@ -1093,6 +1286,7 @@
           "aji",
           "position that has some lingering potential that may be exploited later in the game"
         ],
+        "glosses_vi": ["aji", "thế cờ còn tiềm lực có thể khai thác sau"],
         "pos": [
           "n"
         ]
@@ -1103,12 +1297,14 @@
         "ja": "このチーズはピリッとした味がする。",
         "furigana": "このチーズはピリッとした{味|あじ}がする。",
         "en": "This cheese has a sharp taste.",
+        "vi": "Loại phô mai này có vị cay nhẹ.",
         "tatoeba_id": 223564
       },
       {
         "ja": "彼は味のある人だ。",
         "furigana": "{彼|かれ}は{味|あじ}のある{人|ひと}だ。",
         "en": "He is quite a character.",
+        "vi": "Anh ta đúng là một nhân vật thú vị.",
         "tatoeba_id": 99750
       }
     ]
@@ -1121,6 +1317,7 @@
     "meanings": [
       "Asia"
     ],
+    "meanings_vi": ["Châu Á"],
     "level": "N4",
     "pos": [
       "n"
@@ -1131,6 +1328,7 @@
         "glosses": [
           "Asia"
         ],
+        "glosses_vi": ["Châu Á"],
         "pos": [
           "n"
         ],
@@ -1144,12 +1342,14 @@
         "ja": "ヨーロッパはアジアより人口が少ない。",
         "furigana": "ヨーロッパはアジアより{人口|じんこう}が{少|すく}ない。",
         "en": "Europe has a smaller population than Asia.",
+        "vi": "Châu Âu có dân số ít hơn Châu Á.",
         "tatoeba_id": 192848
       },
       {
         "ja": "アジアはオーストラリアよりはるかに大きい。",
         "furigana": "アジアはオーストラリアよりはるかに{大|おお}きい。",
         "en": "Asia is much larger than Australia.",
+        "vi": "Châu Á rộng lớn hơn Úc nhiều.",
         "tatoeba_id": 234480
       }
     ]
@@ -1162,6 +1362,7 @@
     "meanings": [
       "tomorrow"
     ],
+    "meanings_vi": ["ngày mai"],
     "level": "N4",
     "pos": [
       "n",
@@ -1173,6 +1374,7 @@
         "glosses": [
           "tomorrow"
         ],
+        "glosses_vi": ["ngày mai"],
         "pos": [
           "n",
           "adv"
@@ -1182,6 +1384,7 @@
         "glosses": [
           "near future"
         ],
+        "glosses_vi": ["tương lai gần"],
         "pos": [
           "n",
           "adv"
@@ -1193,11 +1396,13 @@
         "ja": "あしたは一日中ひまです。",
         "furigana": "あしたは{一日中|いちにちじゅう}ひまです。",
         "en": "I'll be free all day tomorrow.",
+        "vi": "Ngày mai mình rảnh cả ngày.",
         "tatoeba_id": 234469
       },
       {
         "ja": "明日は雨天ではなかろうかと思う。",
         "en": "I'm afraid it will be rainy tomorrow.",
+        "vi": "Chắc ngày mai sẽ mưa.",
         "tatoeba_id": 80447
       }
     ]
@@ -1210,6 +1415,7 @@
     "meanings": [
       "play"
     ],
+    "meanings_vi": ["chơi"],
     "level": "N4",
     "pos": [
       "n"
@@ -1222,6 +1428,7 @@
           "playing",
           "game"
         ],
+        "glosses_vi": ["chơi", "trò chơi", "cuộc chơi"],
         "pos": [
           "n"
         ]
@@ -1234,6 +1441,7 @@
           "recreation",
           "diversion"
         ],
+        "glosses_vi": ["niềm vui", "giải trí", "sở thích", "chơi giải trí", "sự tiêu khiển"],
         "pos": [
           "n"
         ]
@@ -1243,6 +1451,7 @@
           "play (in a mechanism, e.g. a steering wheel)",
           "slack"
         ],
+        "glosses_vi": ["độ rơ (trong cơ cấu, như vô lăng)", "chùng"],
         "pos": [
           "n"
         ]
@@ -1252,6 +1461,7 @@
           "flexibility (in a performance, art, etc.)",
           "freedom"
         ],
+        "glosses_vi": ["độ linh hoạt (trong biểu diễn, nghệ thuật, v.v.)", "tự do"],
         "pos": [
           "n"
         ]
@@ -1260,6 +1470,7 @@
         "glosses": [
           "flyleaf"
         ],
+        "glosses_vi": ["trang bìa phụ"],
         "pos": [
           "n"
         ],
@@ -1273,12 +1484,14 @@
         "ja": "今度の旅行は仕事じゃなくて遊びです。",
         "furigana": "{今度|こんど}の{旅行|りょこう}は{仕事|しごと}じゃなくて{遊|あそ}びです。",
         "en": "Our next trip is for pleasure, not for work.",
+        "vi": "Chuyến đi tới đây của chúng tôi là để vui chơi, không phải công tác.",
         "tatoeba_id": 172116
       },
       {
         "ja": "次はどんな遊びをしようか。",
         "furigana": "{次|つぎ}はどんな{遊|あそ}びをしようか。",
         "en": "Which game shall we play next?",
+        "vi": "Tiếp theo chúng ta chơi trò gì?",
         "tatoeba_id": 150210
       }
     ]
@@ -1291,6 +1504,7 @@
     "meanings": [
       "to gather"
     ],
+    "meanings_vi": ["tụ tập"],
     "level": "N4",
     "pos": [
       "v5r",
@@ -1304,6 +1518,7 @@
           "to collect",
           "to assemble"
         ],
+        "glosses_vi": ["tụ tập", "gom lại", "tập hợp"],
         "pos": [
           "v5r",
           "vi"
@@ -1315,12 +1530,14 @@
         "ja": "通りに人がたくさん集まっている。",
         "furigana": "{通|とお}りに{人|ひと}がたくさん{集|あつ}まっている。",
         "en": "There is a crowd of people on the street.",
+        "vi": "Đám đông đang tụ tập trên phố.",
         "tatoeba_id": 125642
       },
       {
         "ja": "たくさんの学生がそこに集まった。",
         "furigana": "たくさんの{学生|がくせい}がそこに{集|あつ}まった。",
         "en": "Dozens of students gathered there.",
+        "vi": "Rất nhiều học sinh đã tập trung ở đó.",
         "tatoeba_id": 203798
       }
     ]
@@ -1333,6 +1550,7 @@
     "meanings": [
       "to collect something"
     ],
+    "meanings_vi": ["gom lại"],
     "level": "N4",
     "pos": [
       "v1",
@@ -1347,6 +1565,7 @@
           "to assemble",
           "to get (things, people, etc.) together"
         ],
+        "glosses_vi": ["tập hợp", "gom", "tụ lại", "thu thập (đồ vật, người, v.v.)"],
         "pos": [
           "v1",
           "vt"
@@ -1357,6 +1576,7 @@
           "to raise (money)",
           "to gather (e.g. funds)"
         ],
+        "glosses_vi": ["quyên góp (tiền)", "gom (như quỹ)"],
         "pos": [
           "v1",
           "vt"
@@ -1368,6 +1588,7 @@
           "to draw (attention)",
           "to attract (e.g. an audience)"
         ],
+        "glosses_vi": ["thu hút (như sự nổi tiếng)", "gây (chú ý)", "thu hút (như khán giả)"],
         "pos": [
           "v1",
           "vt"
@@ -1379,12 +1600,14 @@
         "ja": "毎週月曜日にゴミを集めにきます。",
         "furigana": "{毎週|まいしゅう}{月曜日|げつようび}にゴミを{集|あつ}めにきます。",
         "en": "They collect our garbage every Monday.",
+        "vi": "Họ đến thu rác mỗi thứ Hai.",
         "tatoeba_id": 81356
       },
       {
         "ja": "このテレビ番組がいま人気を集めています。",
         "furigana": "このテレビ{番組|ばんぐみ}がいま{人気|にんき}を{集|あつ}めています。",
         "en": "This TV show is catching on now.",
+        "vi": "Chương trình truyền hình này đang trở nên phổ biến.",
         "tatoeba_id": 223491
       }
     ]
@@ -1397,6 +1620,7 @@
     "meanings": [
       "announcer"
     ],
+    "meanings_vi": ["phát thanh viên"],
     "level": "N4",
     "pos": [
       "n"
@@ -1410,6 +1634,7 @@
           "broadcaster",
           "reporter"
         ],
+        "glosses_vi": ["người dẫn chương trình", "MC", "phát thanh viên", "phóng viên"],
         "pos": [
           "n"
         ]
@@ -1418,6 +1643,7 @@
         "glosses": [
           "in-house television talent who does on-location fluff pieces for variety shows"
         ],
+        "glosses_vi": ["nhân vật truyền hình nội bộ thực hiện các phóng sự nhẹ cho chương trình giải trí"],
         "pos": [
           "n"
         ]
@@ -1428,12 +1654,14 @@
         "ja": "あの子のお母さんはアナウンサーです。",
         "furigana": "あの{子|こ}のお{母|かあ}さんはアナウンサーです。",
         "en": "The mother of that child is an announcer.",
+        "vi": "Mẹ của đứa trẻ kia là phát thanh viên.",
         "tatoeba_id": 230976
       },
       {
         "ja": "アナウンサーは早口が出来る。",
         "furigana": "アナウンサーは{早口|はやくち}が{出来|でき}る。",
         "en": "The announcer can talk rapidly.",
+        "vi": "Người dẫn chương trình có thể nói rất nhanh.",
         "tatoeba_id": 234281
       }
     ]
@@ -1446,6 +1674,7 @@
     "meanings": [
       "Africa"
     ],
+    "meanings_vi": ["Châu Phi"],
     "level": "N4",
     "pos": [
       "n"
@@ -1456,6 +1685,7 @@
         "glosses": [
           "Africa"
         ],
+        "glosses_vi": ["Châu Phi"],
         "pos": [
           "n"
         ],
@@ -1469,12 +1699,14 @@
         "ja": "アフリカにはたくさんの自然がある。",
         "furigana": "アフリカにはたくさんの{自然|しぜん}がある。",
         "en": "Africa has a lot of nature.",
+        "vi": "Châu Phi có nhiều cảnh thiên nhiên.",
         "tatoeba_id": 230388
       },
       {
         "ja": "これらの鳥は冬には北アフリカに渡る。",
         "furigana": "これらの{鳥|とり}は{冬|ふゆ}には{北|きた}アフリカに{渡|わた}る。",
         "en": "These birds migrate to North Africa in winter.",
+        "vi": "Những con chim này di cư tới Bắc Phi vào mùa đông.",
         "tatoeba_id": 217817
       }
     ]
@@ -1487,6 +1719,7 @@
     "meanings": [
       "America"
     ],
+    "meanings_vi": ["Mỹ"],
     "level": "N4",
     "pos": [
       "n"
@@ -1500,6 +1733,7 @@
           "US",
           "USA"
         ],
+        "glosses_vi": ["Hợp chúng quốc Hoa Kỳ", "Hoa Kỳ", "Mỹ", "USA"],
         "pos": [
           "n"
         ],
@@ -1513,6 +1747,7 @@
           "America (land mass)",
           "the Americas"
         ],
+        "glosses_vi": ["Châu Mỹ (vùng đất)", "các châu Mỹ"],
         "pos": [
           "n"
         ],
@@ -1526,12 +1761,14 @@
         "ja": "私は去年の秋にアメリカにいった。",
         "furigana": "{私|わたし}は{去年|きょねん}の{秋|あき}にアメリカにいった。",
         "en": "I went to America last fall.",
+        "vi": "Mùa thu năm ngoái tôi đã đến Mỹ.",
         "tatoeba_id": 157652
       },
       {
         "ja": "私はアメリカにいったことがない。",
         "furigana": "{私|わたし}はアメリカにいったことがない。",
         "en": "I have never gone to America.",
+        "vi": "Tôi chưa từng đến Mỹ.",
         "tatoeba_id": 161524
       }
     ]
@@ -1544,6 +1781,7 @@
     "meanings": [
       "to apologize"
     ],
+    "meanings_vi": ["xin lỗi"],
     "level": "N4",
     "pos": [
       "v5r",
@@ -1556,6 +1794,7 @@
         "glosses": [
           "to apologize (apologise)"
         ],
+        "glosses_vi": ["xin lỗi"],
         "pos": [
           "v5r",
           "vt",
@@ -1567,6 +1806,7 @@
           "to refuse",
           "to decline"
         ],
+        "glosses_vi": ["từ chối", "khước từ"],
         "pos": [
           "v5r",
           "vt",
@@ -1583,6 +1823,7 @@
           "to be at a loss",
           "to be stumped (by)"
         ],
+        "glosses_vi": ["không chịu nổi", "bị đánh bại (bởi)", "lúng túng", "bí (trước)"],
         "pos": [
           "v5r",
           "vi"
@@ -1597,12 +1838,14 @@
         "ja": "私は彼女に謝らなければならない。",
         "furigana": "{私|わたし}は{彼女|かのじょ}に{謝|あやま}らなければならない。",
         "en": "I must make an apology to her.",
+        "vi": "Tôi phải xin lỗi cô ấy.",
         "tatoeba_id": 153353
       },
       {
         "ja": "アンは遅刻したので先生に謝った。",
         "furigana": "アンは{遅刻|ちこく}したので{先生|せんせい}に{謝|あやま}った。",
         "en": "Ann apologized to her teacher for coming to school late.",
+        "vi": "Ann xin lỗi thầy vì đã đến lớp muộn.",
         "tatoeba_id": 229479
       }
     ]
@@ -1615,6 +1858,7 @@
     "meanings": [
       "alcohol"
     ],
+    "meanings_vi": ["rượu"],
     "level": "N4",
     "pos": [
       "n"
@@ -1625,6 +1869,7 @@
         "glosses": [
           "alcohol"
         ],
+        "glosses_vi": ["rượu"],
         "pos": [
           "n"
         ]
@@ -1634,6 +1879,7 @@
           "alcoholic drink",
           "alcohol"
         ],
+        "glosses_vi": ["đồ uống có cồn", "rượu"],
         "pos": [
           "n"
         ]
@@ -1642,6 +1888,7 @@
         "glosses": [
           "(alcohol-based) hand sanitizer"
         ],
+        "glosses_vi": ["nước rửa tay (có cồn)"],
         "pos": [
           "n"
         ],
@@ -1655,12 +1902,14 @@
         "ja": "彼はアルコールを一切飲まない。",
         "furigana": "{彼|かれ}はアルコールを{一切|いっさい}{飲|の}まない。",
         "en": "He never drinks alcohol.",
+        "vi": "Anh ta không uống rượu chút nào.",
         "tatoeba_id": 114774
       },
       {
         "ja": "このビールはアルコール分が５％だ。",
         "furigana": "このビールはアルコール{分|ぶん}が５％だ。",
         "en": "This beer contains 5% alcohol.",
+        "vi": "Bia này có nồng độ cồn 5%.",
         "tatoeba_id": 223288
       }
     ]
@@ -1673,6 +1922,7 @@
     "meanings": [
       "part-time job"
     ],
+    "meanings_vi": ["công việc bán thời gian"],
     "level": "N4",
     "pos": [
       "n",
@@ -1686,6 +1936,7 @@
           "part-time job",
           "side job"
         ],
+        "glosses_vi": ["công việc bán thời gian", "công việc thêm"],
         "pos": [
           "n",
           "vs",
@@ -1696,6 +1947,7 @@
         "glosses": [
           "part-time worker"
         ],
+        "glosses_vi": ["người làm bán thời gian"],
         "pos": [
           "n"
         ]
@@ -1710,6 +1962,7 @@
     "meanings": [
       "relief"
     ],
+    "meanings_vi": ["thư thái"],
     "level": "N4",
     "pos": [
       "n",
@@ -1728,6 +1981,7 @@
           "assurance",
           "confidence"
         ],
+        "glosses_vi": ["yên tâm", "cảm giác nhẹ nhõm", "an toàn", "bảo đảm", "sự chắc chắn", "tin tưởng"],
         "pos": [
           "n",
           "adj-na",
@@ -1741,12 +1995,14 @@
         "ja": "その知らせを聞いて安心した。",
         "furigana": "その{知|し}らせを{聞|き}いて{安心|あんしん}した。",
         "en": "It was a relief to hear the news.",
+        "vi": "Nghe tin đó thật an lòng.",
         "tatoeba_id": 207932
       },
       {
         "ja": "あいつに仕事を任せておけば安心だ。",
         "furigana": "あいつに{仕事|しごと}を{任|まか}せておけば{安心|あんしん}だ。",
         "en": "You can trust him with any job.",
+        "vi": "Giao việc gì cho hắn cũng yên tâm.",
         "tatoeba_id": 234664
       }
     ]
@@ -1759,6 +2015,7 @@
     "meanings": [
       "safety"
     ],
+    "meanings_vi": ["sự an toàn"],
     "level": "N4",
     "pos": [
       "n",
@@ -1771,6 +2028,7 @@
           "safety",
           "security"
         ],
+        "glosses_vi": ["an toàn", "bảo an"],
         "pos": [
           "n",
           "adj-na"
@@ -1782,12 +2040,14 @@
         "ja": "私たちは思っているほど安全ではない。",
         "furigana": "{私|わたし}たちは{思|おも}っているほど{安全|あんぜん}ではない。",
         "en": "We are not all that safe.",
+        "vi": "Chúng ta không an toàn đến mức mình tưởng.",
         "tatoeba_id": 165729
       },
       {
         "ja": "この川で泳ぐのは、安全ですか。",
         "furigana": "この{川|かわ}で{泳|およ}ぐのは、{安全|あんぜん}ですか。",
         "en": "Is it safe to swim in this river?",
+        "vi": "Bơi ở con sông này có an toàn không?",
         "tatoeba_id": 220834
       }
     ]
@@ -1800,6 +2060,7 @@
     "meanings": [
       "such"
     ],
+    "meanings_vi": ["như vậy"],
     "level": "N4",
     "pos": [
       "adj-pn"
@@ -1814,22 +2075,26 @@
           "such",
           "so"
         ],
+        "glosses_vi": ["loại đó", "kiểu đó", "như vậy", "như thế", "vậy"],
         "pos": [
           "adj-pn"
         ],
-        "note": "about something or someone distant from both speaker and listener, or about a situation unfamiliar to both speaker and listener"
+        "note": "about something or someone distant from both speaker and listener, or about a situation unfamiliar to both speaker and listener",
+        "note_vi": "Nói về vật hay người xa cả người nói lẫn người nghe, hoặc tình huống mà cả hai đều không quen thuộc"
       }
     ],
     "examples": [
       {
         "ja": "２度とあんなことをするな。",
         "en": "Don't ever do that kind of thing again.",
+        "vi": "Đừng bao giờ làm lại chuyện kiểu đó.",
         "tatoeba_id": 235424
       },
       {
         "ja": "あんないい男そうそういないぞ！！",
         "furigana": "あんないい{男|おとこ}そうそういないぞ！！",
         "en": "There aren't many blokes that nice!",
+        "vi": "Không dễ gì có ai tốt như vậy đâu!",
         "tatoeba_id": 75577
       }
     ]
@@ -1844,6 +2109,7 @@
       "leading (the way)",
       "to guide"
     ],
+    "meanings_vi": ["hướng dẫn", "dẫn đường", "chỉ dẫn"],
     "level": "N4",
     "pos": [
       "n",
@@ -1858,6 +2124,7 @@
           "leading (the way)",
           "showing around"
         ],
+        "glosses_vi": ["hướng dẫn", "dẫn đường", "chỉ dẫn tham quan"],
         "pos": [
           "n",
           "vs",
@@ -1870,6 +2137,7 @@
           "notice",
           "notification"
         ],
+        "glosses_vi": ["thông tin", "thông báo", "yêu cầu báo tin"],
         "pos": [
           "n",
           "vs",
@@ -1881,6 +2149,7 @@
           "announcement (of a visitor's arrival)",
           "informing (someone) of a visitor's arrival"
         ],
+        "glosses_vi": ["thông báo (khách đã đến)", "báo cho ai biết khách đã đến"],
         "pos": [
           "n"
         ]
@@ -1889,6 +2158,7 @@
         "glosses": [
           "invitation"
         ],
+        "glosses_vi": ["lời mời"],
         "pos": [
           "n",
           "vs",
@@ -1900,10 +2170,12 @@
           "acquaintance",
           "knowledge"
         ],
+        "glosses_vi": ["người quen", "kiến thức"],
         "pos": [
           "n"
         ],
-        "note": "as ご〜"
+        "note": "as ご〜",
+        "note_vi": "Dùng dưới dạng ご〜"
       }
     ],
     "examples": [
@@ -1911,12 +2183,14 @@
         "ja": "彼は町を案内してくれた。",
         "furigana": "{彼|かれ}は{町|まち}を{案内|あんない}してくれた。",
         "en": "He showed me around the city.",
+        "vi": "Anh ấy đã dẫn tôi tham quan khắp thành phố.",
         "tatoeba_id": 102086
       },
       {
         "ja": "私をあちこちに案内してください。",
         "furigana": "{私|わたし}をあちこちに{案内|あんない}してください。",
         "en": "Please show me around.",
+        "vi": "Hãy dẫn tôi đi tham quan xung quanh.",
         "tatoeba_id": 152174
       }
     ]
@@ -1929,6 +2203,7 @@
     "meanings": [
       "less than"
     ],
+    "meanings_vi": ["dưới"],
     "level": "N4",
     "pos": [
       "n-suf"
@@ -1943,6 +2218,7 @@
           "... and below",
           "... or fewer"
         ],
+        "glosses_vi": ["không vượt quá ...", "không quá ...", "... trở xuống", "... trở xuống", "... hoặc ít hơn"],
         "pos": [
           "n-suf"
         ]
@@ -1954,6 +2230,7 @@
           "beneath",
           "less than"
         ],
+        "glosses_vi": ["dưới (một tiêu chuẩn, mức, v.v.)", "dưới", "bên dưới", "ít hơn"],
         "pos": [
           "n-suf"
         ]
@@ -1965,6 +2242,7 @@
           "the rest",
           "followed by ..."
         ],
+        "glosses_vi": ["nội dung sau", "được đề cập dưới đây", "phần còn lại", "kế tiếp ..."],
         "pos": [
           "n",
           "adj-no"
@@ -1975,10 +2253,12 @@
           "including ...",
           "... and other (employees, officials, etc.)"
         ],
+        "glosses_vi": ["bao gồm ...", "... và những người khác (nhân viên, quan chức, v.v.)"],
         "pos": [
           "n-suf"
         ],
-        "note": "used to refer to all members of a group, starting with the head or principal figure"
+        "note": "used to refer to all members of a group, starting with the head or principal figure",
+        "note_vi": "Dùng để chỉ mọi thành viên trong nhóm, bắt đầu từ người đứng đầu hoặc nhân vật chính"
       }
     ],
     "examples": [
@@ -1986,12 +2266,14 @@
         "ja": "それは千円以下では買えません。",
         "furigana": "それは{千円|せんえん}{以下|いか}では{買|か}えません。",
         "en": "You can't buy it under 1,000 yen.",
+        "vi": "Không thể mua nó với giá dưới 1.000 yen.",
         "tatoeba_id": 205034
       },
       {
         "ja": "以下の通り注文いたします。",
         "furigana": "{以下|いか}の{通|とお}り{注文|ちゅうもん}いたします。",
         "en": "I would like to place an order for the following.",
+        "vi": "Xin đặt mua theo các mặt hàng sau.",
         "tatoeba_id": 191220
       }
     ]
@@ -2004,6 +2286,7 @@
     "meanings": [
       "with the exception of"
     ],
+    "meanings_vi": ["ngoại trừ"],
     "level": "N4",
     "pos": [
       "n-suf"
@@ -2019,6 +2302,7 @@
           "besides",
           "in addition to"
         ],
+        "glosses_vi": ["loại trừ", "ngoại trừ", "ngoài", "khác với", "bên cạnh", "thêm vào"],
         "pos": [
           "n-suf"
         ]
@@ -2027,6 +2311,7 @@
         "glosses": [
           "outside (a boundary, scope, etc.)"
         ],
+        "glosses_vi": ["bên ngoài (ranh giới, phạm vi, v.v.)"],
         "pos": [
           "n-suf"
         ]
@@ -2037,12 +2322,14 @@
         "ja": "仕事以外で、スーツを着たりする？",
         "furigana": "{仕事|しごと}{以外|いがい}で、スーツを{着|き}たりする？",
         "en": "Do you wear a suit outside of work?",
+        "vi": "Ngoài lúc đi làm, bạn có mặc vest không?",
         "tatoeba_id": 10632011
       },
       {
         "ja": "その仕事以外ならなんでもやる。",
         "furigana": "その{仕事|しごと}{以外|いがい}ならなんでもやる。",
         "en": "I'll do anything but that job.",
+        "vi": "Tôi sẽ làm bất cứ việc gì trừ việc đó.",
         "tatoeba_id": 210309
       }
     ]
@@ -2055,6 +2342,7 @@
     "meanings": [
       "medical science"
     ],
+    "meanings_vi": ["khoa học y học"],
     "level": "N4",
     "pos": [
       "n"
@@ -2066,6 +2354,7 @@
           "medicine",
           "medical science"
         ],
+        "glosses_vi": ["y học", "khoa học y tế"],
         "pos": [
           "n"
         ]
@@ -2076,12 +2365,14 @@
         "ja": "二人の医者が医学の話をしていた。",
         "furigana": "{二人|ふたり}の{医者|いしゃ}が{医学|いがく}の{話|はなし}をしていた。",
         "en": "Two doctors were talking shop.",
+        "vi": "Hai bác sĩ đang trao đổi chuyên môn.",
         "tatoeba_id": 123119
       },
       {
         "ja": "私はアメリカで医学を学ぶつもりだったんですが。",
         "furigana": "{私|わたし}はアメリカで{医学|いがく}を{学|まな}ぶつもりだったんですが。",
         "en": "I intended to study medicine in America.",
+        "vi": "Tôi từng định sang Mỹ học y.",
         "tatoeba_id": 161527
       }
     ]
@@ -2094,6 +2385,7 @@
     "meanings": [
       "to live"
     ],
+    "meanings_vi": ["sống"],
     "level": "N4",
     "pos": [
       "v1",
@@ -2106,6 +2398,7 @@
           "to live",
           "to exist"
         ],
+        "glosses_vi": ["sống", "tồn tại"],
         "pos": [
           "v1",
           "vi"
@@ -2116,6 +2409,7 @@
           "to make a living",
           "to subsist"
         ],
+        "glosses_vi": ["mưu sinh", "sống qua ngày"],
         "pos": [
           "v1",
           "vi"
@@ -2127,6 +2421,7 @@
           "to be in use",
           "to function"
         ],
+        "glosses_vi": ["có hiệu lực", "đang được dùng", "hoạt động"],
         "pos": [
           "v1",
           "vi"
@@ -2137,6 +2432,7 @@
           "to come to life",
           "to be enlivened"
         ],
+        "glosses_vi": ["trở nên sống động", "được khơi dậy"],
         "pos": [
           "v1",
           "vi"
@@ -2147,6 +2443,7 @@
           "to devote one's life (to)",
           "to live (for)"
         ],
+        "glosses_vi": ["hiến cả cuộc đời (cho)", "sống (vì)"],
         "pos": [
           "v1",
           "vi"
@@ -2157,6 +2454,7 @@
           "to lead (a life; e.g. of lies)",
           "to live through (e.g. a time)"
         ],
+        "glosses_vi": ["sống (như một cuộc đời; ví dụ đời gian dối)", "sống qua (như một thời kỳ)"],
         "pos": [
           "v1",
           "vt"
@@ -2166,6 +2464,7 @@
         "glosses": [
           "to be alive (of a group of stones)"
         ],
+        "glosses_vi": ["còn có thể chơi (một nhóm quân cờ)"],
         "pos": [
           "v1",
           "vi"
@@ -2175,6 +2474,7 @@
         "glosses": [
           "to be safe (of a baserunner)"
         ],
+        "glosses_vi": ["về an toàn (cầu thủ chạy sân)"],
         "pos": [
           "v1",
           "vi"
@@ -2186,12 +2486,14 @@
         "ja": "過去じゃなくて、今を生きないと。",
         "furigana": "{過去|かこ}じゃなくて、{今|いま}を{生|い}きないと。",
         "en": "You must live in the present, not in the past.",
+        "vi": "Phải sống vì hiện tại, chứ không phải quá khứ.",
         "tatoeba_id": 10485092
       },
       {
         "ja": "日本人は米を食べて生きている。",
         "furigana": "{日本人|にほんじん}は{米|こめ}を{食|た}べて{生|い}きている。",
         "en": "The Japanese live on rice.",
+        "vi": "Người Nhật sống chủ yếu bằng cơm.",
         "tatoeba_id": 122230
       }
     ]
@@ -2204,6 +2506,7 @@
     "meanings": [
       "opinion"
     ],
+    "meanings_vi": ["ý kiến"],
     "level": "N4",
     "pos": [
       "n"
@@ -2216,6 +2519,7 @@
           "view",
           "comment"
         ],
+        "glosses_vi": ["ý kiến", "quan điểm", "nhận xét"],
         "pos": [
           "n"
         ]
@@ -2229,6 +2533,7 @@
           "cautioning",
           "warning"
         ],
+        "glosses_vi": ["lời mắng", "lời quở trách", "lời khiển trách", "lời khuyên răn", "lời cảnh báo", "cảnh báo"],
         "pos": [
           "n",
           "vs",
@@ -2242,12 +2547,14 @@
         "ja": "ここではどんどん意見をおっしゃってかまいません。",
         "furigana": "ここではどんどん{意見|いけん}をおっしゃってかまいません。",
         "en": "You can speak out freely here.",
+        "vi": "Ở đây bạn có thể thoải mái nêu ý kiến.",
         "tatoeba_id": 224623
       },
       {
         "ja": "私はそれがよい意見だと思います。",
         "furigana": "{私|わたし}はそれがよい{意見|いけん}だと{思|おも}います。",
         "en": "I consider that a good opinion.",
+        "vi": "Tôi cho rằng đó là ý kiến hay.",
         "tatoeba_id": 159778
       }
     ]
@@ -2260,6 +2567,7 @@
     "meanings": [
       "stone"
     ],
+    "meanings_vi": ["đá"],
     "level": "N4",
     "pos": [
       "n"
@@ -2272,6 +2580,7 @@
           "rock",
           "pebble"
         ],
+        "glosses_vi": ["đá", "tảng đá", "đá cuội"],
         "pos": [
           "n"
         ]
@@ -2281,6 +2590,7 @@
           "jewel",
           "precious stone"
         ],
+        "glosses_vi": ["ngọc", "đá quý"],
         "pos": [
           "n"
         ]
@@ -2289,6 +2599,7 @@
         "glosses": [
           "flint (in a lighter)"
         ],
+        "glosses_vi": ["đá lửa (trong bật lửa)"],
         "pos": [
           "n"
         ]
@@ -2299,6 +2610,7 @@
           "stone (in go, etc.)",
           "disc (in Othello)"
         ],
+        "glosses_vi": ["quân cờ tròn", "quân cờ (cờ vây, v.v.)", "quân cờ (cờ Othello)"],
         "pos": [
           "n"
         ]
@@ -2308,6 +2620,7 @@
           "stone (in the bladder, kidney etc.)",
           "calculus"
         ],
+        "glosses_vi": ["sỏi (bàng quang, thận, v.v.)", "dị vật vôi hóa"],
         "pos": [
           "n"
         ]
@@ -2318,12 +2631,14 @@
         "ja": "私にはこの石は持ち上がらない。",
         "furigana": "{私|わたし}にはこの{石|いし}は{持|も}ち{上|あ}がらない。",
         "en": "I cannot lift this stone.",
+        "vi": "Tôi không nhấc nổi viên đá này.",
         "tatoeba_id": 164717
       },
       {
         "ja": "私にはこの石を持ち上げる力がない。",
         "furigana": "{私|わたし}にはこの{石|いし}を{持|も}ち{上|あ}げる{力|ちから}がない。",
         "en": "I have no strength to lift this stone.",
+        "vi": "Tôi không đủ sức nhấc viên đá này.",
         "tatoeba_id": 164718
       }
     ]
@@ -2336,6 +2651,7 @@
     "meanings": [
       "to tease"
     ],
+    "meanings_vi": ["bắt nạt"],
     "level": "N4",
     "pos": [
       "v1",
@@ -2356,6 +2672,7 @@
           "to be cruel to",
           "to persecute"
         ],
+        "glosses_vi": ["ngược đãi", "bắt nạt", "tra tấn", "chọc ghẹo", "trêu chọc", "đối xử tàn nhẫn", "hành hạ"],
         "pos": [
           "v1",
           "vt"
@@ -2369,6 +2686,7 @@
           "to be tough on (e.g. one's body)",
           "to treat harshly"
         ],
+        "glosses_vi": ["đối xử khắc nghiệt (như với cơ thể)", "đãi ngược"],
         "pos": [
           "v1",
           "vt"
@@ -2383,12 +2701,14 @@
         "ja": "彼はよく友人をいじめたものだ。",
         "furigana": "{彼|かれ}はよく{友人|ゆうじん}をいじめたものだ。",
         "en": "He used to bully his friends.",
+        "vi": "Anh ta từng hay bắt nạt bạn bè.",
         "tatoeba_id": 110371
       },
       {
         "ja": "私は彼をいじめたことを後悔した。",
         "furigana": "{私|わたし}は{彼|かれ}をいじめたことを{後悔|こうかい}した。",
         "en": "I felt bad about picking on him.",
+        "vi": "Tôi hối hận vì đã bắt nạt anh ấy.",
         "tatoeba_id": 153660
       }
     ]
@@ -2402,6 +2722,7 @@
       "more than",
       "this is all"
     ],
+    "meanings_vi": ["trên", "hết"],
     "level": "N4",
     "pos": [
       "n-suf"
@@ -2416,6 +2737,7 @@
           "... and upwards",
           "... or more"
         ],
+        "glosses_vi": ["không ít hơn ...", "... trở lên", "... trở lên", "... trở lên", "... hoặc nhiều hơn"],
         "pos": [
           "n-suf"
         ]
@@ -2427,6 +2749,7 @@
           "more than",
           "further than"
         ],
+        "glosses_vi": ["vượt (như mong đợi)", "trên", "hơn", "xa hơn"],
         "pos": [
           "n-suf"
         ]
@@ -2438,6 +2761,7 @@
           "the aforementioned",
           "the foregoing"
         ],
+        "glosses_vi": ["phần trên", "được nêu ở trên", "đã nói ở trên", "phần trước"],
         "pos": [
           "adj-no",
           "n"
@@ -2450,11 +2774,13 @@
           "now that ...",
           "once ..."
         ],
+        "glosses_vi": ["bởi vì ...", "thấy rằng ...", "vì đã ...", "một khi ..."],
         "pos": [
           "n",
           "conj"
         ],
-        "note": "after a verb"
+        "note": "after a verb",
+        "note_vi": "Sau động từ"
       },
       {
         "glosses": [
@@ -2462,6 +2788,7 @@
           "that is the end",
           "the end"
         ],
+        "glosses_vi": ["hết", "đến đây là hết", "kết thúc"],
         "pos": [
           "exp"
         ]
@@ -2472,12 +2799,14 @@
         "ja": "以上ですか？",
         "furigana": "{以上|いじょう}ですか？",
         "en": "Is that all?",
+        "vi": "Hết rồi sao?",
         "tatoeba_id": 191216
       },
       {
         "ja": "必要以上にお金を使わないようにしなさい。",
         "furigana": "{必要|ひつよう}{以上|いじょう}にお{金|かね}を{使|つか}わないようにしなさい。",
         "en": "Try not to spend more money than is necessary.",
+        "vi": "Hãy tránh tiêu tiền nhiều hơn mức cần thiết.",
         "tatoeba_id": 85431
       }
     ]
@@ -2490,6 +2819,7 @@
     "meanings": [
       "to hurry"
     ],
+    "meanings_vi": ["vội"],
     "level": "N4",
     "pos": [
       "v5g",
@@ -2505,6 +2835,7 @@
           "to hasten",
           "to make something happen sooner"
         ],
+        "glosses_vi": ["vội", "chạy gấp", "khẩn trương", "làm cho việc gì xảy ra sớm hơn"],
         "pos": [
           "v5g",
           "vi",
@@ -2517,12 +2848,14 @@
         "ja": "ニックはバスに間に合うように急いだ。",
         "furigana": "ニックはバスに{間|ま}に{合|あ}うように{急|いそ}いだ。",
         "en": "Nick hurried to catch the bus.",
+        "vi": "Nick đã vội vã để kịp xe buýt.",
         "tatoeba_id": 198784
       },
       {
         "ja": "彼は駅へ急いだ。",
         "furigana": "{彼|かれ}は{駅|えき}へ{急|いそ}いだ。",
         "en": "He hurried to the station.",
+        "vi": "Anh ấy vội tới ga.",
         "tatoeba_id": 109595
       }
     ]
@@ -2535,6 +2868,7 @@
     "meanings": [
       "(humble) to do"
     ],
+    "meanings_vi": ["(khiêm nhường) làm"],
     "level": "N4",
     "pos": [
       "v5s",
@@ -2546,6 +2880,7 @@
         "glosses": [
           "to do"
         ],
+        "glosses_vi": ["làm"],
         "pos": [
           "v5s",
           "vt"
@@ -2561,12 +2896,14 @@
         "ja": "お取り寄せいたしましょうか。",
         "furigana": "お{取|と}り{寄|よ}せいたしましょうか。",
         "en": "Would you like me to order it?",
+        "vi": "Tôi đặt hàng giúp quý khách nhé?",
         "tatoeba_id": 227085
       },
       {
         "ja": "別紙の注文書の通り注文いたします。",
         "furigana": "{別紙|べっし}の{注文書|ちゅうもんしょ}の{通|とお}り{注文|ちゅうもん}いたします。",
         "en": "I have enclosed your order form.",
+        "vi": "Tôi xin đặt hàng theo phiếu đặt hàng đính kèm.",
         "tatoeba_id": 83397
       }
     ]
@@ -2579,6 +2916,7 @@
     "meanings": [
       "(humble) to receive"
     ],
+    "meanings_vi": ["(khiêm nhường) nhận"],
     "level": "N4",
     "pos": [
       "v5k",
@@ -2597,6 +2935,7 @@
           "to take",
           "to buy"
         ],
+        "glosses_vi": ["nhận", "được", "chấp nhận", "lấy", "mua"],
         "pos": [
           "v5k",
           "vt"
@@ -2611,6 +2950,7 @@
           "to eat",
           "to drink"
         ],
+        "glosses_vi": ["ăn", "uống"],
         "pos": [
           "v5k",
           "vt"
@@ -2627,6 +2967,7 @@
           "to wear (on one's head)",
           "to have (on top)"
         ],
+        "glosses_vi": ["được đội", "đội (trên đầu)", "có (ở trên)"],
         "pos": [
           "v5k",
           "vt"
@@ -2634,7 +2975,8 @@
         "misc": [
           "uk"
         ],
-        "note": "orig. meaning"
+        "note": "orig. meaning",
+        "note_vi": "Nghĩa gốc"
       },
       {
         "glosses": [
@@ -2642,6 +2984,7 @@
           "to live under (a ruler)",
           "to install (a president)"
         ],
+        "glosses_vi": ["có (như người đứng đầu)", "sống dưới thời (vua, v.v.)", "bầu (chủ tịch)"],
         "pos": [
           "v5k",
           "vt"
@@ -2654,6 +2997,7 @@
         "glosses": [
           "to get someone to do something"
         ],
+        "glosses_vi": ["nhờ ai làm gì"],
         "pos": [
           "aux-v",
           "v5k"
@@ -2662,7 +3006,8 @@
           "hum",
           "uk"
         ],
-        "note": "follows a verb in \"-te\" form"
+        "note": "follows a verb in \"-te\" form",
+        "note_vi": "Đặt sau động từ ở dạng て"
       }
     ],
     "examples": [
@@ -2670,12 +3015,14 @@
         "ja": "窓を開けていただけますか。",
         "furigana": "{窓|まど}を{開|あ}けていただけますか。",
         "en": "Do you mind opening the window?",
+        "vi": "Bạn có thể vui lòng mở cửa sổ giúp tôi không?",
         "tatoeba_id": 140362
       },
       {
         "ja": "雪をいただいた山が見える。",
         "furigana": "{雪|ゆき}をいただいた{山|やま}が{見|み}える。",
         "en": "We see a snow-capped mountain.",
+        "vi": "Chúng tôi nhìn thấy ngọn núi phủ tuyết.",
         "tatoeba_id": 141963
       }
     ]
@@ -2688,6 +3035,7 @@
     "meanings": [
       "once"
     ],
+    "meanings_vi": ["một lần"],
     "level": "N4",
     "pos": [
       "n",
@@ -2701,6 +3049,7 @@
           "one time",
           "on one occasion"
         ],
+        "glosses_vi": ["một lần", "một lần", "trong một dịp"],
         "pos": [
           "n",
           "adv"
@@ -2712,6 +3061,7 @@
           "one tone",
           "one musical interval"
         ],
+        "glosses_vi": ["một độ", "một âm", "một quãng nhạc"],
         "pos": [
           "n",
           "adv"
@@ -2723,12 +3073,14 @@
         "ja": "人間はこの世に一度しか生きない。",
         "furigana": "{人間|にんげん}はこの{世|よ}に{一度|いちど}しか{生|い}きない。",
         "en": "One lives but once in the world.",
+        "vi": "Con người chỉ sống một lần trên đời.",
         "tatoeba_id": 144317
       },
       {
         "ja": "週に一度でいいから運動しなさい。",
         "furigana": "{週|しゅう}に{一度|いちど}でいいから{運動|うんどう}しなさい。",
         "en": "Try to exercise at least once a week.",
+        "vi": "Hãy cố gắng tập thể dục ít nhất một lần một tuần.",
         "tatoeba_id": 148148
       }
     ]
@@ -2741,6 +3093,7 @@
     "meanings": [
       "with utmost effort"
     ],
+    "meanings_vi": ["hết sức"],
     "level": "N4",
     "pos": [
       "adv",
@@ -2759,6 +3112,7 @@
           "eagerly",
           "desperately"
         ],
+        "glosses_vi": ["rất chăm chỉ", "hết sức", "cố gắng hết sức", "với tất cả sức lực", "như để giữ mạng", "hăm hở", "cực lực"],
         "pos": [
           "adv",
           "adj-na",
@@ -2774,11 +3128,13 @@
         "ja": "もっと一生懸命勉強すべきだったのに。",
         "furigana": "もっと{一生懸命|いっしょうけんめい}{勉強|べんきょう}すべきだったのに。",
         "en": "You should have worked harder.",
+        "vi": "Lẽ ra bạn phải học chăm chỉ hơn.",
         "tatoeba_id": 193301
       },
       {
         "ja": "一生懸命走った。",
         "en": "I ran as fast as I could.",
+        "vi": "Tôi đã chạy hết tốc lực.",
         "tatoeba_id": 190415
       }
     ]
@@ -2791,6 +3147,7 @@
     "meanings": [
       "full"
     ],
+    "meanings_vi": ["đầy"],
     "level": "N4",
     "pos": [
       "adj-na",
@@ -2809,6 +3166,7 @@
           "bowlful",
           "spoonful"
         ],
+        "glosses_vi": ["một tách", "một ly", "một bát", "đầy một cốc", "đầy một ly", "đầy một bát", "đầy một muỗng"],
         "pos": [
           "n",
           "adj-no"
@@ -2818,6 +3176,7 @@
         "glosses": [
           "one drink (of alcohol)"
         ],
+        "glosses_vi": ["một ly rượu"],
         "pos": [
           "n"
         ]
@@ -2830,6 +3189,7 @@
           "crowded",
           "packed"
         ],
+        "glosses_vi": ["đầy", "được đổ đầy", "chật cứng", "đông đúc", "chật ních"],
         "pos": [
           "adj-na",
           "adj-no",
@@ -2846,6 +3206,7 @@
           "to the maximum",
           "as much as possible"
         ],
+        "glosses_vi": ["đầy đủ", "tới mức tối đa", "nhiều nhất có thể", "hết sức"],
         "pos": [
           "adv",
           "n-suf"
@@ -2860,6 +3221,7 @@
           "much",
           "many"
         ],
+        "glosses_vi": ["nhiều", "nhiều", "nhiều"],
         "pos": [
           "adv"
         ],
@@ -2872,6 +3234,7 @@
           "all of ...",
           "the entire ..."
         ],
+        "glosses_vi": ["toàn bộ ...", "toàn thể ..."],
         "pos": [
           "n-suf",
           "adv"
@@ -2884,6 +3247,7 @@
         "glosses": [
           "one (squid, octopus, crab, etc.)"
         ],
+        "glosses_vi": ["một con (mực, bạch tuộc, cua, v.v.)"],
         "pos": [
           "n"
         ]
@@ -2892,6 +3256,7 @@
         "glosses": [
           "one (boat)"
         ],
+        "glosses_vi": ["một chiếc (thuyền)"],
         "pos": [
           "n"
         ]
@@ -2902,12 +3267,14 @@
         "ja": "あなたは本をいっぱい持ってますね。",
         "furigana": "あなたは{本|ほん}をいっぱい{持|も}ってますね。",
         "en": "You have a lot of books.",
+        "vi": "Bạn có nhiều sách nhỉ.",
         "tatoeba_id": 231575
       },
       {
         "ja": "このボトルに水をいっぱい入れてください。",
         "furigana": "このボトルに{水|みず}をいっぱい{入|い}れてください。",
         "en": "Please fill this bottle with water.",
+        "vi": "Hãy đổ đầy nước vào chai này.",
         "tatoeba_id": 223142
       }
     ]
@@ -2920,6 +3287,7 @@
     "meanings": [
       "thread"
     ],
+    "meanings_vi": ["chỉ"],
     "level": "N4",
     "pos": [
       "n",
@@ -2933,6 +3301,7 @@
           "yarn",
           "string"
         ],
+        "glosses_vi": ["chỉ", "len", "dây"],
         "pos": [
           "n",
           "n-suf"
@@ -2944,12 +3313,14 @@
         "ja": "長い糸はからまりやすい。",
         "furigana": "{長|なが}い{糸|いと}はからまりやすい。",
         "en": "A long thread is easily entangled.",
+        "vi": "Sợi chỉ dài rất dễ bị rối.",
         "tatoeba_id": 125945
       },
       {
         "ja": "この糸はすぐもつれる。",
         "furigana": "この{糸|いと}はすぐもつれる。",
         "en": "This thread tangles easily.",
+        "vi": "Sợi chỉ này rất dễ rối.",
         "tatoeba_id": 221737
       }
     ]
@@ -2962,6 +3333,7 @@
     "meanings": [
       "within"
     ],
+    "meanings_vi": ["trong vòng"],
     "level": "N4",
     "pos": [
       "n",
@@ -2976,6 +3348,7 @@
           "inside of",
           "less than"
         ],
+        "glosses_vi": ["trong vòng", "bên trong", "không quá"],
         "pos": [
           "n",
           "n-suf",
@@ -2987,12 +3360,14 @@
       {
         "ja": "１週間以内に電話します。",
         "en": "I'll call you within a week.",
+        "vi": "Tôi sẽ gọi cho bạn trong vòng một tuần.",
         "tatoeba_id": 235752
       },
       {
         "ja": "一週間以内にその仕事を終えるでしょう。",
         "furigana": "{一週間|いっしゅうかん}{以内|いない}にその{仕事|しごと}を{終|お}えるでしょう。",
         "en": "I'll finish the work in a week or less.",
+        "vi": "Tôi có lẽ sẽ hoàn thành việc đó trong một tuần.",
         "tatoeba_id": 190564
       }
     ]
@@ -3005,6 +3380,7 @@
     "meanings": [
       "countryside"
     ],
+    "meanings_vi": ["nông thôn"],
     "level": "N4",
     "pos": [
       "n"
@@ -3017,6 +3393,7 @@
           "countryside",
           "the sticks"
         ],
+        "glosses_vi": ["vùng nông thôn", "nông thôn", "vùng thôn quê"],
         "pos": [
           "n"
         ]
@@ -3025,6 +3402,7 @@
         "glosses": [
           "hometown"
         ],
+        "glosses_vi": ["quê hương"],
         "pos": [
           "n"
         ]
@@ -3034,12 +3412,14 @@
       {
         "ja": "去年の夏、父の田舎に行きました。",
         "en": "I visited my father's hometown last summer.",
+        "vi": "Hè năm ngoái tôi đã về quê cha.",
         "tatoeba_id": 182223
       },
       {
         "ja": "私はむしろ田舎に一人で住みたい。",
         "furigana": "{私|わたし}はむしろ{田舎|いなか}に{一人|ひとり}で{住|す}みたい。",
         "en": "I would rather live alone in the country.",
+        "vi": "Tôi thà sống một mình ở nông thôn.",
         "tatoeba_id": 158823
       }
     ]
@@ -3052,6 +3432,7 @@
     "meanings": [
       "to pray"
     ],
+    "meanings_vi": ["cầu nguyện"],
     "level": "N4",
     "pos": [
       "v5r",
@@ -3065,6 +3446,7 @@
           "to say a prayer",
           "to say grace"
         ],
+        "glosses_vi": ["cầu nguyện", "khấn", "cầu phúc ẩm trước bữa ăn"],
         "pos": [
           "v5r",
           "vt"
@@ -3075,6 +3457,7 @@
           "to wish",
           "to hope"
         ],
+        "glosses_vi": ["ước", "mong"],
         "pos": [
           "v5r",
           "vt"
@@ -3086,12 +3469,14 @@
         "ja": "早くよくなられるように祈っています。",
         "furigana": "{早|はや}くよくなられるように{祈|いの}っています。",
         "en": "I hope you'll get well soon.",
+        "vi": "Tôi cầu mong bạn mau khỏe lại.",
         "tatoeba_id": 140573
       },
       {
         "ja": "彼は日に何度か祈る。",
         "furigana": "{彼|かれ}は{日|ひ}に{何度|なんど}か{祈|いの}る。",
         "en": "He prays several times a day.",
+        "vi": "Anh ấy cầu nguyện vài lần mỗi ngày.",
         "tatoeba_id": 101498
       }
     ]
@@ -3105,6 +3490,7 @@
       "(respectful) to be",
       "to come or to go"
     ],
+    "meanings_vi": ["(kính ngữ) là", "đến hoặc đi"],
     "level": "N4",
     "pos": [
       "v5aru",
@@ -3118,6 +3504,7 @@
           "to go",
           "to be (somewhere)"
         ],
+        "glosses_vi": ["đến", "đi", "ở (nơi nào đó)"],
         "pos": [
           "v5aru",
           "vi"
@@ -3130,6 +3517,7 @@
         "glosses": [
           "to be (doing)"
         ],
+        "glosses_vi": ["đang (làm)"],
         "pos": [
           "v5aru",
           "aux-v"
@@ -3137,19 +3525,22 @@
         "misc": [
           "hon"
         ],
-        "note": "after a -te form, or the particle \"de\""
+        "note": "after a -te form, or the particle \"de\"",
+        "note_vi": "Đặt sau dạng て hoặc trợ từ で"
       }
     ],
     "examples": [
       {
         "ja": "ごめんください。どなたかいらっしゃいませんか？",
         "en": "Excuse me. Is anyone home?",
+        "vi": "Xin phép. Có ai ở nhà không?",
         "tatoeba_id": 11469188
       },
       {
         "ja": "お誕生日はいつでいらっしゃいますか？",
         "furigana": "お{誕生日|たんじょうび}はいつでいらっしゃいますか？",
         "en": "When is your birthday?",
+        "vi": "Sinh nhật của ngài là khi nào?",
         "tatoeba_id": 13222290
       }
     ]
@@ -3163,6 +3554,7 @@
       "to plant",
       "to grow"
     ],
+    "meanings_vi": ["trồng", "nuôi"],
     "level": "N4",
     "pos": [
       "v1",
@@ -3176,6 +3568,7 @@
           "to grow",
           "to raise"
         ],
+        "glosses_vi": ["trồng", "nuôi", "cấy"],
         "pos": [
           "v1",
           "vt"
@@ -3188,6 +3581,7 @@
           "to implant",
           "to set (type)"
         ],
+        "glosses_vi": ["cấy", "ghép", "gắn", "sắp chữ"],
         "pos": [
           "v1",
           "vt"
@@ -3197,6 +3591,7 @@
         "glosses": [
           "to inoculate (e.g. an infectious agent)"
         ],
+        "glosses_vi": ["tiêm chủng (như tác nhân nhiễm trùng)"],
         "pos": [
           "v1",
           "vt"
@@ -3207,6 +3602,7 @@
           "to instill (idea, value, etc.)",
           "to inculcate"
         ],
+        "glosses_vi": ["thấm nhuần (ý tưởng, giá trị, v.v.)", "giáo dục sâu sắc"],
         "pos": [
           "v1",
           "vt"
@@ -3218,12 +3614,14 @@
         "ja": "春は木を植える時期です。",
         "furigana": "{春|はる}は{木|き}を{植|う}える{時期|じき}です。",
         "en": "Spring is the time to plant trees.",
+        "vi": "Mùa xuân là mùa trồng cây.",
         "tatoeba_id": 147600
       },
       {
         "ja": "私は庭にバラを植えた。",
         "furigana": "{私|わたし}は{庭|にわ}にバラを{植|う}えた。",
         "en": "I planted roses in the garden.",
+        "vi": "Tôi đã trồng hoa hồng trong vườn.",
         "tatoeba_id": 154971
       }
     ]
@@ -3237,6 +3635,7 @@
       "(humble) to visit",
       "(humble) to ask"
     ],
+    "meanings_vi": ["(khiêm nhường) ghé thăm", "(khiêm nhường) hỏi"],
     "level": "N4",
     "pos": [
       "v5u",
@@ -3254,6 +3653,7 @@
           "to pay a visit",
           "to wait on someone"
         ],
+        "glosses_vi": ["ghé thăm ai", "ghé đến một nơi", "đến thăm", "hầu hạ ai"],
         "pos": [
           "v5u",
           "vt"
@@ -3267,6 +3667,7 @@
           "to ask",
           "to inquire"
         ],
+        "glosses_vi": ["hỏi", "thẩm vấn"],
         "pos": [
           "v5u",
           "vt"
@@ -3280,6 +3681,7 @@
           "to hear",
           "to be told"
         ],
+        "glosses_vi": ["nghe", "được nghe bảo"],
         "pos": [
           "v5u",
           "vt"
@@ -3293,6 +3695,7 @@
           "to implore (a god for an oracle)",
           "to seek direction (from your superior)"
         ],
+        "glosses_vi": ["xin lời sấm (từ thần)", "xin chỉ dẫn (từ cấp trên)"],
         "pos": [
           "v5u",
           "vt"
@@ -3302,11 +3705,13 @@
         "glosses": [
           "to speak to (a large crowd at a theatre, etc.)"
         ],
+        "glosses_vi": ["nói trước (đám đông lớn ở nhà hát, v.v.)"],
         "pos": [
           "v5u",
           "vi"
         ],
-        "note": "from 御機嫌を伺う"
+        "note": "from 御機嫌を伺う",
+        "note_vi": "Xuất phát từ 御機嫌を伺う"
       }
     ],
     "examples": [
@@ -3314,11 +3719,13 @@
         "ja": "体重をおうかがいしてもよろしいですか。",
         "furigana": "{体重|たいじゅう}をおうかがいしてもよろしいですか。",
         "en": "May I ask you what your weight is?",
+        "vi": "Xin phép hỏi cân nặng của ngài?",
         "tatoeba_id": 137976
       },
       {
         "ja": "病気のため本日はうかがうことができませんでした。",
         "en": "On account of illness, I couldn't call on you today.",
+        "vi": "Hôm nay tôi không thể ghé thăm vì bị bệnh.",
         "tatoeba_id": 85264
       }
     ]
@@ -3332,6 +3739,7 @@
       "reception (desk)",
       "receptionist"
     ],
+    "meanings_vi": ["quầy lễ tân", "nhân viên lễ tân"],
     "level": "N4",
     "pos": [
       "n"
@@ -3345,35 +3753,41 @@
           "receptionist",
           "information clerk"
         ],
+        "glosses_vi": ["quầy lễ tân", "quầy thông tin", "nhân viên lễ tân", "nhân viên tiếp tân"],
         "pos": [
           "n"
         ],
-        "note": "esp. 受付"
+        "note": "esp. 受付",
+        "note_vi": "Đặc biệt là 受付"
       },
       {
         "glosses": [
           "receipt",
           "acceptance"
         ],
+        "glosses_vi": ["biên nhận", "tiếp nhận"],
         "pos": [
           "n",
           "vs",
           "vt",
           "vi"
         ],
-        "note": "esp. 受け付け"
+        "note": "esp. 受け付け",
+        "note_vi": "Đặc biệt là 受け付け"
       }
     ],
     "examples": [
       {
         "ja": "受付は二時半からです。",
         "en": "Registration starts at 2:30.",
+        "vi": "Việc tiếp nhận bắt đầu từ 2 giờ 30.",
         "tatoeba_id": 11394927
       },
       {
         "ja": "受付で入院の手続きをしてください。",
         "furigana": "{受付|うけつけ}で{入院|にゅういん}の{手続|てつづ}きをしてください。",
         "en": "You have to fill out an application for admission to the hospital at the front desk.",
+        "vi": "Bạn hãy làm thủ tục nhập viện tại quầy lễ tân.",
         "tatoeba_id": 148365
       }
     ]
@@ -3387,6 +3801,7 @@
       "to receive",
       "to take (a lesson or test)"
     ],
+    "meanings_vi": ["nhận", "tham gia (bài học hoặc kỳ thi)"],
     "level": "N4",
     "pos": [
       "v1",
@@ -3399,6 +3814,7 @@
           "to receive",
           "to get"
         ],
+        "glosses_vi": ["nhận", "được"],
         "pos": [
           "v1",
           "vt"
@@ -3408,6 +3824,7 @@
         "glosses": [
           "to catch (e.g. a ball)"
         ],
+        "glosses_vi": ["bắt (như bóng)"],
         "pos": [
           "v1",
           "vt"
@@ -3418,6 +3835,7 @@
           "to be struck by (wind, waves, sunlight, etc.)",
           "to take"
         ],
+        "glosses_vi": ["bị (gió, sóng, ánh nắng, v.v.) đánh vào", "chịu"],
         "pos": [
           "v1",
           "vt"
@@ -3430,6 +3848,7 @@
           "to suffer (an injury)",
           "to feel (influence)"
         ],
+        "glosses_vi": ["gánh chịu (thiệt hại)", "chịu (thua lỗ)", "bị (thương)", "chịu ảnh hưởng"],
         "pos": [
           "v1",
           "vt"
@@ -3442,6 +3861,7 @@
           "to accept (a request, challenge, offer, etc.)",
           "to take on"
         ],
+        "glosses_vi": ["trải qua (như phẫu thuật)", "tham gia (bài kiểm tra, đơn hàng, v.v.)", "chấp nhận (yêu cầu, thử thách, đề nghị, v.v.)", "nhận làm"],
         "pos": [
           "v1",
           "vt"
@@ -3452,6 +3872,7 @@
           "to be given (e.g. life, talent)",
           "to be bestowed with (e.g. a price)"
         ],
+        "glosses_vi": ["được ban (như sự sống, tài năng)", "được trao (như giải)"],
         "pos": [
           "v1",
           "vt"
@@ -3464,11 +3885,13 @@
           "to continue (a bloodline)",
           "to inherit (e.g. a trait) from"
         ],
+        "glosses_vi": ["theo sau", "kế tục (như cha mẹ)", "duy trì (dòng dõi)", "thừa hưởng (như đặc điểm)"],
         "pos": [
           "v1",
           "vt"
         ],
-        "note": "esp. 承ける if in kanji"
+        "note": "esp. 承ける if in kanji",
+        "note_vi": "Đặc biệt là 承ける khi viết bằng kanji"
       },
       {
         "glosses": [
@@ -3476,6 +3899,7 @@
           "to become popular",
           "to go down well"
         ],
+        "glosses_vi": ["được đón nhận nồng nhiệt", "trở nên phổ biến", "được lòng"],
         "pos": [
           "v1",
           "vi"
@@ -3483,7 +3907,8 @@
         "misc": [
           "uk"
         ],
-        "note": "esp. ウケる"
+        "note": "esp. ウケる",
+        "note_vi": "Đặc biệt là ウケる"
       },
       {
         "glosses": [
@@ -3491,6 +3916,7 @@
           "to find humorous",
           "to be amused (by)"
         ],
+        "glosses_vi": ["thấy buồn cười", "thấy hài hước", "cảm thấy vui (với)"],
         "pos": [
           "v1",
           "vi"
@@ -3499,13 +3925,15 @@
           "col",
           "uk"
         ],
-        "note": "esp. ウケる"
+        "note": "esp. ウケる",
+        "note_vi": "Đặc biệt là ウケる"
       },
       {
         "glosses": [
           "to face (e.g. south)",
           "to turn toward"
         ],
+        "glosses_vi": ["hướng (như về phía nam)", "quay về"],
         "pos": [
           "v1",
           "vt"
@@ -3515,11 +3943,13 @@
         "glosses": [
           "to obtain (a pawned item, etc.) by paying a fee"
         ],
+        "glosses_vi": ["lấy lại (đồ cầm, v.v.) bằng cách trả phí"],
         "pos": [
           "v1",
           "vt"
         ],
-        "note": "esp. 請ける if in kanji; now primarily used in compound words"
+        "note": "esp. 請ける if in kanji; now primarily used in compound words",
+        "note_vi": "Đặc biệt là 請ける khi viết bằng kanji; nay chủ yếu dùng trong từ ghép"
       },
       {
         "glosses": [
@@ -3527,6 +3957,7 @@
           "to respond",
           "to react"
         ],
+        "glosses_vi": ["đáp lại (nước đi của đối thủ)", "phản ứng", "ứng phó"],
         "pos": [
           "v1",
           "vi"
@@ -3537,6 +3968,7 @@
           "to be modified by",
           "to take as a modifier"
         ],
+        "glosses_vi": ["bị bổ nghĩa bởi", "được dùng làm bổ ngữ"],
         "pos": [
           "v1",
           "vt"
@@ -3548,12 +3980,14 @@
         "ja": "ヨットは風を受けて進んだ。",
         "furigana": "ヨットは{風|かぜ}を{受|う}けて{進|すす}んだ。",
         "en": "The yacht sailed before the wind.",
+        "vi": "Chiếc du thuyền chạy thuận gió.",
         "tatoeba_id": 192727
       },
       {
         "ja": "私はボールを片手で受けた。",
         "furigana": "{私|わたし}はボールを{片手|かたて}で{受|う}けた。",
         "en": "I caught the ball with one hand.",
+        "vi": "Tôi bắt bóng bằng một tay.",
         "tatoeba_id": 158945
       }
     ]

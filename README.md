@@ -5,9 +5,10 @@ Kotoba is a Vietnamese-language, read-only Japanese vocabulary browser for JLPT 
 ## Features
 
 - Browse all five JLPT levels (7,808 vocabulary entries).
-- Search by Japanese spelling, kana reading, romaji, or English meaning.
+- Search by Japanese spelling, kana reading, romaji, or English/Vietnamese meanings and glosses.
 - Read example sentences with furigana and English or Vietnamese translations; sentences without source-provided furigana are identified clearly.
-- Switch between `VI` and `EN`; the language preference is saved on the current device. Vietnamese is enabled for a JLPT level only when every example in that level has a translation.
+- Expand sense details to see glosses, part-of-speech labels, usage notes, and labels for dictionary metadata.
+- Switch between `VI` and `EN`; the language preference is saved on the current device. Vietnamese is enabled for a JLPT level only when its examples, word meanings, sense glosses, and notes are fully translated.
 - Open each Tatoeba example's source and contributor attribution.
 - Use a mobile-first responsive interface with sticky level navigation and search.
 - Switch between light/dark themes, follow the system setting by default, and navigate with the keyboard.
@@ -15,7 +16,7 @@ Kotoba is a Vietnamese-language, read-only Japanese vocabulary browser for JLPT 
 - Return to the top of long word lists with the floating back-to-top button.
 - Paginate results without loading every word into the page at once.
 
-The source dataset contains examples for 7,275 entries; 6,375 entries have at least one furigana-annotated example. Entries or sentences without source-provided examples or furigana are labeled in the app rather than filled with invented material. Dictionary glosses remain in English; the `VI`/`EN` control changes only example translations.
+The source dataset contains examples for 7,275 entries; 6,375 entries have at least one furigana-annotated example. Entries or sentences without source-provided examples or furigana are labeled in the app rather than filled with invented material. The `VI`/`EN` control changes example translations, meanings, sense glosses, and notes; POS and usage codes are preserved and shown with translated labels.
 
 ## Run locally
 

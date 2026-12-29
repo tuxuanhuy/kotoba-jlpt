@@ -7,6 +7,9 @@
     "meanings": [
       "love"
     ],
+    "meanings_vi": [
+      "tình yêu"
+    ],
     "level": "N3",
     "pos": [
       "n",
@@ -20,6 +23,11 @@
           "affection",
           "care"
         ],
+        "glosses_vi": [
+          "tình yêu",
+          "tình cảm",
+          "sự quan tâm"
+        ],
         "pos": [
           "n",
           "n-suf"
@@ -31,6 +39,11 @@
           "craving",
           "desire"
         ],
+        "glosses_vi": [
+          "sự gắn bó",
+          "khao khát",
+          "mong muốn"
+        ],
         "pos": [
           "n"
         ]
@@ -39,6 +52,9 @@
         "glosses": [
           "agape"
         ],
+        "glosses_vi": [
+          "tình yêu vô điều kiện"
+        ],
         "pos": [
           "n"
         ]
@@ -46,6 +62,9 @@
       {
         "glosses": [
           "Ireland"
+        ],
+        "glosses_vi": [
+          "Ai-len"
         ],
         "pos": [
           "n"
@@ -60,12 +79,14 @@
         "ja": "愛とは夢にまで彼女を見ることだ。",
         "furigana": "{愛|あい}とは{夢|ゆめ}にまで{彼女|かのじょ}を{見|み}ることだ。",
         "en": "Love is seeing her in your dreams.",
+        "vi": "Tình yêu là nhìn thấy cô ấy trong giấc mơ.",
         "tatoeba_id": 191561
       },
       {
         "ja": "彼ね、彼女に愛を打ち明けたのよ。",
         "furigana": "{彼|かれ}ね、{彼女|かのじょ}に{愛|あい}を{打|う}ち{明|あ}けたのよ。",
         "en": "He confessed his love for her.",
+        "vi": "Anh ấy thú nhận tình yêu dành cho cô ấy.",
         "tatoeba_id": 9785703
       }
     ]
@@ -78,6 +99,10 @@
     "meanings": [
       "greeting",
       "salutation"
+    ],
+    "meanings_vi": [
+      "lời chào",
+      "lời chào hỏi"
     ],
     "level": "N3",
     "pos": [
@@ -95,6 +120,13 @@
           "salute",
           "polite set phrase used when meeting or parting from someone"
         ],
+        "glosses_vi": [
+          "lời chào",
+          "lời chào",
+          "câu chào",
+          "cái chào",
+          "câu chào lịch sự khi gặp hoặc chia tay"
+        ],
         "pos": [
           "n",
           "vs",
@@ -105,6 +137,10 @@
         "glosses": [
           "speech (congratulatory or appreciative)",
           "address"
+        ],
+        "glosses_vi": [
+          "bài phát biểu (chúc mừng hoặc cảm tạ)",
+          "diễn văn"
         ],
         "pos": [
           "n",
@@ -117,6 +153,10 @@
           "reply",
           "response"
         ],
+        "glosses_vi": [
+          "lời đáp",
+          "phản hồi"
+        ],
         "pos": [
           "n",
           "vs",
@@ -126,6 +166,9 @@
       {
         "glosses": [
           "courtesy visit (to offer condolences, say congratulations, pay respect, introduce oneself, etc.)"
+        ],
+        "glosses_vi": [
+          "lời thăm hỏi (để chia buồn, chúc mừng, bày tỏ tôn kính, giới thiệu bản thân, v.v.)"
         ],
         "pos": [
           "n",
@@ -137,6 +180,10 @@
         "glosses": [
           "revenge",
           "retaliation"
+        ],
+        "glosses_vi": [
+          "trả thù",
+          "báo thù"
         ],
         "pos": [
           "n",
@@ -151,17 +198,24 @@
         "glosses": [
           "a fine thing to say"
         ],
+        "glosses_vi": [
+          "đúng là lời hay"
+        ],
         "pos": [
           "exp"
         ],
         "misc": [
           "joc"
         ],
-        "note": "used sarcastically as a response to a rude remark; usu. in the form of ご挨拶"
+        "note": "used sarcastically as a response to a rude remark; usu. in the form of ご挨拶",
+        "note_vi": "dùng mỉa mai để đáp lại lời lẽ thô lỗ; thường dưới dạng ご挨拶"
       },
       {
         "glosses": [
           "dialoging (with another Zen practitioner to ascertain their level of enlightenment)"
+        ],
+        "glosses_vi": [
+          "đối thoại (với một nhà thiền để xác định trình độ giác ngộ)"
         ],
         "pos": [
           "n"
@@ -169,12 +223,17 @@
         "misc": [
           "arch"
         ],
-        "note": "orig. meaning"
+        "note": "orig. meaning",
+        "note_vi": "nghĩa ban đầu"
       },
       {
         "glosses": [
           "relationship (between people)",
           "connection"
+        ],
+        "glosses_vi": [
+          "mối quan hệ (giữa con người)",
+          "liên hệ"
         ],
         "pos": [
           "n"
@@ -189,6 +248,11 @@
           "mediation",
           "mediator"
         ],
+        "glosses_vi": [
+          "sự can thiệp",
+          "hòa giải",
+          "người hòa giải"
+        ],
         "pos": [
           "n"
         ],
@@ -202,12 +266,14 @@
         "ja": "彼女はにっこり挨拶をした。",
         "furigana": "{彼女|かのじょ}はにっこり{挨拶|あいさつ}をした。",
         "en": "She greeted us with a smile.",
+        "vi": "Cô ấy mỉm cười chào chúng tôi.",
         "tatoeba_id": 91815
       },
       {
         "ja": "彼らは新年の挨拶をした。",
         "furigana": "{彼|かれ}らは{新年|しんねん}の{挨拶|あいさつ}をした。",
         "en": "They exchanged the New Year's greeting.",
+        "vi": "Họ chúc nhau năm mới.",
         "tatoeba_id": 96792
       }
     ]
@@ -221,6 +287,10 @@
       "love",
       "affection"
     ],
+    "meanings_vi": [
+      "tình yêu",
+      "tình cảm"
+    ],
     "level": "N3",
     "pos": [
       "n",
@@ -233,6 +303,10 @@
           "love",
           "affection"
         ],
+        "glosses_vi": [
+          "tình yêu",
+          "tình cảm"
+        ],
         "pos": [
           "n",
           "adj-no"
@@ -244,12 +318,14 @@
         "ja": "とりわけ子供たちは愛情を必要とする。",
         "furigana": "とりわけ{子供|こども}たちは{愛情|あいじょう}を{必要|ひつよう}とする。",
         "en": "Above all, children need love.",
+        "vi": "Đặc biệt, trẻ con cần tình yêu.",
         "tatoeba_id": 199691
       },
       {
         "ja": "愛情だけでは生きてはいけない。",
         "furigana": "{愛情|あいじょう}だけでは{生|い}きてはいけない。",
         "en": "You cannot live by love alone.",
+        "vi": "Con người không thể sống chỉ bằng tình yêu.",
         "tatoeba_id": 191530
       }
     ]
@@ -262,6 +338,10 @@
     "meanings": [
       "sign",
       "signal"
+    ],
+    "meanings_vi": [
+      "dấu hiệu",
+      "tín hiệu"
     ],
     "level": "N3",
     "pos": [
@@ -278,6 +358,11 @@
           "signal",
           "cue"
         ],
+        "glosses_vi": [
+          "dấu hiệu",
+          "tín hiệu",
+          "hiệu"
+        ],
         "pos": [
           "n",
           "vs",
@@ -291,12 +376,14 @@
         "ja": "すぐにゴーの合図をしてください。",
         "furigana": "すぐにゴーの{合図|あいず}をしてください。",
         "en": "Give us the sign to go soon.",
+        "vi": "Hãy ra hiệu cho chúng tôi bắt đầu sớm.",
         "tatoeba_id": 214957
       },
       {
         "ja": "彼は私が送った合図に反応した。",
         "furigana": "{彼|かれ}は{私|わたし}が{送|おく}った{合図|あいず}に{反応|はんのう}した。",
         "en": "He responded to the signal I gave.",
+        "vi": "Anh ấy đáp lại hiệu lệnh mà tôi đưa.",
         "tatoeba_id": 106385
       }
     ]
@@ -309,6 +396,9 @@
     "meanings": [
       "ice cream"
     ],
+    "meanings_vi": [
+      "kem"
+    ],
     "level": "N3",
     "pos": [
       "n"
@@ -319,6 +409,9 @@
         "glosses": [
           "ice cream"
         ],
+        "glosses_vi": [
+          "kem"
+        ],
         "pos": [
           "n"
         ]
@@ -328,12 +421,14 @@
       {
         "ja": "アイスクリームを３つください。",
         "en": "Give me three ice creams, please.",
+        "vi": "Cho tôi ba que kem, làm ơn.",
         "tatoeba_id": 234691
       },
       {
         "ja": "彼女はアイスクリームが好きだ。",
         "furigana": "{彼女|かのじょ}はアイスクリームが{好|す}きだ。",
         "en": "She has liking for ice cream.",
+        "vi": "Cô ấy thích kem.",
         "tatoeba_id": 93475
       }
     ]
@@ -346,6 +441,9 @@
     "meanings": [
       "to love"
     ],
+    "meanings_vi": [
+      "yêu"
+    ],
     "level": "N3",
     "pos": [
       "vs-s",
@@ -356,6 +454,9 @@
       {
         "glosses": [
           "to love"
+        ],
+        "glosses_vi": [
+          "yêu"
         ],
         "pos": [
           "vs-s",
@@ -368,11 +469,13 @@
         "ja": "親は子を愛する。",
         "furigana": "{親|おや}は{子|こ}を{愛|あい}する。",
         "en": "Parents love their children.",
+        "vi": "Cha mẹ yêu con cái.",
         "tatoeba_id": 144817
       },
       {
         "ja": "ロメオはジュリエットが愛している男だ。",
         "en": "Romeo is the man Juliet loves.",
+        "vi": "Romeo là người mà Juliet yêu.",
         "tatoeba_id": 192159
       }
     ]
@@ -387,6 +490,11 @@
       "partner",
       "company"
     ],
+    "meanings_vi": [
+      "người đồng hành",
+      "bạn đời",
+      "người bạn"
+    ],
     "level": "N3",
     "pos": [
       "n"
@@ -399,6 +507,11 @@
           "partner",
           "company"
         ],
+        "glosses_vi": [
+          "người đồng hành",
+          "đối tác",
+          "đồng bọn"
+        ],
         "pos": [
           "n"
         ]
@@ -409,6 +522,11 @@
           "addressee",
           "counterparty"
         ],
+        "glosses_vi": [
+          "bên kia",
+          "người nhận",
+          "đối tác"
+        ],
         "pos": [
           "n"
         ]
@@ -416,6 +534,9 @@
       {
         "glosses": [
           "opponent (sports, etc.)"
+        ],
+        "glosses_vi": [
+          "đối thủ (trong thể thao, v.v.)"
         ],
         "pos": [
           "n"
@@ -425,6 +546,10 @@
         "glosses": [
           "target (of an action)",
           "object (of one's attention)"
+        ],
+        "glosses_vi": [
+          "mục tiêu (của hành động)",
+          "đối tượng (được chú ý)"
         ],
         "pos": [
           "n"
@@ -436,12 +561,14 @@
         "ja": "あなたのダンスの相手はだれですか。",
         "furigana": "あなたのダンスの{相手|あいて}はだれですか。",
         "en": "Who is your dance partner?",
+        "vi": "Ai là bạn nhảy của bạn?",
         "tatoeba_id": 233505
       },
       {
         "ja": "彼は相手を打ち負かした。",
         "furigana": "{彼|かれ}は{相手|あいて}を{打|う}ち{負|ま}かした。",
         "en": "He got the better of his opponent.",
+        "vi": "Anh ấy đã đánh bại đối thủ.",
         "tatoeba_id": 102842
       }
     ]
@@ -11962,6 +12089,9 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "bơi lội"
         ]
       }
     ],
@@ -11970,15 +12100,21 @@
         "ja": "このごろは子供は学校で泳ぎを習う。",
         "furigana": "このごろは{子供|こども}は{学校|がっこう}で{泳|およ}ぎを{習|なら}う。",
         "en": "Children learn to swim in school today.",
-        "tatoeba_id": 223748
+        "tatoeba_id": 223748,
+        "vi": "Ngày nay trẻ em học bơi ở trường."
       },
       {
         "ja": "彼は泳ぎをこわがっている。",
         "furigana": "{彼|かれ}は{泳|およ}ぎをこわがっている。",
         "en": "He is afraid of swimming.",
-        "tatoeba_id": 109764
+        "tatoeba_id": 109764,
+        "vi": "Anh ấy sợ bơi."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "bơi lội"
+    ],
+    "note_vi": null
   },
   {
     "id": "ed0978af53",
@@ -12011,6 +12147,11 @@
         ],
         "misc": [
           "uk"
+        ],
+        "glosses_vi": [
+          "khoảng",
+          "chừng",
+          "xấp xỉ"
         ]
       },
       {
@@ -12024,6 +12165,11 @@
         ],
         "misc": [
           "uk"
+        ],
+        "glosses_vi": [
+          "nhìn chung",
+          "nói chung",
+          "thông thường"
         ]
       },
       {
@@ -12040,6 +12186,14 @@
         ],
         "misc": [
           "uk"
+        ],
+        "glosses_vi": [
+          "hoàn toàn",
+          "toàn vẹn",
+          "toàn bộ",
+          "không hề",
+          "không chút nào",
+          "không chút nào"
         ]
       },
       {
@@ -12053,6 +12207,10 @@
         ],
         "misc": [
           "uk"
+        ],
+        "glosses_vi": [
+          "đại cương",
+          "tóm tắt"
         ]
       }
     ],
@@ -12061,14 +12219,23 @@
         "ja": "それがどこにあるのか、およその見当はついている。",
         "furigana": "それがどこにあるのか、およその{見当|けんとう}はついている。",
         "en": "I have a rough idea where it is.",
-        "tatoeba_id": 205953
+        "tatoeba_id": 205953,
+        "vi": "Tôi có ít nhiều ước lượng về vị trí của nó."
       },
       {
         "ja": "私の体重はおよそ６０キロです。",
         "en": "I weigh about 60 kilos.",
-        "tatoeba_id": 163113
+        "tatoeba_id": 163113,
+        "vi": "Tôi nặng khoảng 60 kg."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "khoảng",
+      "chừng",
+      "nói chung",
+      "xấp xỉ"
+    ],
+    "note_vi": null
   },
   {
     "id": "0b4ca53eb6",
@@ -12100,6 +12267,15 @@
         "pos": [
           "v5s",
           "vt"
+        ],
+        "glosses_vi": [
+          "tác động",
+          "tác động",
+          "tác động",
+          "tác động",
+          "tác động",
+          "tác động",
+          "tác động"
         ]
       }
     ],
@@ -12108,15 +12284,23 @@
         "ja": "あなたに被害を及ぼそうなどとは夢にも思いませんでした。",
         "furigana": "あなたに{被害|ひがい}を{及|およ}ぼそうなどとは{夢|ゆめ}にも{思|おも}いませんでした。",
         "en": "Little did I dream of doing you any harm.",
-        "tatoeba_id": 233662
+        "tatoeba_id": 233662,
+        "vi": "Tôi đâu ngờ mình lại có thể làm tổn thương anh."
       },
       {
         "ja": "長雨は植物に害をおよぼす。",
         "furigana": "{長雨|ながあめ}は{植物|しょくぶつ}に{害|がい}をおよぼす。",
         "en": "A long spell of rainy weather is harmful to plants.",
-        "tatoeba_id": 125891
+        "tatoeba_id": 125891,
+        "vi": "Một đợt thời tiết mưa kéo dài có hại cho cây cối."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "tác động",
+      "gây ra",
+      "vận dụng"
+    ],
+    "note_vi": null
   },
   {
     "id": "cf3cbde2a8",
@@ -12148,6 +12332,11 @@
         "misc": [
           "uk",
           "hum"
+        ],
+        "glosses_vi": [
+          "ở",
+          "tồn tại",
+          "hiện hữu"
         ]
       },
       {
@@ -12158,7 +12347,10 @@
           "aux-v",
           "v5r"
         ],
-        "note": "after the -te form of a verb; indicates continuing action"
+        "note": "after the -te form of a verb; indicates continuing action",
+        "glosses_vi": [
+          "đang"
+        ]
       },
       {
         "glosses": [
@@ -12169,7 +12361,11 @@
           "aux-v",
           "v5r"
         ],
-        "note": "after the -te form of a verb; indicates continuing state"
+        "note": "after the -te form of a verb; indicates continuing state",
+        "glosses_vi": [
+          "đã",
+          "đã"
+        ]
       },
       {
         "glosses": [
@@ -12179,7 +12375,10 @@
           "suf",
           "v5r"
         ],
-        "note": "after the -masu stem of a verb; indicates contempt or disdain for another's actions"
+        "note": "after the -masu stem of a verb; indicates contempt or disdain for another's actions",
+        "glosses_vi": [
+          "dám làm"
+        ]
       }
     ],
     "examples": [
@@ -12187,15 +12386,23 @@
         "ja": "月曜から木曜までここにおります。",
         "furigana": "{月曜|げつよう}から{木曜|もくよう}までここにおります。",
         "en": "I will be here from Monday to Thursday.",
-        "tatoeba_id": 175608
+        "tatoeba_id": 175608,
+        "vi": "Tôi sẽ ở đây từ thứ Hai đến thứ Năm."
       },
       {
         "ja": "乗務員がただいま出入り口を開けております。",
         "furigana": "{乗務|じょうむ}{員|いん}がただいま{出入|でい}り{口|ぐち}を{開|あ}けております。",
         "en": "The crew is now opening the hatch.",
-        "tatoeba_id": 146127
+        "tatoeba_id": 146127,
+        "vi": "Hiện giờ thủy thủ đoàn đang mở cửa nắp."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "ở",
+      "tồn tại",
+      "hiện hữu"
+    ],
+    "note_vi": null
   },
   {
     "id": "23538b01de",
@@ -12226,6 +12433,14 @@
         "pos": [
           "v5s",
           "vt"
+        ],
+        "glosses_vi": [
+          "tháo xuống",
+          "hạ xuống",
+          "hạ thấp",
+          "thả",
+          "buông",
+          "hạ buồm"
         ]
       },
       {
@@ -12240,7 +12455,14 @@
           "v5s",
           "vt"
         ],
-        "note": "esp. 降ろす"
+        "note": "esp. 降ろす",
+        "glosses_vi": [
+          "cho hành khách xuống",
+          "cho xuống",
+          "dỡ hàng",
+          "dỡ",
+          "giải phóng"
+        ]
       },
       {
         "glosses": [
@@ -12249,6 +12471,9 @@
         "pos": [
           "v5s",
           "vt"
+        ],
+        "glosses_vi": [
+          "rút tiền"
         ]
       },
       {
@@ -12259,6 +12484,10 @@
         "pos": [
           "v5s",
           "vt"
+        ],
+        "glosses_vi": [
+          "dùng lần đầu",
+          "mặc lần đầu"
         ]
       },
       {
@@ -12271,6 +12500,12 @@
         "pos": [
           "v5s",
           "vt"
+        ],
+        "glosses_vi": [
+          "cắt",
+          "phi",
+          "phi",
+          "phi"
         ]
       },
       {
@@ -12283,7 +12518,12 @@
           "v5s",
           "vt"
         ],
-        "note": "esp. 降ろす"
+        "note": "esp. 降ろす",
+        "glosses_vi": [
+          "gỡ bỏ",
+          "bãi miễn",
+          "loại"
+        ]
       },
       {
         "glosses": [
@@ -12295,6 +12535,12 @@
         "pos": [
           "v5s",
           "vt"
+        ],
+        "glosses_vi": [
+          "dọn bàn",
+          "lấy ra",
+          "truyền lại",
+          "chuyển lại"
         ]
       },
       {
@@ -12305,6 +12551,10 @@
         "pos": [
           "v5s",
           "vt"
+        ],
+        "glosses_vi": [
+          "đuổi ra khỏi cơ thể",
+          "chọc sinh"
         ]
       },
       {
@@ -12315,6 +12565,10 @@
         "pos": [
           "v5s",
           "vt"
+        ],
+        "glosses_vi": [
+          "gọi linh hồn",
+          "gọi xuống"
         ]
       }
     ],
@@ -12323,15 +12577,23 @@
         "ja": "あの信号の手前で降ろしてください。",
         "furigana": "あの{信号|しんごう}の{手前|てまえ}で{降|お}ろしてください。",
         "en": "Please let me off on this side of that traffic light.",
-        "tatoeba_id": 230827
+        "tatoeba_id": 230827,
+        "vi": "Xin cho tôi xuống ở phía này ngã đèn giao thông."
       },
       {
         "ja": "このあたりで降ろしてください。",
         "furigana": "このあたりで{降|お}ろしてください。",
         "en": "Please let me off here.",
-        "tatoeba_id": 224036
+        "tatoeba_id": 224036,
+        "vi": "Xin cho tôi xuống ở đây."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "tháo xuống",
+      "cho xuống",
+      "thả xuống"
+    ],
+    "note_vi": null
   },
   {
     "id": "0ce645af89",
@@ -12358,6 +12620,12 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "ân huệ",
+          "ưu ái",
+          "nghĩa vụ",
+          "món nợ ân tình"
         ]
       },
       {
@@ -12367,6 +12635,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "lòng tốt",
+          "lòng nhân từ"
         ]
       }
     ],
@@ -12375,15 +12647,23 @@
         "ja": "生きている限りご恩は決して忘れません。",
         "furigana": "{生|い}きている{限|かぎ}りご{恩|おん}は{決|けっ}して{忘|わす}れません。",
         "en": "I'll never forget your kindness as long as I live.",
-        "tatoeba_id": 142845
+        "tatoeba_id": 142845,
+        "vi": "Tôi sẽ không bao giờ quên lòng tốt của anh trong suốt cuộc đời này."
       },
       {
         "ja": "私は彼に恩がある。",
         "furigana": "{私|わたし}は{彼|かれ}に{恩|おん}がある。",
         "en": "I am indebted to him.",
-        "tatoeba_id": 154191
+        "tatoeba_id": 154191,
+        "vi": "Tôi mang ơn anh."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "ân huệ",
+      "nghĩa vụ",
+      "món nợ ân tình"
+    ],
+    "note_vi": null
   },
   {
     "id": "26e15c1ade",
@@ -12409,6 +12689,10 @@
         "pos": [
           "n",
           "n-suf"
+        ],
+        "glosses_vi": [
+          "âm thanh",
+          "tiếng động"
         ]
       },
       {
@@ -12417,6 +12701,9 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "âm vị"
         ]
       },
       {
@@ -12425,6 +12712,9 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "âm đọc on"
         ]
       }
     ],
@@ -12432,14 +12722,21 @@
       {
         "ja": "漢字の読み方には、音と訓の2通りがあるの。",
         "en": "There are two ways to pronounce kanji: the Chinese-derived reading and the Japanese reading.",
-        "tatoeba_id": 13713990
+        "tatoeba_id": 13713990,
+        "vi": "Chữ Hán có hai cách đọc: âm Hán và âm Nhật."
       },
       {
         "ja": "音の出る辞書はもはや夢でない。",
         "en": "A talking dictionary is no longer a fantasy.",
-        "tatoeba_id": 188319
+        "tatoeba_id": 188319,
+        "vi": "Từ điển nói không còn là điều viễn tưởng nữa."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "âm thanh",
+      "nốt nhạc"
+    ],
+    "note_vi": null
   },
   {
     "id": "d171dfcac5",
@@ -12465,6 +12762,11 @@
         "pos": [
           "adj-na",
           "n"
+        ],
+        "glosses_vi": [
+          "ấm",
+          "ấm",
+          "ấm"
         ]
       }
     ],
@@ -12473,15 +12775,21 @@
         "ja": "この国は気候が温暖だ。",
         "furigana": "この{国|くに}は{気候|きこう}が{温暖|おんだん}だ。",
         "en": "This country has a mild climate.",
-        "tatoeba_id": 221925
+        "tatoeba_id": 221925,
+        "vi": "Nước này có khí hậu ôn hòa."
       },
       {
         "ja": "島の天候はとても温暖です。",
         "furigana": "{島|しま}の{天候|てんこう}はとても{温暖|おんだん}です。",
         "en": "The island has a mild climate.",
-        "tatoeba_id": 124321
+        "tatoeba_id": 124321,
+        "vi": "Hòn đảo có khí hậu ôn hòa."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "ấm áp"
+    ],
+    "note_vi": null
   },
   {
     "id": "3767dad3d1",
@@ -12503,6 +12811,9 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "nhiệt độ"
         ]
       }
     ],
@@ -12511,15 +12822,21 @@
         "ja": "物質は温度によって形を変える。",
         "furigana": "{物質|ぶっしつ}は{温度|おんど}によって{形|かたち}を{変|か}える。",
         "en": "Matter changes its form according to temperature.",
-        "tatoeba_id": 83744
+        "tatoeba_id": 83744,
+        "vi": "Vật chất thay đổi hình thái tùy theo nhiệt độ."
       },
       {
         "ja": "朝から温度が下がってきた。",
         "furigana": "{朝|あさ}から{温度|おんど}が{下|さ}がってきた。",
         "en": "The temperature has fallen since morning.",
-        "tatoeba_id": 126255
+        "tatoeba_id": 126255,
+        "vi": "Nhiệt độ đã hạ từ sáng nay."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "nhiệt độ"
+    ],
+    "note_vi": null
   },
   {
     "id": "1ad5c766ea",
@@ -12546,6 +12863,12 @@
         "pos": [
           "n",
           "n-suf"
+        ],
+        "glosses_vi": [
+          "chấp nhận được",
+          "đạt",
+          "được cho phép",
+          "được phép"
         ]
       },
       {
@@ -12557,6 +12880,12 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "lời khen",
+          "sự ủng hộ",
+          "phiếu thuận",
+          "phiếu ủng hộ"
         ]
       },
       {
@@ -12569,7 +12898,13 @@
         "pos": [
           "n"
         ],
-        "note": "on a 優, 良, 可 scale"
+        "note": "on a 優, 良, 可 scale",
+        "glosses_vi": [
+          "đạt",
+          "khá",
+          "C",
+          "D"
+        ]
       }
     ],
     "examples": [
@@ -12577,15 +12912,21 @@
         "ja": "この試験は辞書持ち込み可です。",
         "furigana": "この{試験|しけん}は{辞書|じしょ}{持|も}ち{込|こ}み{可|か}です。",
         "en": "You can use a dictionary for this exam.",
-        "tatoeba_id": 221703
+        "tatoeba_id": 221703,
+        "vi": "Bạn có thể dùng từ điển trong kỳ thi này."
       },
       {
         "ja": "数学は何とか可を取った。",
         "furigana": "{数学|すうがく}は{何|なん}とか{可|か}を{取|と}った。",
         "en": "I somehow got a passing grade in mathematics.",
-        "tatoeba_id": 143557
+        "tatoeba_id": 143557,
+        "vi": "Bằng cách nào đó tôi đã đạt môn toán."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "đạt"
+    ],
+    "note_vi": null
   },
   {
     "id": "dd3e8e77f0",
@@ -12608,6 +12949,9 @@
         "pos": [
           "n",
           "n-suf"
+        ],
+        "glosses_vi": [
+          "bài học"
         ]
       },
       {
@@ -12619,6 +12963,11 @@
         "pos": [
           "n",
           "n-suf"
+        ],
+        "glosses_vi": [
+          "mục",
+          "bộ phận",
+          "phòng ban"
         ]
       },
       {
@@ -12627,6 +12976,9 @@
         ],
         "pos": [
           "ctr"
+        ],
+        "glosses_vi": [
+          "bài học"
         ]
       }
     ],
@@ -12635,14 +12987,20 @@
         "ja": "１０課から始めましょう。",
         "furigana": "１０{課|か}から{始|はじ}めましょう。",
         "en": "Let's start with Lesson Ten.",
-        "tatoeba_id": 236069
+        "tatoeba_id": 236069,
+        "vi": "Chúng ta bắt đầu với Bài Mười."
       },
       {
         "ja": "私は１時間ではその課を全部は理解できない。",
         "en": "I can't absorb all of the lesson in an hour.",
-        "tatoeba_id": 162059
+        "tatoeba_id": 162059,
+        "vi": "Tôi không thể tiếp thu hết cả bài trong một giờ."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "bài trong quyển sách"
+    ],
+    "note_vi": null
   },
   {
     "id": "a80b19470d",
@@ -12664,6 +13022,9 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "xe hơi"
         ]
       }
     ],
@@ -12672,15 +13033,21 @@
         "ja": "あいつはカーマニアだから、車のことならなんでも知ってるよ。",
         "furigana": "あいつはカーマニアだから、{車|くるま}のことならなんでも{知|し}ってるよ。",
         "en": "He's a car nut. Ask him anything.",
-        "tatoeba_id": 234639
+        "tatoeba_id": 234639,
+        "vi": "Anh ấy là một người mê xe. Hãy hỏi anh ấy bất cứ điều gì."
       },
       {
         "ja": "彼らはＧＴカーが大好きだった。",
         "furigana": "{彼|かれ}らはＧＴカーが{大好|だいす}きだった。",
         "en": "They loved grand touring cars.",
-        "tatoeba_id": 98250
+        "tatoeba_id": 98250,
+        "vi": "Họ thích những chiếc xe du lịch hạng sang."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "xe hơi"
+    ],
+    "note_vi": null
   },
   {
     "id": "c139bcdcb4",
@@ -12703,6 +13070,9 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "thẻ"
         ]
       },
       {
@@ -12711,6 +13081,9 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "thiệp"
         ]
       },
       {
@@ -12719,6 +13092,9 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "bài Tây"
         ]
       },
       {
@@ -12731,6 +13107,10 @@
         ],
         "misc": [
           "abbr"
+        ],
+        "glosses_vi": [
+          "thẻ tín dụng",
+          "thẻ ghi nợ"
         ]
       },
       {
@@ -12742,6 +13122,12 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "thẻ",
+          "chương trình",
+          "trận đấu",
+          "cặp"
         ]
       },
       {
@@ -12754,6 +13140,13 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "bài",
+          "tay bài",
+          "đòn bẩy",
+          "thương lượng",
+          "mưu kế"
         ]
       },
       {
@@ -12763,9 +13156,18 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "dao vét bột",
+          "spatula"
         ]
       }
-    ]
+    ],
+    "meanings_vi": [
+      "thẻ",
+      "sữa đông"
+    ],
+    "note_vi": null
   },
   {
     "id": "53e1ba680a",
@@ -12798,6 +13200,14 @@
         "pos": [
           "n",
           "n-suf"
+        ],
+        "glosses_vi": [
+          "cuộc họp",
+          "buổi họp",
+          "bữa tiệc",
+          "buổi tụ họp",
+          "hội nghị",
+          "cuộc thi đấu"
         ]
       },
       {
@@ -12809,6 +13219,11 @@
         "pos": [
           "n",
           "n-suf"
+        ],
+        "glosses_vi": [
+          "hội",
+          "hiệp hội",
+          "câu lạc bộ"
         ]
       }
     ],
@@ -12817,15 +13232,25 @@
         "ja": "この会の名称はＥ．Ｓ．Ｓ．とする。",
         "furigana": "この{会|かい}の{名称|めいしょう}はＥ．Ｓ．Ｓ．とする。",
         "en": "This association shall be called the E.S.S.",
-        "tatoeba_id": 222689
+        "tatoeba_id": 222689,
+        "vi": "Hiệp hội này có tên là E.S.S."
       },
       {
         "ja": "会に先立って彼らは夕食をとった。",
         "furigana": "{会|かい}に{先立|さきだ}って{彼|かれ}らは{夕食|ゆうしょく}をとった。",
         "en": "Prior to the meeting, they had dinner.",
-        "tatoeba_id": 185444
+        "tatoeba_id": 185444,
+        "vi": "Trước buổi họp, họ đã dùng bữa tối."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "cuộc họp",
+      "buổi hội",
+      "buổi tiệc",
+      "hiệp hội",
+      "câu lạc bộ"
+    ],
+    "note_vi": null
   },
   {
     "id": "d630014a3f",
@@ -12847,6 +13272,9 @@
         ],
         "pos": [
           "ctr"
+        ],
+        "glosses_vi": [
+          "lần xảy ra"
         ]
       },
       {
@@ -12856,6 +13284,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "một lần",
+          "một dịp"
         ]
       },
       {
@@ -12866,6 +13298,11 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "hiệp",
+          "vòng",
+          "trận"
         ]
       },
       {
@@ -12880,6 +13317,11 @@
         ],
         "misc": [
           "col"
+        ],
+        "glosses_vi": [
+          "tập",
+          "chương",
+          "kỳ"
         ]
       },
       {
@@ -12891,6 +13333,9 @@
         ],
         "misc": [
           "abbr"
+        ],
+        "glosses_vi": [
+          "người Hui"
         ]
       },
       {
@@ -12902,6 +13347,9 @@
         ],
         "misc": [
           "abbr"
+        ],
+        "glosses_vi": [
+          "Hồi giáo"
         ]
       }
     ],
@@ -12910,15 +13358,21 @@
         "ja": "ライオンズは７回に追いついた。",
         "furigana": "ライオンズは７{回|かい}に{追|お}いついた。",
         "en": "The Lions caught up in the 7th inning.",
-        "tatoeba_id": 192691
+        "tatoeba_id": 192691,
+        "vi": "Đội Lions gỡ hòa ở hiệp thứ bảy."
       },
       {
         "ja": "私はその映画を５回見た。",
         "furigana": "{私|わたし}はその{映画|えいが}を５{回|かい}{見|み}た。",
         "en": "I saw the movie five times.",
-        "tatoeba_id": 160295
+        "tatoeba_id": 160295,
+        "vi": "Tôi đã xem phim này năm lần."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "bộ đếm số lần"
+    ],
+    "note_vi": null
   },
   {
     "id": "43db81a024",
@@ -12946,6 +13400,12 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "chấn thương",
+          "chấn thương",
+          "chấn thương",
+          "chấn thương"
         ]
       }
     ],
@@ -12954,15 +13414,24 @@
         "ja": "ワインは本来害にならない。",
         "furigana": "ワインは{本来|ほんらい}{害|がい}にならない。",
         "en": "Wine is not harmful in itself.",
-        "tatoeba_id": 192064
+        "tatoeba_id": 192064,
+        "vi": "Rượu vốn không có hại."
       },
       {
         "ja": "害になるような本は読んではいけない。",
         "furigana": "{害|がい}になるような{本|ほん}は{読|よ}んではいけない。",
         "en": "You must not read such books as will do you harm.",
-        "tatoeba_id": 184706
+        "tatoeba_id": 184706,
+        "vi": "Bạn không được đọc những cuốn sách có thể gây hại cho bạn."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "chấn thương",
+      "tổn hại",
+      "ảnh hưởng xấu",
+      "thiệt hại"
+    ],
+    "note_vi": null
   },
   {
     "id": "b4863250e1",
@@ -12986,6 +13455,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "thành viên",
+          "thành viên"
         ]
       }
     ],
@@ -12994,15 +13467,22 @@
         "ja": "クラブの会員は会議室に集まった。",
         "furigana": "クラブの{会員|かいいん}は{会議室|かいぎしつ}に{集|あつ}まった。",
         "en": "The club members assembled in the meeting room.",
-        "tatoeba_id": 225547
+        "tatoeba_id": 225547,
+        "vi": "Các thành viên câu lạc bộ tập trung trong phòng họp."
       },
       {
         "ja": "私はスイミングクラブの会員です。",
         "furigana": "{私|わたし}はスイミングクラブの{会員|かいいん}です。",
         "en": "I'm a member of the swimming club.",
-        "tatoeba_id": 555345
+        "tatoeba_id": 555345,
+        "vi": "Tôi là thành viên câu lạc bộ bơi."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "thành viên",
+      "hội viên"
+    ],
+    "note_vi": null
   },
   {
     "id": "7f3020dd7b",
@@ -13025,6 +13505,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "bức tranh",
+          "bức tranh"
         ]
       }
     ],
@@ -13033,15 +13517,21 @@
         "ja": "その絵画を見たらおもしろかった。",
         "furigana": "その{絵画|かいが}を{見|み}たらおもしろかった。",
         "en": "I found the picture interesting.",
-        "tatoeba_id": 211702
+        "tatoeba_id": 211702,
+        "vi": "Tôi thấy bức tranh rất thú vị."
       },
       {
         "ja": "たくさんの絵画がその店にかかっている。",
         "furigana": "たくさんの{絵画|かいが}がその{店|みせ}にかかっている。",
         "en": "Many paintings hang in the shop.",
-        "tatoeba_id": 203801
+        "tatoeba_id": 203801,
+        "vi": "Cửa hàng treo nhiều bức tranh."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "tranh"
+    ],
+    "note_vi": null
   },
   {
     "id": "5d54acd27e",
@@ -13069,6 +13559,11 @@
         "pos": [
           "n",
           "adj-no"
+        ],
+        "glosses_vi": [
+          "nước ngoài",
+          "nước ngoài",
+          "nước ngoài"
         ]
       }
     ],
@@ -13076,15 +13571,23 @@
       {
         "ja": "君はどれくらいよく海外に行きますか。",
         "en": "How often do you go abroad?",
-        "tatoeba_id": 177613
+        "tatoeba_id": 177613,
+        "vi": "Bạn có thường đi nước ngoài không?"
       },
       {
         "ja": "彼は海外で勉強しようと決心した。",
         "furigana": "{彼|かれ}は{海外|かいがい}で{勉強|べんきょう}しようと{決心|けっしん}した。",
         "en": "He made up his mind to study abroad.",
-        "tatoeba_id": 109014
+        "tatoeba_id": 109014,
+        "vi": "Anh ấy quyết định đi du học."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "nước ngoài",
+      "ở nước ngoài",
+      "hải ngoại"
+    ],
+    "note_vi": null
   },
   {
     "id": "45f44c2449",
@@ -13115,6 +13618,12 @@
           "n",
           "adj-no",
           "vs"
+        ],
+        "glosses_vi": [
+          "kế toán",
+          "tài chính",
+          "tài khoản",
+          "tính toán"
         ]
       },
       {
@@ -13124,6 +13633,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "hóa đơn",
+          "hóa đơn"
         ]
       },
       {
@@ -13135,6 +13648,12 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "kế toán viên",
+          "thủ quỹ",
+          "người trả lương",
+          "thu ngân"
         ]
       },
       {
@@ -13143,6 +13662,9 @@
         ],
         "pos": [
           "vs"
+        ],
+        "glosses_vi": [
+          "thanh toán"
         ]
       },
       {
@@ -13151,6 +13673,9 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "tình hình kinh tế"
         ]
       }
     ],
@@ -13159,15 +13684,23 @@
         "ja": "会計はお帰りのレジでおねがいします。",
         "furigana": "{会計|かいけい}はお{帰|かえ}りのレジでおねがいします。",
         "en": "Pay the cashier on the way out.",
-        "tatoeba_id": 185332
+        "tatoeba_id": 185332,
+        "vi": "Hãy thanh toán ở cửa ra."
       },
       {
         "ja": "チェックアウトしたいので、会計をおねがいします。",
         "furigana": "チェックアウトしたいので、{会計|かいけい}をおねがいします。",
         "en": "I'd like to check out. Do you have my bill?",
-        "tatoeba_id": 203012
+        "tatoeba_id": 203012,
+        "vi": "Tôi muốn thanh toán. Có hóa đơn của tôi không?"
       }
-    ]
+    ],
+    "meanings_vi": [
+      "kế toán",
+      "tài chính",
+      "kế toán viên"
+    ],
+    "note_vi": null
   },
   {
     "id": "f25bc9cd9e",
@@ -13199,6 +13732,11 @@
           "vs",
           "vt",
           "vi"
+        ],
+        "glosses_vi": [
+          "giải quyết",
+          "giải quyết",
+          "giải quyết"
         ]
       }
     ],
@@ -13207,14 +13745,22 @@
         "ja": "その問題はまだ解決されていない。",
         "furigana": "その{問題|もんだい}はまだ{解決|かいけつ}されていない。",
         "en": "The problem is not settled yet.",
-        "tatoeba_id": 206454
+        "tatoeba_id": 206454,
+        "vi": "Vấn đề vẫn chưa được giải quyết."
       },
       {
         "ja": "争議は円満に解決した。",
         "en": "The dispute was settled peacefully.",
-        "tatoeba_id": 140468
+        "tatoeba_id": 140468,
+        "vi": "Cuộc tranh chấp đã được giải quyết hòa bình."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "giải quyết",
+      "lời giải",
+      "phương án"
+    ],
+    "note_vi": null
   },
   {
     "id": "986fdb6fe9",
@@ -13243,6 +13789,11 @@
           "n",
           "vs",
           "vi"
+        ],
+        "glosses_vi": [
+          "cuộc họp",
+          "buổi họp",
+          "buổi tụ tập"
         ]
       },
       {
@@ -13253,6 +13804,9 @@
           "n",
           "vs",
           "vi"
+        ],
+        "glosses_vi": [
+          "hiệp hội"
         ]
       },
       {
@@ -13263,6 +13817,9 @@
           "n",
           "vs",
           "vi"
+        ],
+        "glosses_vi": [
+          "giao hội"
         ]
       }
     ],
@@ -13271,14 +13828,21 @@
         "ja": "彼は会合を欠席した。",
         "furigana": "{彼|かれ}は{会合|かいごう}を{欠席|けっせき}した。",
         "en": "He absented himself from the meeting.",
-        "tatoeba_id": 109071
+        "tatoeba_id": 109071,
+        "vi": "Anh ấy vắng mặt trong buổi họp."
       },
       {
         "ja": "これはとても大切な会合だ。",
         "en": "This is a very important meeting.",
-        "tatoeba_id": 218560
+        "tatoeba_id": 218560,
+        "vi": "Đây là một buổi họp rất quan trọng."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "cuộc họp",
+      "buổi họp"
+    ],
+    "note_vi": null
   },
   {
     "id": "08440c8ace",
@@ -13300,6 +13864,9 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "ngoại giao"
         ]
       },
       {
@@ -13309,6 +13876,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "bán hàng",
+          "gây quỹ"
         ]
       }
     ],
@@ -13317,15 +13888,21 @@
         "ja": "国際問題は戦争ではなく外交で解決されなければならない。",
         "furigana": "{国際問題|こくさいもんだい}は{戦争|せんそう}ではなく{外交|がいこう}で{解決|かいけつ}されなければならない。",
         "en": "International problems must be solved by diplomacy, not war.",
-        "tatoeba_id": 173047
+        "tatoeba_id": 173047,
+        "vi": "Các vấn đề quốc tế phải được giải quyết bằng ngoại giao chứ không phải chiến tranh."
       },
       {
         "ja": "英語は外交や観光事業に有効である。",
         "furigana": "{英語|えいご}は{外交|がいこう}や{観光|かんこう}{事業|じぎょう}に{有効|ゆうこう}である。",
         "en": "English is useful in diplomacy and tourism.",
-        "tatoeba_id": 189138
+        "tatoeba_id": 189138,
+        "vi": "Tiếng Anh hữu ích trong ngoại giao và du lịch."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "ngoại giao"
+    ],
+    "note_vi": null
   },
   {
     "id": "4275479fa8",
@@ -13358,6 +13935,12 @@
           "vs",
           "vt",
           "vi"
+        ],
+        "glosses_vi": [
+          "khởi đầu",
+          "khởi đầu",
+          "khởi đầu",
+          "khởi đầu"
         ]
       }
     ],
@@ -13366,15 +13949,23 @@
         "ja": "天候のためレースの開始は遅れるだろう。",
         "furigana": "{天候|てんこう}のためレースの{開始|かいし}は{遅|おく}れるだろう。",
         "en": "The weather will delay the start of the race.",
-        "tatoeba_id": 125053
+        "tatoeba_id": 125053,
+        "vi": "Thời tiết sẽ làm trì hoãn cuộc đua."
       },
       {
         "ja": "パーティーの開始に間に合うでしょうか。",
         "furigana": "パーティーの{開始|かいし}に{間|ま}に{合|あ}うでしょうか。",
         "en": "Will we be in time for the beginning of the party?",
-        "tatoeba_id": 198470
+        "tatoeba_id": 198470,
+        "vi": "Chúng ta có kịp giờ cho buổi khai mạc tiệc không?"
       }
-    ]
+    ],
+    "meanings_vi": [
+      "khởi đầu",
+      "bắt đầu",
+      "khởi sự"
+    ],
+    "note_vi": null
   },
   {
     "id": "bb3089103b",
@@ -13404,6 +13995,12 @@
           "n",
           "vs",
           "vt"
+        ],
+        "glosses_vi": [
+          "diễn giải",
+          "diễn giải",
+          "diễn giải",
+          "diễn giải"
         ]
       }
     ],
@@ -13412,15 +14009,22 @@
         "ja": "それは２通りに解釈できる。",
         "furigana": "それは２{通|とお}りに{解釈|かいしゃく}できる。",
         "en": "That reads two different ways.",
-        "tatoeba_id": 205583
+        "tatoeba_id": 205583,
+        "vi": "Câu đó có thể hiểu theo hai cách khác nhau."
       },
       {
         "ja": "私はこれを抗議と解釈した。",
         "furigana": "{私|わたし}はこれを{抗議|こうぎ}と{解釈|かいしゃく}した。",
         "en": "I interpreted this as a protest.",
-        "tatoeba_id": 160710
+        "tatoeba_id": 160710,
+        "vi": "Tôi hiểu đây là một lời phản đối."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "giải thích",
+      "diễn giải"
+    ],
+    "note_vi": null
   },
   {
     "id": "ea99623528",
@@ -13449,6 +14053,11 @@
           "n",
           "vs",
           "vi"
+        ],
+        "glosses_vi": [
+          "đi ra ngoài",
+          "đi ra ngoài",
+          "đi ra ngoài"
         ]
       }
     ],
@@ -13457,15 +14066,22 @@
         "ja": "ヒーターをつけたまま外出した。",
         "furigana": "ヒーターをつけたまま{外出|がいしゅつ}した。",
         "en": "I went out with the heater on.",
-        "tatoeba_id": 197683
+        "tatoeba_id": 197683,
+        "vi": "Tôi đã ra ngoài khi để máy sưởi bật."
       },
       {
         "ja": "雨で外出出来なかった。",
         "furigana": "{雨|あめ}で{外出|がいしゅつ}{出来|でき}なかった。",
         "en": "The rain prevented me from going out.",
-        "tatoeba_id": 189644
+        "tatoeba_id": 189644,
+        "vi": "Cơn mưa khiến tôi không thể ra ngoài."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "đi chơi",
+      "đi ra ngoài"
+    ],
+    "note_vi": null
   },
   {
     "id": "cd41ab95cf",
@@ -13495,6 +14111,10 @@
           "vs",
           "vt",
           "vi"
+        ],
+        "glosses_vi": [
+          "cải tiến",
+          "nâng cao"
         ]
       },
       {
@@ -13507,7 +14127,10 @@
         "misc": [
           "uk"
         ],
-        "note": "oft. written カイゼン"
+        "note": "oft. written カイゼン",
+        "glosses_vi": [
+          "kaizen"
+        ]
       }
     ],
     "examples": [
@@ -13515,15 +14138,22 @@
         "ja": "辞書には改善の余地がまだたくさんある。",
         "furigana": "{辞書|じしょ}には{改善|かいぜん}の{余地|よち}がまだたくさんある。",
         "en": "There's still plenty of room for improvement in dictionaries.",
-        "tatoeba_id": 1119953
+        "tatoeba_id": 1119953,
+        "vi": "Từ điển vẫn còn nhiều chỗ để cải thiện."
       },
       {
         "ja": "改善の余地は大いに残されている。",
         "furigana": "{改善|かいぜん}の{余地|よち}は{大|おお}いに{残|のこ}されている。",
         "en": "There's a lot of room left for improvement.",
-        "tatoeba_id": 185140
+        "tatoeba_id": 185140,
+        "vi": "Còn rất nhiều chỗ để cải tiến."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "cải tiến",
+      "nâng cao"
+    ],
+    "note_vi": null
   },
   {
     "id": "b550808b0f",
@@ -13551,6 +14181,11 @@
         "pos": [
           "adj-na",
           "n"
+        ],
+        "glosses_vi": [
+          "dễ chịu",
+          "dễ chịu",
+          "dễ chịu"
         ]
       }
     ],
@@ -13559,14 +14194,22 @@
         "ja": "帰りの旅はとても快適だった。",
         "furigana": "{帰|かえ}りの{旅|たび}はとても{快適|かいてき}だった。",
         "en": "The trip back was very comfortable.",
-        "tatoeba_id": 183321
+        "tatoeba_id": 183321,
+        "vi": "Chuyến về rất thoải mái."
       },
       {
         "ja": "ここは快適な部屋だ。",
         "en": "This room is comfortable.",
-        "tatoeba_id": 224322
+        "tatoeba_id": 224322,
+        "vi": "Căn phòng này thoải mái."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "dễ chịu",
+      "thuận lợi",
+      "thoải mái"
+    ],
+    "note_vi": null
   },
   {
     "id": "3af04ce9d1",
@@ -13601,6 +14244,13 @@
           "vs",
           "vt",
           "vi"
+        ],
+        "glosses_vi": [
+          "khôi phục",
+          "hồi phục",
+          "phục hồi",
+          "trở lại",
+          "tiến triển"
         ]
       },
       {
@@ -13614,7 +14264,12 @@
           "vs",
           "vi"
         ],
-        "note": "also written as 快復"
+        "note": "also written as 快復",
+        "glosses_vi": [
+          "hồi phục",
+          "bình phục",
+          "thúc đẩy hồi phục"
+        ]
       }
     ],
     "examples": [
@@ -13622,15 +14277,24 @@
         "ja": "彼女は長い病気から回復した。",
         "furigana": "{彼女|かのじょ}は{長|なが}い{病気|びょうき}から{回復|かいふく}した。",
         "en": "She recovered from her long illness.",
-        "tatoeba_id": 87844
+        "tatoeba_id": 87844,
+        "vi": "Cô ấy đã bình phục sau căn bệnh kéo dài."
       },
       {
         "ja": "景気はまもなく回復する。",
         "furigana": "{景気|けいき}はまもなく{回復|かいふく}する。",
         "en": "Business will recover soon.",
-        "tatoeba_id": 176518
+        "tatoeba_id": 176518,
+        "vi": "Kinh doanh sẽ sớm hồi phục."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "hồi phục",
+      "tiến triển",
+      "phục hồi",
+      "khôi phục"
+    ],
+    "note_vi": null
   },
   {
     "id": "fc5f82cc4d",
@@ -13661,6 +14325,14 @@
         "pos": [
           "v5u",
           "vt"
+        ],
+        "glosses_vi": [
+          "nuôi",
+          "nuôi",
+          "nuôi",
+          "nuôi",
+          "nuôi",
+          "nuôi"
         ]
       }
     ],
@@ -13669,15 +14341,23 @@
         "ja": "ナンシーは犬を飼いたがっていますか。",
         "furigana": "ナンシーは{犬|いぬ}を{飼|か}いたがっていますか。",
         "en": "Does Nancy want to have a dog?",
-        "tatoeba_id": 198980
+        "tatoeba_id": 198980,
+        "vi": "Nancy có muốn nuôi một con chó không?"
       },
       {
         "ja": "彼は農場で牛を飼っている。",
         "furigana": "{彼|かれ}は{農場|のうじょう}で{牛|うし}を{飼|か}っている。",
         "en": "He is breeding cattle on his farm.",
-        "tatoeba_id": 101321
+        "tatoeba_id": 101321,
+        "vi": "Anh ấy nuôi bò trên trang trại."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "nuôi",
+      "chăn nuôi",
+      "cho ăn"
+    ],
+    "note_vi": null
   },
   {
     "id": "2f3ce71d72",
@@ -13707,7 +14387,12 @@
           "v1",
           "vt"
         ],
-        "note": "usu. 替える"
+        "note": "usu. 替える",
+        "glosses_vi": [
+          "thay thế",
+          "chuyển đổi",
+          "thay đổi"
+        ]
       },
       {
         "glosses": [
@@ -13719,7 +14404,12 @@
           "v1",
           "vt"
         ],
-        "note": "usu. 換える"
+        "note": "usu. 換える",
+        "glosses_vi": [
+          "đổi",
+          "hoán đổi",
+          "đổi mới"
+        ]
       },
       {
         "glosses": [
@@ -13729,21 +14419,33 @@
           "v1",
           "vt"
         ],
-        "note": "usu. 代える"
+        "note": "usu. 代える",
+        "glosses_vi": [
+          "thay người"
+        ]
       }
     ],
     "examples": [
       {
         "ja": "彼は円をドルと換えた。",
         "en": "He exchanged yen for dollars.",
-        "tatoeba_id": 109588
+        "tatoeba_id": 109588,
+        "vi": "Anh ấy đổi yen lấy đô la."
       },
       {
         "ja": "銀行に行けばその５０ドルの小切手を現金に換えてくれる。",
         "en": "The bank will cash your fifty dollar check.",
-        "tatoeba_id": 179585
+        "tatoeba_id": 179585,
+        "vi": "Ngân hàng sẽ đổi tấm séc 50 đô la của bạn."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "đổi",
+      "hoán đổi",
+      "thay thế",
+      "thay"
+    ],
+    "note_vi": null
   },
   {
     "id": "33a3172689",
@@ -13773,7 +14475,12 @@
           "v1",
           "vt"
         ],
-        "note": "usu. 替える"
+        "note": "usu. 替える",
+        "glosses_vi": [
+          "thay thế",
+          "chuyển đổi",
+          "thay đổi"
+        ]
       },
       {
         "glosses": [
@@ -13785,7 +14492,12 @@
           "v1",
           "vt"
         ],
-        "note": "usu. 換える"
+        "note": "usu. 換える",
+        "glosses_vi": [
+          "đổi",
+          "hoán đổi",
+          "đổi mới"
+        ]
       },
       {
         "glosses": [
@@ -13795,7 +14507,10 @@
           "v1",
           "vt"
         ],
-        "note": "usu. 代える"
+        "note": "usu. 代える",
+        "glosses_vi": [
+          "thay người"
+        ]
       }
     ],
     "examples": [
@@ -13803,15 +14518,24 @@
         "ja": "お花の水を替えましょう。",
         "furigana": "お{花|はな}の{水|みず}を{替|か}えましょう。",
         "en": "Shall I change the water for the flowers?",
-        "tatoeba_id": 227392
+        "tatoeba_id": 227392,
+        "vi": "Tôi có thay nước cho hoa không?"
       },
       {
         "ja": "シャツを替えなさい。とても汚いよ。",
         "furigana": "シャツを{替|か}えなさい。とても{汚|きたな}いよ。",
         "en": "Change your shirt. It's very dirty.",
-        "tatoeba_id": 215777
+        "tatoeba_id": 215777,
+        "vi": "Hãy thay áo. Áo rất bẩn."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "đổi",
+      "hoán đổi",
+      "thay thế",
+      "thay"
+    ],
+    "note_vi": null
   },
   {
     "id": "533668820b",
@@ -13839,6 +14563,12 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "hương thơm",
+          "hương thơm",
+          "hương thơm",
+          "hương thơm"
         ]
       }
     ],
@@ -13847,15 +14577,24 @@
         "ja": "そのバラはよい香りを発散した。",
         "furigana": "そのバラはよい{香|かお}りを{発散|はっさん}した。",
         "en": "The roses gave off a nice smell.",
-        "tatoeba_id": 212720
+        "tatoeba_id": 212720,
+        "vi": "Hoa hồng thoang thoảng mùi dễ chịu."
       },
       {
         "ja": "その少女は花の香りをかいでいる。",
         "furigana": "その{少女|しょうじょ}は{花|はな}の{香|かお}りをかいでいる。",
         "en": "The girl is smelling the flowers.",
-        "tatoeba_id": 209202
+        "tatoeba_id": 209202,
+        "vi": "Cô bé đang ngửi hoa."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "hương thơm",
+      "mùi thơm",
+      "mùi hương",
+      "mùi"
+    ],
+    "note_vi": null
   },
   {
     "id": "e904c4fcb0",
@@ -13879,6 +14618,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "họa sĩ",
+          "họa sĩ"
         ]
       }
     ],
@@ -13886,15 +14629,22 @@
       {
         "ja": "その画家は、いわば永遠の少年だ。",
         "en": "The artist is eternally a boy.",
-        "tatoeba_id": 211917
+        "tatoeba_id": 211917,
+        "vi": "Nghệ sĩ mãi mãi là một cậu bé."
       },
       {
         "ja": "彼は職業として画家を選んだ。",
         "furigana": "{彼|かれ}は{職業|しょくぎょう}として{画家|がか}を{選|えら}んだ。",
         "en": "He chose painting as a career.",
-        "tatoeba_id": 103942
+        "tatoeba_id": 103942,
+        "vi": "Anh ấy chọn hội họa làm nghề."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "họa sĩ",
+      "nghệ sĩ"
+    ],
+    "note_vi": null
   },
   {
     "id": "f6d4ab33ef",
@@ -13921,6 +14671,12 @@
         "pos": [
           "v1",
           "vt"
+        ],
+        "glosses_vi": [
+          "ôm",
+          "bế",
+          "kẹp",
+          "ôm đầu bằng hai tay"
         ]
       },
       {
@@ -13933,6 +14689,12 @@
         "pos": [
           "v1",
           "vt"
+        ],
+        "glosses_vi": [
+          "có",
+          "gánh",
+          "chịu trách nhiệm",
+          "phải nuôi"
         ]
       },
       {
@@ -13944,6 +14706,11 @@
         "pos": [
           "v1",
           "vt"
+        ],
+        "glosses_vi": [
+          "thuê",
+          "có nhân viên",
+          "có nhân viên"
         ]
       }
     ],
@@ -13952,15 +14719,21 @@
         "ja": "私は今たくさんの問題を抱えている。",
         "furigana": "{私|わたし}は{今|いま}たくさんの{問題|もんだい}を{抱|かか}えている。",
         "en": "I have a lot of problems at the moment.",
-        "tatoeba_id": 157081
+        "tatoeba_id": 157081,
+        "vi": "Hiện tôi đang gặp nhiều vấn đề."
       },
       {
         "ja": "彼は大きな箱を両腕に抱えていた。",
         "furigana": "{彼|かれ}は{大|おお}きな{箱|はこ}を{両腕|りょううで}に{抱|かか}えていた。",
         "en": "He was holding a large box in his arms.",
-        "tatoeba_id": 102479
+        "tatoeba_id": 102479,
+        "vi": "Anh ấy đang ôm một chiếc hộp lớn trong tay."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "ôm hoặc kẹp trong tay"
+    ],
+    "note_vi": null
   },
   {
     "id": "5164cf437e",
@@ -13986,6 +14759,11 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "giá",
+          "giá",
+          "giá"
         ]
       }
     ],
@@ -13994,15 +14772,23 @@
         "ja": "最も良い価格で見積もって下さい。",
         "furigana": "{最|もっと}も{良|よ}い{価格|かかく}で{見積|みつ}もって{下|くだ}さい。",
         "en": "Would you kindly quote your best price?",
-        "tatoeba_id": 170778
+        "tatoeba_id": 170778,
+        "vi": "Xin vui lòng cho biết mức giá tốt nhất của quý vị."
       },
       {
         "ja": "価格を値引きする店もあります。",
         "furigana": "{価格|かかく}を{値引|ねび}きする{店|みせ}もあります。",
         "en": "Some stores discount the price.",
-        "tatoeba_id": 187277
+        "tatoeba_id": 187277,
+        "vi": "Một số cửa hàng giảm giá."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "giá",
+      "giá trị",
+      "chi phí"
+    ],
+    "note_vi": null
   },
   {
     "id": "a2838ec535",
@@ -14025,7 +14811,10 @@
         "pos": [
           "n"
         ],
-        "note": "ばけがく spoken to avoid confusion with 科学"
+        "note": "ばけがく spoken to avoid confusion with 科学",
+        "glosses_vi": [
+          "hóa học"
+        ]
       }
     ],
     "examples": [
@@ -14033,15 +14822,21 @@
         "ja": "貴方は、化学を勉強しますか。",
         "furigana": "{貴方|あなた}は、{化学|かがく}を{勉強|べんきょう}しますか。",
         "en": "Do you study chemistry?",
-        "tatoeba_id": 183002
+        "tatoeba_id": 183002,
+        "vi": "Bạn học hóa học à?"
       },
       {
         "ja": "彼らは化学の新しい実験をした。",
         "furigana": "{彼|かれ}らは{化学|かがく}の{新|あたら}しい{実験|じっけん}をした。",
         "en": "They carried out a new experiment in chemistry.",
-        "tatoeba_id": 97486
+        "tatoeba_id": 97486,
+        "vi": "Họ đã tiến hành một thí nghiệm mới trong lĩnh vực hóa học."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "hóa học"
+    ],
+    "note_vi": null
   },
   {
     "id": "b3f81ac90b",
@@ -14071,6 +14866,13 @@
         "pos": [
           "v5k",
           "vi"
+        ],
+        "glosses_vi": [
+          "chiếu sáng",
+          "lấp lánh",
+          "long lanh",
+          "lấp lánh",
+          "lóng lánh"
         ]
       },
       {
@@ -14083,6 +14885,12 @@
         "pos": [
           "v5k",
           "vi"
+        ],
+        "glosses_vi": [
+          "thắp lên",
+          "rạng rỡ",
+          "rạng ngời",
+          "lấp lánh"
         ]
       },
       {
@@ -14095,7 +14903,12 @@
           "v5k",
           "vi"
         ],
-        "note": "as ...に輝く"
+        "note": "as ...に輝く",
+        "glosses_vi": [
+          "giành giải",
+          "được trao giải",
+          "được vinh danh"
+        ]
       }
     ],
     "examples": [
@@ -14103,15 +14916,23 @@
         "ja": "空には太陽が輝いています。",
         "furigana": "{空|そら}には{太陽|たいよう}が{輝|かがや}いています。",
         "en": "The sun is shining in the sky.",
-        "tatoeba_id": 179455
+        "tatoeba_id": 179455,
+        "vi": "Mặt trời đang chiếu sáng trên bầu trời."
       },
       {
         "ja": "トムは、ノーベル物理学賞に輝いた。",
         "furigana": "トムは、ノーベル{物理学賞|ぶつりがくしょう}に{輝|かがや}いた。",
         "en": "Tom won a Nobel Prize in physics.",
-        "tatoeba_id": 11046751
+        "tatoeba_id": 11046751,
+        "vi": "Tom đã giành giải Nobel về vật lý."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "chiếu sáng",
+      "lấp lánh",
+      "lóng lánh"
+    ],
+    "note_vi": null
   },
   {
     "id": "24d66ba82b",
@@ -14143,7 +14964,14 @@
         "pos": [
           "n"
         ],
-        "note": "esp. 係"
+        "note": "esp. 係",
+        "glosses_vi": [
+          "người phụ trách",
+          "nhiệm vụ",
+          "người phụ trách",
+          "nhân viên",
+          "cán bộ"
+        ]
       },
       {
         "glosses": [
@@ -14153,7 +14981,11 @@
         "pos": [
           "n"
         ],
-        "note": "esp. 係り"
+        "note": "esp. 係り",
+        "glosses_vi": [
+          "liên quan",
+          "liên kết"
+        ]
       }
     ],
     "examples": [
@@ -14161,14 +14993,22 @@
         "ja": "じゃんけんで係を決めることになった。",
         "furigana": "じゃんけんで{係|かかり}を{決|き}めることになった。",
         "en": "Rock Paper Scissors was used to decide who would be in charge.",
-        "tatoeba_id": 11013889
+        "tatoeba_id": 11013889,
+        "vi": "Oẳn tù tì được dùng để quyết định ai sẽ phụ trách."
       },
       {
         "ja": "こちら国際電話の係りです。",
         "en": "Overseas service here.",
-        "tatoeba_id": 224143
+        "tatoeba_id": 224143,
+        "vi": "Dịch vụ ở nước ngoài tại đây."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "người phụ trách",
+      "nhiệm vụ",
+      "nhân viên phụ trách"
+    ],
+    "note_vi": null
   },
   {
     "id": "60e92a64ac",
@@ -14196,6 +15036,10 @@
         ],
         "misc": [
           "uk"
+        ],
+        "glosses_vi": [
+          "mắc",
+          "mắc"
         ]
       }
     ],
@@ -14204,15 +15048,21 @@
         "ja": "私はかつて大病にかかったことがあった。",
         "furigana": "{私|わたし}はかつて{大病|たいびょう}にかかったことがあった。",
         "en": "Once I had a very bad disease.",
-        "tatoeba_id": 161194
+        "tatoeba_id": 161194,
+        "vi": "Một lần tôi từng mắc một căn bệnh rất nặng."
       },
       {
         "ja": "食中毒に罹ったことはありますか。",
         "furigana": "{食中毒|しょくちゅうどく}に{罹|かか}ったことはありますか。",
         "en": "Have you ever had food poisoning?",
-        "tatoeba_id": 145797
+        "tatoeba_id": 145797,
+        "vi": "Bạn từng bị ngộ độc thực phẩm chưa?"
       }
-    ]
+    ],
+    "meanings_vi": [
+      "mắc bệnh"
+    ],
+    "note_vi": null
   },
   {
     "id": "382bde5adf",
@@ -14240,6 +15090,11 @@
         "pos": [
           "v5r",
           "vt"
+        ],
+        "glosses_vi": [
+          "hạn chế",
+          "giới hạn",
+          "giới hạn phạm vi"
         ]
       },
       {
@@ -14251,6 +15106,11 @@
         "pos": [
           "v5r",
           "vi"
+        ],
+        "glosses_vi": [
+          "chỉ giới hạn trong",
+          "chỉ",
+          "chỉ giới hạn trong"
         ]
       },
       {
@@ -14263,7 +15123,12 @@
           "v5r",
           "vi"
         ],
-        "note": "as ...は...に限る"
+        "note": "as ...は...に限る",
+        "glosses_vi": [
+          "là tốt nhất",
+          "là kế hoạch tốt nhất",
+          "là cách duy nhất"
+        ]
       }
     ],
     "examples": [
@@ -14271,15 +15136,23 @@
         "ja": "金持ちが必ずしも幸福とは限らない。",
         "furigana": "{金持|かねも}ちが{必|かなら}ずしも{幸福|こうふく}とは{限|かぎ}らない。",
         "en": "The rich are not always happy.",
-        "tatoeba_id": 179680
+        "tatoeba_id": 179680,
+        "vi": "Người giàu không phải lúc nào cũng hạnh phúc."
       },
       {
         "ja": "ハイキングは秋に限る。",
         "furigana": "ハイキングは{秋|あき}に{限|かぎ}る。",
         "en": "Autumn is the best season for going on hikes.",
-        "tatoeba_id": 198349
+        "tatoeba_id": 198349,
+        "vi": "Mùa thu là mùa tốt nhất để đi bộ đường dài."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "hạn chế",
+      "giới hạn",
+      "giới hạn phạm vi"
+    ],
+    "note_vi": null
   },
   {
     "id": "f06c0b68a6",
@@ -14301,6 +15174,9 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "đồ nội thất"
         ]
       }
     ],
@@ -14309,15 +15185,21 @@
         "ja": "部屋には家具がない。",
         "furigana": "{部屋|へや}には{家具|かぐ}がない。",
         "en": "The room was bare of furniture.",
-        "tatoeba_id": 84222
+        "tatoeba_id": 84222,
+        "vi": "Căn phòng trống trơn không có đồ nội thất."
       },
       {
         "ja": "部屋にはほとんど家具がなかった。",
         "furigana": "{部屋|へや}にはほとんど{家具|かぐ}がなかった。",
         "en": "There was little furniture in the room.",
-        "tatoeba_id": 84228
+        "tatoeba_id": 84228,
+        "vi": "Phòng gần như không có đồ nội thất."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "đồ nội thất"
+    ],
+    "note_vi": null
   },
   {
     "id": "a0748eb71f",
@@ -14347,6 +15229,14 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "học tập",
+          "học bổng",
+          "nghiên cứu",
+          "thông thái",
+          "tri thức",
+          "giáo dục"
         ]
       },
       {
@@ -14357,6 +15247,11 @@
         ],
         "pos": [
           "n-suf"
+        ],
+        "glosses_vi": [
+          "nghiên cứu",
+          "-học",
+          "-học"
         ]
       }
     ],
@@ -14365,14 +15260,23 @@
         "ja": "彼は非常に学がある。",
         "furigana": "{彼|かれ}は{非常|ひじょう}に{学|がく}がある。",
         "en": "He is very learned.",
-        "tatoeba_id": 100723
+        "tatoeba_id": 100723,
+        "vi": "Anh ấy rất uyên bác."
       },
       {
         "ja": "少年老い易く学成り難し。",
         "en": "Art is long, time is fleeting.",
-        "tatoeba_id": 146487
+        "tatoeba_id": 146487,
+        "vi": "Nghệ thuật dài lâu, thời gian thì ngắn ngủi."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "học vấn",
+      "học bổng",
+      "thông thái",
+      "tri thức"
+    ],
+    "note_vi": null
   },
   {
     "id": "27db6f596b",
@@ -14396,6 +15300,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "khung tranh",
+          "tranh đóng khung"
         ]
       },
       {
@@ -14406,6 +15314,10 @@
         "pos": [
           "n",
           "n-suf"
+        ],
+        "glosses_vi": [
+          "số tiền",
+          "tổng số"
         ]
       }
     ],
@@ -14414,15 +15326,22 @@
         "ja": "この額は税込みです。",
         "furigana": "この{額|がく}は{税込|ぜいこ}みです。",
         "en": "This amount includes tax.",
-        "tatoeba_id": 222592
+        "tatoeba_id": 222592,
+        "vi": "Số tiền này đã bao gồm thuế."
       },
       {
         "ja": "この額に入れると絵が引き立ちます。",
         "furigana": "この{額|がく}に{入|い}れると{絵|え}が{引|ひ}き{立|た}ちます。",
         "en": "This frame shows the painting to good advantage.",
-        "tatoeba_id": 222593
+        "tatoeba_id": 222593,
+        "vi": "Khung tranh làm nổi bật bức tranh."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "khung tranh",
+      "tranh đóng khung"
+    ],
+    "note_vi": null
   },
   {
     "id": "c231d12e3a",
@@ -14452,6 +15371,10 @@
           "n",
           "vs",
           "vt"
+        ],
+        "glosses_vi": [
+          "sẵn sàng",
+          "đã chuẩn bị tinh thần"
         ]
       },
       {
@@ -14463,6 +15386,10 @@
           "n",
           "vs",
           "vt"
+        ],
+        "glosses_vi": [
+          "quyết tâm",
+          "quyết chí"
         ]
       },
       {
@@ -14473,6 +15400,9 @@
           "n",
           "vs",
           "vt"
+        ],
+        "glosses_vi": [
+          "chịu nhận số phận"
         ]
       }
     ],
@@ -14481,15 +15411,24 @@
         "ja": "仕方がないと覚悟をきめてその仕事を引き受けた。",
         "furigana": "{仕方|しかた}がないと{覚悟|かくご}をきめてその{仕事|しごと}を{引|ひ}き{受|う}けた。",
         "en": "I agreed to take on the job realizing that I had no choice.",
-        "tatoeba_id": 2223946
+        "tatoeba_id": 2223946,
+        "vi": "Tôi đã nhận việc sau khi nhận ra mình không còn lựa chọn nào khác."
       },
       {
         "ja": "私はすでに覚悟はできています。",
         "furigana": "{私|わたし}はすでに{覚悟|かくご}はできています。",
         "en": "I am already prepared.",
-        "tatoeba_id": 160508
+        "tatoeba_id": 160508,
+        "vi": "Tôi đã chuẩn bị sẵn sàng."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "quyết tâm",
+      "chịu đựng",
+      "sẵn sàng",
+      "chuẩn bị"
+    ],
+    "note_vi": null
   },
   {
     "id": "1a56358cae",
@@ -14522,6 +15461,16 @@
         "pos": [
           "adj-na",
           "n"
+        ],
+        "glosses_vi": [
+          "chắc chắn",
+          "chắc chắn",
+          "chắc chắn",
+          "chắc chắn",
+          "chắc chắn",
+          "chắc chắn",
+          "chắc chắn",
+          "chắc chắn"
         ]
       }
     ],
@@ -14529,14 +15478,22 @@
       {
         "ja": "これは遅いけど確実な方法だ。",
         "en": "This is a slow but certain way.",
-        "tatoeba_id": 218196
+        "tatoeba_id": 218196,
+        "vi": "Đây là cách chậm nhưng chắc chắn."
       },
       {
         "ja": "彼が行くのは確実だ。",
         "en": "It is definite that he will go.",
-        "tatoeba_id": 120374
+        "tatoeba_id": 120374,
+        "vi": "Chắc chắn là anh ấy sẽ đi."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "chắc chắn",
+      "đáng tin",
+      "vững chắc"
+    ],
+    "note_vi": null
   },
   {
     "id": "658366a1aa",
@@ -14560,6 +15517,11 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "học giả",
+          "nhà học thuật",
+          "nhà khoa học"
         ]
       },
       {
@@ -14569,6 +15531,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "người uyên bác",
+          "người có học"
         ]
       }
     ],
@@ -14577,15 +15543,21 @@
         "ja": "彼は学者でなくて活動家だ。",
         "furigana": "{彼|かれ}は{学者|がくしゃ}でなくて{活動|かつどう}{家|いえ}だ。",
         "en": "He is not a learned man, but a man of action.",
-        "tatoeba_id": 108847
+        "tatoeba_id": 108847,
+        "vi": "Anh ấy không phải là người học rộng mà là người thực hành."
       },
       {
         "ja": "その学者はライフワークを続けた。",
         "furigana": "その{学者|がくしゃ}はライフワークを{続|つづ}けた。",
         "en": "The scholar carried on his lifework.",
-        "tatoeba_id": 211651
+        "tatoeba_id": 211651,
+        "vi": "Nhà học giả tiếp tục công việc cả đời."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "học giả"
+    ],
+    "note_vi": null
   },
   {
     "id": "bcb8af927c",
@@ -14613,6 +15585,10 @@
           "n",
           "vs",
           "vt"
+        ],
+        "glosses_vi": [
+          "học tập",
+          "học tập"
         ]
       }
     ],
@@ -14620,14 +15596,21 @@
       {
         "ja": "彼は１１歳の時から英語の学習をはじめました。",
         "en": "He started learning English at the age of eleven.",
-        "tatoeba_id": 115290
+        "tatoeba_id": 115290,
+        "vi": "Anh ấy bắt đầu học tiếng Anh từ năm mười một tuổi."
       },
       {
         "ja": "日本語は学習するのに難しい言語だとよく言われる。",
         "en": "Japanese is often said to be a difficult language to learn.",
-        "tatoeba_id": 122338
+        "tatoeba_id": 122338,
+        "vi": "Người ta thường nói tiếng Nhật là ngôn ngữ khó học."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "học tập",
+      "sự học"
+    ],
+    "note_vi": null
   },
   {
     "id": "cb73559c84",
@@ -14653,6 +15636,10 @@
         "pos": [
           "v5s",
           "vt"
+        ],
+        "glosses_vi": [
+          "giấu",
+          "giấu"
         ]
       }
     ],
@@ -14661,15 +15648,22 @@
         "ja": "私は母がケーキを隠すのを見た。",
         "furigana": "{私|わたし}は{母|はは}がケーキを{隠|かく}すのを{見|み}た。",
         "en": "I saw my mother hide the cake.",
-        "tatoeba_id": 152874
+        "tatoeba_id": 152874,
+        "vi": "Tôi thấy mẹ giấu chiếc bánh."
       },
       {
         "ja": "彼女は自分の感情を隠そうとした。",
         "furigana": "{彼女|かのじょ}は{自分|じぶん}の{感情|かんじょう}を{隠|かく}そうとした。",
         "en": "She tried to hide her feelings.",
-        "tatoeba_id": 89062
+        "tatoeba_id": 89062,
+        "vi": "Cô ấy cố che giấu cảm xúc của mình."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "giấu",
+      "che giấu"
+    ],
+    "note_vi": null
   },
   {
     "id": "adc631a6f6",
@@ -14699,6 +15693,10 @@
           "vs",
           "vt",
           "vi"
+        ],
+        "glosses_vi": [
+          "mở rộng",
+          "mở mang"
         ]
       },
       {
@@ -14711,6 +15709,10 @@
           "vs",
           "vt",
           "vi"
+        ],
+        "glosses_vi": [
+          "phóng đại",
+          "phóng to"
         ]
       },
       {
@@ -14723,6 +15725,10 @@
           "vs",
           "vt",
           "vi"
+        ],
+        "glosses_vi": [
+          "leo thang",
+          "lan rộng"
         ]
       }
     ],
@@ -14731,14 +15737,21 @@
         "ja": "今年は事業が５０％拡大した。",
         "furigana": "{今年|ことし}は{事業|じぎょう}が５０％{拡大|かくだい}した。",
         "en": "The business has expanded by 50% this year.",
-        "tatoeba_id": 236817
+        "tatoeba_id": 236817,
+        "vi": "Kinh doanh đã mở rộng 50% trong năm nay."
       },
       {
         "ja": "その都市は最近急速に拡大した。",
         "en": "The city has rapidly expanded recently.",
-        "tatoeba_id": 207551
+        "tatoeba_id": 207551,
+        "vi": "Gần đây thành phố phát triển nhanh."
       }
-    ]
+    ],
+    "meanings_vi": [
+      "phóng đại",
+      "mở rộng"
+    ],
+    "note_vi": null
   },
   {
     "id": "999fa2ee16",
@@ -14771,6 +15784,15 @@
           "n",
           "vs",
           "vt"
+        ],
+        "glosses_vi": [
+          "xác nhận",
+          "thẩm tra",
+          "xác thực",
+          "xem xét",
+          "kiểm tra",
+          "khẳng định",
+          "nhận diện"
         ]
       }
     ],
@@ -14779,14 +15801,20 @@
         "ja": "その報道はまだ確認されてない。",
         "furigana": "その{報道|ほうどう}はまだ{確認|かくにん}されてない。",
         "en": "The report has not been confirmed yet.",
-        "tatoeba_id": 206783
+        "tatoeba_id": 206783,
+        "vi": "Tin tức đó vẫn chưa được xác nhận."
       },
       {
         "ja": "予約は確認されています。",
         "furigana": "{予約|よやく}は{確認|かくにん}されています。",
         "en": "I have a confirmed reservation.",
-        "tatoeba_id": 78975
+        "tatoeba_id": 78975,
+        "vi": "Tôi đã đặt trước và được xác nhận có chỗ."
       }
+    ],
+    "meanings_vi": [
+      "khẳng định",
+      "xác nhận"
     ]
   },
   {
@@ -14819,6 +15847,13 @@
           "n",
           "vs",
           "vi"
+        ],
+        "glosses_vi": [
+          "học tập",
+          "học vấn",
+          "học",
+          "giáo dục",
+          "kiến thức"
         ]
       },
       {
@@ -14829,6 +15864,11 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "ngành học",
+          "môn học",
+          "khoa học"
         ]
       }
     ],
@@ -14837,13 +15877,20 @@
         "ja": "学問に王道なし。",
         "furigana": "{学問|がくもん}に{王道|おうどう}なし。",
         "en": "There is no easy road to learning.",
-        "tatoeba_id": 184185
+        "tatoeba_id": 184185,
+        "vi": "Muốn học đâu có đường bằng phẳng."
       },
       {
         "ja": "少しばかりの学問は危険なもの。",
         "en": "A little learning is a dangerous thing.",
-        "tatoeba_id": 146844
+        "tatoeba_id": 146844,
+        "vi": "Mới học ít mà đã thành nguy."
       }
+    ],
+    "meanings_vi": [
+      "học vấn",
+      "việc học",
+      "học tập"
     ]
   },
   {
@@ -14873,6 +15920,11 @@
         "pos": [
           "v1",
           "vi"
+        ],
+        "glosses_vi": [
+          "trốn / che giấu",
+          "ẩn mình",
+          "ẩn nấp"
         ]
       },
       {
@@ -14885,6 +15937,12 @@
         "pos": [
           "v1",
           "vi"
+        ],
+        "glosses_vi": [
+          "biến mất (đằng sau)",
+          "bị che khuất (bởi)",
+          "bị che mờ",
+          "thoát khỏi tầm mắt"
         ]
       },
       {
@@ -14895,6 +15953,10 @@
         "pos": [
           "v1",
           "vi"
+        ],
+        "glosses_vi": [
+          "ẩn cư",
+          "rút lui khỏi đời"
         ]
       },
       {
@@ -14907,7 +15969,13 @@
           "v1",
           "vi"
         ],
-        "note": "usu. prenominally as 隠れた"
+        "note": "usu. prenominally as 隠れた",
+        "glosses_vi": [
+          "không ai biết đến (như tài năng)",
+          "chưa được phát hiện",
+          "ẩn ý (nghĩa là)"
+        ],
+        "note_vi": "thường dùng như bổ ngữ đứng trước danh từ: 隠れた"
       },
       {
         "glosses": [
@@ -14920,7 +15988,11 @@
         "misc": [
           "hon"
         ],
-        "note": "as お隠れになる"
+        "note": "as お隠れになる",
+        "glosses_vi": [
+          "qua đời (dùng cho người địa vị cao)"
+        ],
+        "note_vi": "như お隠れになる"
       }
     ],
     "examples": [
@@ -14928,13 +16000,21 @@
         "ja": "太陽が雲のかげに隠れた。",
         "furigana": "{太陽|たいよう}が{雲|くも}のかげに{隠|かく}れた。",
         "en": "The sun disappeared behind a cloud.",
-        "tatoeba_id": 138184
+        "tatoeba_id": 138184,
+        "vi": "Mặt trời khuất sau đám mây."
       },
       {
         "ja": "子どもは箱の中に隠れていた。",
         "en": "The child was hiding in the box.",
-        "tatoeba_id": 168856
+        "tatoeba_id": 168856,
+        "vi": "Thằng bé đang trốn trong thùng."
       }
+    ],
+    "meanings_vi": [
+      "trốn",
+      "bị che khuất",
+      "ẩn mình",
+      "biến mất"
     ]
   },
   {
@@ -14960,6 +16040,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "bóng râm",
+          "bóng"
         ]
       },
       {
@@ -14970,6 +16054,11 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "đằng sau (vật)",
+          "mặt kia",
+          "phía sau"
         ]
       },
       {
@@ -14980,6 +16069,11 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "dưới bàn tay / hậu trường",
+          "ở hậu trường",
+          "nói sau lưng"
         ]
       },
       {
@@ -14989,6 +16083,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "bóng tối (trong biểu cảm, tính cách)",
+          "tối tăm"
         ]
       }
     ],
@@ -14997,13 +16095,20 @@
         "ja": "あの木の陰に腰をおろしましょう。",
         "furigana": "あの{木|き}の{陰|かげ}に{腰|こし}をおろしましょう。",
         "en": "Let's sit down in the shade of that tree.",
-        "tatoeba_id": 230435
+        "tatoeba_id": 230435,
+        "vi": "Chúng ta hãy ngồi nghỉ dưới bóng cây kia."
       },
       {
         "ja": "陰で他人の悪口を言うべきでない。",
         "en": "You should not speak ill of others behind their backs.",
-        "tatoeba_id": 189937
+        "tatoeba_id": 189937,
+        "vi": "Không nên nói xấu người khác sau lưng họ."
       }
+    ],
+    "meanings_vi": [
+      "bóng râm",
+      "bóng",
+      "mặt kia"
     ]
   },
   {
@@ -15031,6 +16136,12 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "bóng",
+          "hình bóng",
+          "dáng",
+          "hình dạng"
         ]
       },
       {
@@ -15040,6 +16151,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "ảnh phản chiếu",
+          "hình ảnh"
         ]
       },
       {
@@ -15048,6 +16163,9 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "điềm xấu"
         ]
       },
       {
@@ -15056,6 +16174,9 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "ánh sáng (sao, trăng)"
         ]
       },
       {
@@ -15065,6 +16186,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "dấu tích",
+          "bóng mờ (của chính mình ngày trước)"
         ]
       },
       {
@@ -15076,7 +16201,13 @@
         "pos": [
           "n"
         ],
-        "note": "non-standard; usu. written as 陰"
+        "note": "non-standard; usu. written as 陰",
+        "glosses_vi": [
+          "đằng sau",
+          "hậu cảnh",
+          "mặt kia"
+        ],
+        "note_vi": "không theo quy cách chuẩn; thường viết là 陰"
       }
     ],
     "examples": [
@@ -15084,13 +16215,20 @@
         "ja": "彼女は病気で見る影もなかった。",
         "furigana": "{彼女|かのじょ}は{病気|びょうき}で{見|み}る{影|かげ}もなかった。",
         "en": "After her sickness, she's only a shadow of her former self.",
-        "tatoeba_id": 87024
+        "tatoeba_id": 87024,
+        "vi": "Sau khi ốm, cô ấy chỉ còn là bóng ma của chính mình."
       },
       {
         "ja": "水たまりに映った影が見えた。",
         "en": "Reflections could be seen in the puddles.",
-        "tatoeba_id": 143812
+        "tatoeba_id": 143812,
+        "vi": "Có thể thấy bóng của những vật phản chiếu trong các vũng nước."
       }
+    ],
+    "meanings_vi": [
+      "bóng râm",
+      "bóng",
+      "mặt kia"
     ]
   },
   {
@@ -15118,6 +16256,12 @@
         "pos": [
           "v1",
           "vi"
+        ],
+        "glosses_vi": [
+          "bị sứt / bị mẻ",
+          "bị hỏng",
+          "gãy (ra)",
+          "bị hư"
         ]
       },
       {
@@ -15129,6 +16273,11 @@
         "pos": [
           "v1",
           "vi"
+        ],
+        "glosses_vi": [
+          "bị mất (trong bộ, đội)",
+          "vắng mặt",
+          "bị thất lạc"
         ]
       },
       {
@@ -15141,6 +16290,12 @@
         "pos": [
           "v1",
           "vi"
+        ],
+        "glosses_vi": [
+          "thiếu / khuyết",
+          "thiếu (vào)",
+          "không đủ",
+          "thiếu sót"
         ]
       },
       {
@@ -15152,7 +16307,12 @@
           "v1",
           "vi"
         ],
-        "note": "also 虧ける"
+        "note": "also 虧ける",
+        "glosses_vi": [
+          "khuyết (mặt trăng)",
+          "nhật thực / nguyệt thực"
+        ],
+        "note_vi": "cũng viết là 虧ける"
       }
     ],
     "examples": [
@@ -15160,13 +16320,15 @@
         "ja": "メアリーは思いやりに欠けている。",
         "furigana": "メアリーは{思|おも}いやりに{欠|か}けている。",
         "en": "Mary is lacking in delicacy.",
-        "tatoeba_id": 194593
+        "tatoeba_id": 194593,
+        "vi": "Mary thiếu tế nhị."
       },
       {
         "ja": "彼には常識が欠けている。",
         "furigana": "{彼|かれ}には{常識|じょうしき}が{欠|か}けている。",
         "en": "He is devoid of common sense.",
-        "tatoeba_id": 118817
+        "tatoeba_id": 118817,
+        "vi": "Anh ấy thiếu lắm phán đoán thông thường."
       }
     ]
   },
@@ -15199,6 +16361,14 @@
         "pos": [
           "n",
           "n-suf"
+        ],
+        "glosses_vi": [
+          "mức độ",
+          "phạm vi",
+          "lượng",
+          "cân bằng",
+          "tình trạng",
+          "điều kiện"
         ]
       },
       {
@@ -15208,6 +16378,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "tình trạng sức khỏe",
+          "trạng thái sức khỏe"
         ]
       },
       {
@@ -15220,6 +16394,11 @@
           "n",
           "vs",
           "vt"
+        ],
+        "glosses_vi": [
+          "điều chỉnh",
+          "dùng vừa phải",
+          "điều hòa"
         ]
       },
       {
@@ -15230,6 +16409,9 @@
           "n",
           "vs",
           "vt"
+        ],
+        "glosses_vi": [
+          "cộng và trừ"
         ]
       },
       {
@@ -15239,6 +16421,10 @@
         ],
         "pos": [
           "n-suf"
+        ],
+        "glosses_vi": [
+          "dấu hiệu nhỏ của",
+          "trạng thái nhẹ của"
         ]
       },
       {
@@ -15247,6 +16433,9 @@
         ],
         "pos": [
           "n-suf"
+        ],
+        "glosses_vi": [
+          "vừa ý / vừa mức"
         ]
       }
     ],
@@ -15255,14 +16444,20 @@
         "ja": "おいおい、ちょっとは加減してくれよ。",
         "furigana": "おいおい、ちょっとは{加減|かげん}してくれよ。",
         "en": "Hey, go a little easier on me, will you?",
-        "tatoeba_id": 10989322
+        "tatoeba_id": 10989322,
+        "vi": "Này, hãy nhẹ tay với tôi một chút!"
       },
       {
         "ja": "お肉の焼き加減は、いかがなさいますか？",
         "furigana": "お{肉|にく}の{焼|や}き{加減|かげん}は、いかがなさいますか？",
         "en": "How would you like your steak cooked?",
-        "tatoeba_id": 74914
+        "tatoeba_id": 74914,
+        "vi": "Bạn muốn thịt bò của mình chín ở mức nào?"
       }
+    ],
+    "meanings_vi": [
+      "phép cộng và phép trừ",
+      "điều tiết"
     ]
   },
   {
@@ -15292,6 +16487,10 @@
           "n",
           "adv",
           "adj-no"
+        ],
+        "glosses_vi": [
+          "quá khứ",
+          "những ngày đã qua"
         ]
       },
       {
@@ -15300,6 +16499,9 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "quá khứ của một người (thường muốn giấu)"
         ]
       },
       {
@@ -15318,6 +16520,9 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "kiếp trước"
         ]
       }
     ],
@@ -15326,14 +16531,21 @@
         "ja": "私はいつまでも過去にこだわらないようにと心がけている。",
         "furigana": "{私|わたし}はいつまでも{過去|かこ}にこだわらないようにと{心|こころ}がけている。",
         "en": "I try not to dwell on the past.",
-        "tatoeba_id": 161409
+        "tatoeba_id": 161409,
+        "vi": "Tôi luôn cố gắng không để mình dằn dọc mãi trong quá khứ."
       },
       {
         "ja": "私たちは未来のために過去を学ぶ。",
         "furigana": "{私|わたし}たちは{未来|みらい}のために{過去|かこ}を{学|まな}ぶ。",
         "en": "We study the past for the sake of the future.",
-        "tatoeba_id": 165109
+        "tatoeba_id": 165109,
+        "vi": "Chúng ta học quá khứ vì tương lai."
       }
+    ],
+    "meanings_vi": [
+      "quá khứ",
+      "những ngày đã qua",
+      "trước đây"
     ]
   },
   {
@@ -15362,6 +16574,11 @@
         ],
         "misc": [
           "uk"
+        ],
+        "glosses_vi": [
+          "giỏ (mua sắm)",
+          "giỏ / rổ",
+          "lồng"
         ]
       }
     ],
@@ -15369,14 +16586,20 @@
       {
         "ja": "そのかごはリンゴでいっぱいだった。",
         "en": "The basket was full of apples.",
-        "tatoeba_id": 213288
+        "tatoeba_id": 213288,
+        "vi": "Giỏ đầy táo."
       },
       {
         "ja": "籠の中のリンゴの数を数えなさい。",
         "furigana": "{籠|かご}の{中|なか}のリンゴの{数|かず}を{数|かぞ}えなさい。",
         "en": "Count the apples in the basket.",
-        "tatoeba_id": 77085
+        "tatoeba_id": 77085,
+        "vi": "Hãy đếm số táo trong giỏ."
       }
+    ],
+    "meanings_vi": [
+      "giỏ",
+      "lồng"
     ]
   },
   {
@@ -15416,6 +16639,10 @@
         "pos": [
           "v5m",
           "vt"
+        ],
+        "glosses_vi": [
+          "bao vây",
+          "vây thành"
         ]
       },
       {
@@ -15425,6 +16652,9 @@
         "pos": [
           "v5m",
           "vt"
+        ],
+        "glosses_vi": [
+          "chơi (cờ vây, shogi)"
         ]
       }
     ],
@@ -15433,14 +16663,20 @@
         "ja": "庭は木のフェンスで囲まれていた。",
         "furigana": "{庭|にわ}は{木|き}のフェンスで{囲|かこ}まれていた。",
         "en": "The garden was surrounded by a wooden fence.",
-        "tatoeba_id": 207707
+        "tatoeba_id": 207707,
+        "vi": "Khu vườn được bao quanh bởi hàng rào gỗ."
       },
       {
         "ja": "彼は子供たちに囲まれて座った。",
         "furigana": "{彼|かれ}は{子供|こども}たちに{囲|かこ}まれて{座|すわ}った。",
         "en": "He sat surrounded by his children.",
-        "tatoeba_id": 106562
+        "tatoeba_id": 106562,
+        "vi": "Anh ấy ngồi, xung quanh là những đứa trẻ."
       }
+    ],
+    "meanings_vi": [
+      "bao quanh",
+      "vây quanh"
     ]
   },
   {
@@ -15465,6 +16701,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "hỏa hoạn",
+          "cháy"
         ]
       }
     ],
@@ -15472,14 +16712,20 @@
       {
         "ja": "火災の理由は何か。",
         "en": "What caused the fire?",
-        "tatoeba_id": 186714
+        "tatoeba_id": 186714,
+        "vi": "Nguyên nhân của vụ cháy là gì?"
       },
       {
         "ja": "町の真ん中で火災が発生した。",
         "furigana": "{町|まち}の{真|ま}ん{中|なか}で{火災|かさい}が{発生|はっせい}した。",
         "en": "A fire broke out in the middle of the city.",
-        "tatoeba_id": 126127
+        "tatoeba_id": 126127,
+        "vi": "Một vụ cháy đã bùng phát giữa thị trấn."
       }
+    ],
+    "meanings_vi": [
+      "hỏa hoạn",
+      "cháy"
     ]
   },
   {
@@ -15513,14 +16759,19 @@
         "ja": "この菓子を自由にお取り下さい。",
         "furigana": "この{菓子|かし}を{自由|じゆう}にお{取|と}り{下|くだ}さい。",
         "en": "Please help yourself to these cakes.",
-        "tatoeba_id": 222701
+        "tatoeba_id": 222701,
+        "vi": "Xin cứ tự nhiên lấy những chiếc bánh này."
       },
       {
         "ja": "その子供は菓子をつかんだ。",
         "furigana": "その{子供|こども}は{菓子|かし}をつかんだ。",
         "en": "The child grabbed the candy.",
-        "tatoeba_id": 210134
+        "tatoeba_id": 210134,
+        "vi": "Thằng bé túm lấy chiếc kẹo."
       }
+    ],
+    "meanings_vi": [
+      "bánh kẹo"
     ]
   },
   {
@@ -15548,6 +16799,13 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "khoản vay",
+          "cho vay",
+          "thuê",
+          "cho thuê",
+          "bán thuê"
         ]
       },
       {
@@ -15572,6 +16830,11 @@
         ],
         "misc": [
           "abbr"
+        ],
+        "glosses_vi": [
+          "bên cho vay",
+          "cách cho vay",
+          "bên có"
         ]
       }
     ],
@@ -15580,14 +16843,20 @@
         "ja": "でも、これで１つ貸しだね。",
         "furigana": "でも、これで１つ{貸|か}しだね。",
         "en": "But you're going to owe me one.",
-        "tatoeba_id": 202119
+        "tatoeba_id": 202119,
+        "vi": "Nhưng thế này thì bạn nợ tôi một cái nhé."
       },
       {
         "ja": "ペンが必要でしたらお貸しいたします。",
         "furigana": "ペンが{必要|ひつよう}でしたらお{貸|か}しいたします。",
         "en": "If you want a pen, I will lend you one.",
-        "tatoeba_id": 196643
+        "tatoeba_id": 196643,
+        "vi": "Nếu cần bút, tôi sẽ cho bạn mượn."
       }
+    ],
+    "meanings_vi": [
+      "khoản vay",
+      "cho vay"
     ]
   },
   {
@@ -15612,6 +16881,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "việc nhà",
+          "công việc nội trợ"
         ]
       },
       {
@@ -15621,6 +16894,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "việc gia đình",
+          "chuyện gia đình"
         ]
       }
     ],
@@ -15629,14 +16906,20 @@
         "ja": "私は両親が家事をするのを手伝った。",
         "furigana": "{私|わたし}は{両親|りょうしん}が{家事|かじ}をするのを{手伝|てつだ}った。",
         "en": "I helped my parents with the housework.",
-        "tatoeba_id": 152333
+        "tatoeba_id": 152333,
+        "vi": "Tôi đã giúp bố mẹ làm việc nhà."
       },
       {
         "ja": "彼女はあれこれと家事の手伝いをした。",
         "furigana": "{彼女|かのじょ}はあれこれと{家事|かじ}の{手伝|てつだ}いをした。",
         "en": "She made herself useful about the room.",
-        "tatoeba_id": 93359
+        "tatoeba_id": 93359,
+        "vi": "Cô ấy làm nhiều việc để giúp đỡ quanh nhà."
       }
+    ],
+    "meanings_vi": [
+      "việc nhà",
+      "công việc nội trợ"
     ]
   },
   {
@@ -15663,6 +16946,11 @@
         ],
         "pos": [
           "adj-i"
+        ],
+        "glosses_vi": [
+          "thông minh",
+          "khôn ngoan",
+          "lanh lợi"
         ]
       },
       {
@@ -15676,6 +16964,11 @@
         ],
         "misc": [
           "chn"
+        ],
+        "glosses_vi": [
+          "ngoan ngoãn (đặc biệt trẻ em / thú cưng)",
+          "vâng lời",
+          "ngoan"
         ]
       }
     ],
@@ -15684,14 +16977,21 @@
         "ja": "偉人が必ずしも賢いとは限らない。",
         "furigana": "{偉人|いじん}が{必|かなら}ずしも{賢|かしこ}いとは{限|かぎ}らない。",
         "en": "Great men are not always wise.",
-        "tatoeba_id": 191137
+        "tatoeba_id": 191137,
+        "vi": "Vị đại nhân cũng không nhất thiết là người thông minh."
       },
       {
         "ja": "その問題を解いたとはボブは賢い。",
         "furigana": "その{問題|もんだい}を{解|と}いたとはボブは{賢|かしこ}い。",
         "en": "It was clever of Bob to solve that problem.",
-        "tatoeba_id": 206382
+        "tatoeba_id": 206382,
+        "vi": "Bob thật lanh lợi khi giải được bài toán đó."
       }
+    ],
+    "meanings_vi": [
+      "thông minh",
+      "khôn ngoan",
+      "lanh lợi"
     ]
   },
   {
@@ -15714,6 +17014,9 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "ca sĩ"
         ]
       }
     ],
@@ -15722,14 +17025,19 @@
         "ja": "その歌手は若者たちのアイドルだ。",
         "furigana": "その{歌手|かしゅ}は{若者|わかもの}たちのアイドルだ。",
         "en": "That singer is a teenage idol.",
-        "tatoeba_id": 211970
+        "tatoeba_id": 211970,
+        "vi": "Ca sĩ đó là thần tượng của giới trẻ."
       },
       {
         "ja": "彼女が歌手だなんてとんでもない。",
         "furigana": "{彼女|かのじょ}が{歌手|かしゅ}だなんてとんでもない。",
         "en": "She is anything but a singer.",
-        "tatoeba_id": 90827
+        "tatoeba_id": 90827,
+        "vi": "Cô ấy nào có phải là ca sĩ."
       }
+    ],
+    "meanings_vi": [
+      "ca sĩ"
     ]
   },
   {
@@ -15754,6 +17062,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "số lượng",
+          "con số"
         ]
       }
     ],
@@ -15762,14 +17074,20 @@
         "ja": "旅行者の数が近年大きく増加した。",
         "furigana": "{旅行者|りょこうしゃ}の{数|かず}が{近年|きんねん}{大|おお}きく{増加|ぞうか}した。",
         "en": "The number of tourists has increased greatly in recent years.",
-        "tatoeba_id": 78140
+        "tatoeba_id": 78140,
+        "vi": "Số lượng khách du lịch đã tăng mạnh trong những năm gần đây."
       },
       {
         "ja": "市内を走る自動車の数が増えた。",
         "furigana": "{市内|しない}を{走|はし}る{自動車|じどうしゃ}の{数|かず}が{増|ふ}えた。",
         "en": "The number of cars driven in the city has increased.",
-        "tatoeba_id": 168310
+        "tatoeba_id": 168310,
+        "vi": "Số ô tô lưu hành trong thành phố đã tăng."
       }
+    ],
+    "meanings_vi": [
+      "số",
+      "con số"
     ]
   },
   {
@@ -15796,6 +17114,10 @@
         "pos": [
           "v5g",
           "vt"
+        ],
+        "glosses_vi": [
+          "kiếm (tiền)",
+          "bươn chải kiếm tiền"
         ]
       },
       {
@@ -15807,6 +17129,11 @@
         "pos": [
           "v5g",
           "vt"
+        ],
+        "glosses_vi": [
+          "ghi điểm",
+          "giành (thời gian)",
+          "kéo dài thời gian"
         ]
       },
       {
@@ -15827,13 +17154,19 @@
         "ja": "彼は演説を引き延ばして時を稼ごうとした。",
         "furigana": "{彼|かれ}は{演説|えんぜつ}を{引|ひ}き{延|の}ばして{時|とき}を{稼|かせ}ごうとした。",
         "en": "He tried to gain time by making a longer speech.",
-        "tatoeba_id": 109576
+        "tatoeba_id": 109576,
+        "vi": "Anh ấy kéo dài bài diễn thuyết để kiếm thêm thời gian."
       },
       {
         "ja": "彼はホームラン３本を打ち、８点を稼いだ。",
         "en": "He hit three home runs, scoring eight runs.",
-        "tatoeba_id": 110985
+        "tatoeba_id": 110985,
+        "vi": "Anh ấy đánh ba cú home run, ghi được 8 điểm."
       }
+    ],
+    "meanings_vi": [
+      "kiếm thu nhập",
+      "lao động"
     ]
   },
   {
@@ -15859,6 +17192,10 @@
         "pos": [
           "v1",
           "vt"
+        ],
+        "glosses_vi": [
+          "đếm",
+          "liệt kê"
         ]
       },
       {
@@ -15870,6 +17207,11 @@
         "pos": [
           "v1",
           "vt"
+        ],
+        "glosses_vi": [
+          "đếm là",
+          "là tổng cộng",
+          "đạt tới"
         ]
       },
       {
@@ -15881,6 +17223,11 @@
         "pos": [
           "v1",
           "vt"
+        ],
+        "glosses_vi": [
+          "tính là",
+          "bao gồm trong",
+          "coi là"
         ]
       }
     ],
@@ -15889,13 +17236,18 @@
         "ja": "あの子は２０まで数えられる。",
         "furigana": "あの{子|こ}は２０まで{数|かぞ}えられる。",
         "en": "That child can count to twenty.",
-        "tatoeba_id": 230974
+        "tatoeba_id": 230974,
+        "vi": "Con bé đó có thể đếm đến hai mươi."
       },
       {
         "ja": "日本は世界の経済大国の１つに数えられる。",
         "en": "Japan ranks among the economic powers of the world.",
-        "tatoeba_id": 631929
+        "tatoeba_id": 631929,
+        "vi": "Nhật Bản được coi là một trong các cường quốc kinh tế của thế giới."
       }
+    ],
+    "meanings_vi": [
+      "đếm"
     ]
   },
   {
@@ -15928,7 +17280,14 @@
           "n",
           "n-suf"
         ],
-        "note": "がた when a suffix"
+        "note": "がた when a suffix",
+        "glosses_vi": [
+          "kiểu",
+          "phong cách",
+          "mẫu",
+          "hoa văn"
+        ],
+        "note_vi": "đọc là がた khi là hậu tố"
       },
       {
         "glosses": [
@@ -15951,6 +17310,11 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "kata (chuỗi tư thế và động tác trong võ thuật)",
+          "phong cách (kabuki, noh)",
+          "biểu diễn"
         ]
       },
       {
@@ -15963,6 +17327,13 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "quy ước",
+          "truyền thống",
+          "mẫu chuẩn",
+          "công thức",
+          "cách dùng"
         ]
       },
       {
@@ -15973,7 +17344,12 @@
         "pos": [
           "n"
         ],
-        "note": "がた when a suffix"
+        "note": "がた when a suffix",
+        "glosses_vi": [
+          "cỡ (máy)",
+          "inch (cỡ màn hình, đĩa, cảm biến)"
+        ],
+        "note_vi": "đọc là がた khi là hậu tố"
       },
       {
         "glosses": [
@@ -15984,6 +17360,9 @@
         ],
         "misc": [
           "rare"
+        ],
+        "glosses_vi": [
+          "dạng (phân loại)"
         ]
       }
     ],
@@ -15992,13 +17371,15 @@
         "ja": "３２型テレビが欲しいです。",
         "furigana": "３２{型|かた}テレビが{欲|ほ}しいです。",
         "en": "I want to buy a 32-inch TV screen.",
-        "tatoeba_id": 10097780
+        "tatoeba_id": 10097780,
+        "vi": "Tôi muốn mua màn hình TV 32 inch."
       },
       {
         "ja": "その像は型に入れられて作られた。",
         "furigana": "その{像|ぞう}は{型|かた}に{入|い}れられて{作|つく}られた。",
         "en": "The statue was cast in a mold.",
-        "tatoeba_id": 208331
+        "tatoeba_id": 208331,
+        "vi": "Tượng được đúc trong khuôn."
       }
     ]
   },
@@ -16022,6 +17403,9 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "vai"
         ]
       },
       {
@@ -16030,6 +17414,9 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "đường vai (đường, địa hình)"
         ]
       },
       {
@@ -16039,6 +17426,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "sức ném",
+          "khả năng ném"
         ]
       },
       {
@@ -16047,6 +17438,9 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "góc trên (trang, ký tự)"
         ]
       }
     ],
@@ -16055,13 +17449,18 @@
         "ja": "肩が痛い。",
         "furigana": "{肩|かた}が{痛|いた}い。",
         "en": "I have a pain in the shoulder.",
-        "tatoeba_id": 175202
+        "tatoeba_id": 175202,
+        "vi": "Vai tôi đau."
       },
       {
         "ja": "彼は手を私の肩に置いた。",
         "en": "He rested his hand on my shoulder.",
-        "tatoeba_id": 104487
+        "tatoeba_id": 104487,
+        "vi": "Anh ấy đặt tay lên vai tôi."
       }
+    ],
+    "meanings_vi": [
+      "vai"
     ]
   },
   {
@@ -16089,7 +17488,13 @@
         "pos": [
           "adj-i"
         ],
-        "note": "esp. 固い and 堅い for wood, 硬い for metal and stone"
+        "note": "esp. 固い and 堅い for wood, 硬い for metal and stone",
+        "glosses_vi": [
+          "cứng",
+          "rắn",
+          "dai"
+        ],
+        "note_vi": "固い và 堅い chủ yếu dùng cho gỗ; 硬い dùng cho kim loại và đá"
       },
       {
         "glosses": [
@@ -16100,6 +17505,12 @@
         ],
         "pos": [
           "adj-i"
+        ],
+        "glosses_vi": [
+          "cứng nhắc",
+          "chặt",
+          "cứng (văn phong)",
+          "không trau chuốt (văn)"
         ]
       },
       {
@@ -16120,6 +17531,12 @@
         ],
         "pos": [
           "adj-i"
+        ],
+        "glosses_vi": [
+          "an toàn",
+          "ổn định",
+          "thành thực",
+          "kiên định"
         ]
       },
       {
@@ -16129,6 +17546,10 @@
         ],
         "pos": [
           "adj-i"
+        ],
+        "glosses_vi": [
+          "ngoan cố",
+          "bướng bỉnh"
         ]
       },
       {
@@ -16139,6 +17560,11 @@
         ],
         "pos": [
           "adj-i"
+        ],
+        "glosses_vi": [
+          "khô khan",
+          "trang trọng",
+          "nội cốc"
         ]
       }
     ],
@@ -16147,13 +17573,15 @@
         "ja": "靴は新しい間は硬い。",
         "furigana": "{靴|くつ}は{新|あたら}しい{間|あいだ}は{硬|かた}い。",
         "en": "Shoes are stiff when they are new.",
-        "tatoeba_id": 179246
+        "tatoeba_id": 179246,
+        "vi": "Giày mới thường rất cứng."
       },
       {
         "ja": "卵は硬くゆでてください。",
         "furigana": "{卵|たまご}は{硬|かた}くゆでてください。",
         "en": "Boil the eggs hard.",
-        "tatoeba_id": 78488
+        "tatoeba_id": 78488,
+        "vi": "Hãy luộc trứng cho chắc."
       }
     ]
   },
@@ -16198,6 +17626,9 @@
         "misc": [
           "hon",
           "arch"
+        ],
+        "glosses_vi": [
+          "các bạn (số nhiều)"
         ]
       }
     ],
@@ -16206,12 +17637,14 @@
         "ja": "わからなかったら方々の人に聞いた方がいいよ。",
         "furigana": "わからなかったら{方々|かたがた}の{人|ひと}に{聞|き}いた{方|ほう}がいいよ。",
         "en": "If you don't know, you had better ask around.",
-        "tatoeba_id": 192039
+        "tatoeba_id": 192039,
+        "vi": "Nếu không biết, tốt nhất bạn nên hỏi quanh."
       },
       {
         "ja": "あの人たちが昨日あなたが会った方々ですか。",
         "en": "Are those the people you saw yesterday?",
-        "tatoeba_id": 230802
+        "tatoeba_id": 230802,
+        "vi": "Đó có phải là những người anh đã gặp hôm qua không?"
       }
     ]
   },
@@ -16239,6 +17672,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "kiếm (đặc biệt kiếm Nhật một lưỡi)",
+          "katana"
         ]
       }
     ],
@@ -16247,13 +17684,15 @@
         "ja": "その刀は王子にふさわしい。",
         "furigana": "その{刀|かたな}は{王子|おうじ}にふさわしい。",
         "en": "That sword is fit for a prince.",
-        "tatoeba_id": 522676
+        "tatoeba_id": 522676,
+        "vi": "Thanh kiếm đó xứng đáng với hoàng tử."
       },
       {
         "ja": "「刀の投擲の練習？」「すっぽ抜けただけです」",
         "furigana": "「{刀|かたな}の{投擲|とうてき}の{練習|れんしゅう}？」「すっぽ{抜|ぬ}けただけです」",
         "en": "\"Practising sword throwing?\" \"It just slipped out of my hands.\"",
-        "tatoeba_id": 75236
+        "tatoeba_id": 75236,
+        "vi": "“Tập ném kiếm à?” “Chỉ là nó tuột tay ra thôi.”"
       }
     ]
   },
@@ -16284,6 +17723,12 @@
         "pos": [
           "v5r",
           "vt"
+        ],
+        "glosses_vi": [
+          "nói về",
+          "nói",
+          "kể",
+          "tường thuật"
         ]
       },
       {
@@ -16294,6 +17739,10 @@
         "pos": [
           "v5r",
           "vt"
+        ],
+        "glosses_vi": [
+          "ngâm đọc",
+          "đọc thơ ca"
         ]
       },
       {
@@ -16304,6 +17753,10 @@
         "pos": [
           "v5r",
           "vt"
+        ],
+        "glosses_vi": [
+          "thể hiện",
+          "cho thấy"
         ]
       }
     ],
@@ -16312,14 +17765,21 @@
         "ja": "父が戦争の体験談を語ってくれた。",
         "furigana": "{父|ちち}が{戦争|せんそう}の{体験談|たいけんだん}を{語|かた}ってくれた。",
         "en": "My father told me about his experiences during the war.",
-        "tatoeba_id": 84850
+        "tatoeba_id": 84850,
+        "vi": "Cha tôi kể cho tôi nghe trải nghiệm chiến tranh của ông."
       },
       {
         "ja": "彼女は学校生活について語った。",
         "furigana": "{彼女|かのじょ}は{学校生活|がっこうせいかつ}について{語|かた}った。",
         "en": "She talked about her school life.",
-        "tatoeba_id": 90701
+        "tatoeba_id": 90701,
+        "vi": "Cô ấy kể về cuộc sống ở trường."
       }
+    ],
+    "meanings_vi": [
+      "nói chuyện",
+      "kể",
+      "tường thuật"
     ]
   },
   {
@@ -16346,6 +17806,11 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "giá trị",
+          "đáng giá",
+          "hữu dụng"
         ]
       }
     ],
@@ -16354,14 +17819,21 @@
         "ja": "この本にはある程度の価値はあります。",
         "furigana": "この{本|ほん}にはある{程度|ていど}の{価値|かち}はあります。",
         "en": "This book has a certain value.",
-        "tatoeba_id": 219771
+        "tatoeba_id": 219771,
+        "vi": "Cuốn sách này có giá trị nhất định."
       },
       {
         "ja": "彼は非常に価値のある発見をした。",
         "furigana": "{彼|かれ}は{非常|ひじょう}に{価値|かち}のある{発見|はっけん}をした。",
         "en": "He made a very valuable discovery.",
-        "tatoeba_id": 111178
+        "tatoeba_id": 111178,
+        "vi": "Ông ấy đã có một phát hiện vô cùng quý giá."
       }
+    ],
+    "meanings_vi": [
+      "giá trị",
+      "giá trị / đáng giá",
+      "hữu dụng"
     ]
   },
   {
@@ -16386,6 +17858,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "chiến thắng",
+          "thắng"
         ]
       }
     ],
@@ -16394,14 +17870,20 @@
         "ja": "試合は彼の勝ちに終わった。",
         "furigana": "{試合|しあい}は{彼|かれ}の{勝|か}ちに{終|お}わった。",
         "en": "The match ended in victory for him.",
-        "tatoeba_id": 151014
+        "tatoeba_id": 151014,
+        "vi": "Trận đấu kết thúc với chiến thắng thuộc về anh ấy."
       },
       {
         "ja": "早まって喜ぶな、最後に笑える者が勝ち。",
         "furigana": "{早|はや}まって{喜|よろこ}ぶな、{最後|さいご}に{笑|わら}える{者|もの}が{勝|か}ち。",
         "en": "He laughs best who laughs last.",
-        "tatoeba_id": 140534
+        "tatoeba_id": 140534,
+        "vi": "Người cười cuối cùng là người cười lớn nhất."
       }
+    ],
+    "meanings_vi": [
+      "chiến thắng",
+      "thắng"
     ]
   },
   {
@@ -16450,6 +17932,10 @@
         ],
         "misc": [
           "on-mim"
+        ],
+        "glosses_vi": [
+          "kiệt sức",
+          "cạn kiệt"
         ]
       }
     ],
@@ -16458,14 +17944,21 @@
         "ja": "その知らせにはがっかりだ。",
         "furigana": "その{知|し}らせにはがっかりだ。",
         "en": "I am disappointed at the news.",
-        "tatoeba_id": 207971
+        "tatoeba_id": 207971,
+        "vi": "Tôi thất vọng về tin đó."
       },
       {
         "ja": "私は息子にはがっかりしています。",
         "furigana": "{私|わたし}は{息子|むすこ}にはがっかりしています。",
         "en": "I am disappointed in my son.",
-        "tatoeba_id": 155324
+        "tatoeba_id": 155324,
+        "vi": "Tôi thất vọng về con trai mình."
       }
+    ],
+    "meanings_vi": [
+      "thất vọng",
+      "chán nản",
+      "mất tinh thần"
     ]
   },
   {
@@ -16503,14 +17996,20 @@
         "ja": "その街は活気にあふれていた。",
         "furigana": "その{街|まち}は{活気|かっき}にあふれていた。",
         "en": "The town was full of activity.",
-        "tatoeba_id": 211688
+        "tatoeba_id": 211688,
+        "vi": "Thị trấn tràn ngập sức sống."
       },
       {
         "ja": "若者はたいてい活気に満ちている。",
         "furigana": "{若者|わかもの}はたいてい{活気|かっき}に{満|み}ちている。",
         "en": "Young people are usually full of energy.",
-        "tatoeba_id": 148749
+        "tatoeba_id": 148749,
+        "vi": "Thanh niên thường tràn đầy năng lượng."
       }
+    ],
+    "meanings_vi": [
+      "năng lượng",
+      "sự sống động"
     ]
   },
   {
@@ -16534,6 +18033,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "học kỳ",
+          "kỳ học"
         ]
       }
     ],
@@ -16542,14 +18045,19 @@
         "ja": "前学期は成績がよかった。",
         "furigana": "{前|ぜん}{学期|がっき}は{成績|せいせき}がよかった。",
         "en": "I had a good report last term.",
-        "tatoeba_id": 140952
+        "tatoeba_id": 140952,
+        "vi": "Học kỳ trước tôi có kết quả tốt."
       },
       {
         "ja": "今学期は政治学を取っていますか。",
         "furigana": "{今|こん}{学期|がっき}は{政治学|せいじがく}を{取|と}っていますか。",
         "en": "Are you taking politics this semester?",
-        "tatoeba_id": 172483
+        "tatoeba_id": 172483,
+        "vi": "Kỳ này bạn học chính trị học à?"
       }
+    ],
+    "meanings_vi": [
+      "học kỳ"
     ]
   },
   {
@@ -16579,6 +18087,11 @@
           "n",
           "vs",
           "vi"
+        ],
+        "glosses_vi": [
+          "hoạt động (của người, tổ chức, động vật, núi lửa)",
+          "hành động",
+          "vận hành"
         ]
       },
       {
@@ -16591,6 +18104,9 @@
         "misc": [
           "abbr",
           "obs"
+        ],
+        "glosses_vi": [
+          "phim chuyển động / điện ảnh"
         ]
       }
     ],
@@ -16599,14 +18115,20 @@
         "ja": "火山が再び活動を始めた。",
         "furigana": "{火山|かざん}が{再|ふたた}び{活動|かつどう}を{始|はじ}めた。",
         "en": "The volcano has become active again.",
-        "tatoeba_id": 186710
+        "tatoeba_id": 186710,
+        "vi": "Núi lửa đã hoạt động trở lại."
       },
       {
         "ja": "彼女は多くの学校の活動に参加する。",
         "furigana": "{彼女|かのじょ}は{多|おお}くの{学校|がっこう}の{活動|かつどう}に{参加|さんか}する。",
         "en": "She participates in many school activities.",
-        "tatoeba_id": 88075
+        "tatoeba_id": 88075,
+        "vi": "Cô ấy tham gia nhiều hoạt động của trường."
       }
+    ],
+    "meanings_vi": [
+      "hành động",
+      "hoạt động"
     ]
   },
   {
@@ -16638,6 +18160,13 @@
           "n",
           "vs",
           "vt"
+        ],
+        "glosses_vi": [
+          "sử dụng thực tế",
+          "ứng dụng",
+          "tận dụng",
+          "đặt để dùng tốt",
+          "vận dụng"
         ]
       },
       {
@@ -16649,6 +18178,10 @@
           "n",
           "vs",
           "vi"
+        ],
+        "glosses_vi": [
+          "chia động từ",
+          "phân tích từ"
         ]
       }
     ],
@@ -16657,14 +18190,20 @@
         "ja": "時間は最大限に活用すべきだ。",
         "furigana": "{時間|じかん}は{最大限|さいだいげん}に{活用|かつよう}すべきだ。",
         "en": "You must make the most of your time.",
-        "tatoeba_id": 150575
+        "tatoeba_id": 150575,
+        "vi": "Bạn phải tận dụng thời gian tối đa."
       },
       {
         "ja": "この動詞の活用は難しいです。",
         "furigana": "この{動詞|どうし}の{活用|かつよう}は{難|むずか}しいです。",
         "en": "This verb is difficult to conjugate.",
-        "tatoeba_id": 10309031
+        "tatoeba_id": 10309031,
+        "vi": "Động từ này khó chia."
       }
+    ],
+    "meanings_vi": [
+      "phân tích chia từ",
+      "ứng dụng thực tế"
     ]
   },
   {
@@ -16693,6 +18232,11 @@
         "pos": [
           "v5m",
           "vt"
+        ],
+        "glosses_vi": [
+          "buồn",
+          "than khóc",
+          "hối tiếc"
         ]
       }
     ],
@@ -16701,14 +18245,21 @@
         "ja": "悲しんでいる彼女をそっとしておきなさい。",
         "furigana": "{悲|かな}しんでいる{彼女|かのじょ}をそっとしておきなさい。",
         "en": "Do not obtrude upon her sorrow.",
-        "tatoeba_id": 85943
+        "tatoeba_id": 85943,
+        "vi": "Đừng làm phiền nỗi buồn của cô ấy."
       },
       {
         "ja": "全国民が英雄の死を悲しんだ。",
         "furigana": "{全国民|ぜんこくみん}が{英雄|えいゆう}の{死|し}を{悲|かな}しんだ。",
         "en": "The whole nation mourned the hero's death.",
-        "tatoeba_id": 140810
+        "tatoeba_id": 140810,
+        "vi": "Toàn dân đều thương tiếc vị anh hùng."
       }
+    ],
+    "meanings_vi": [
+      "buồn",
+      "than khóc",
+      "tiếc nuối"
     ]
   },
   {
@@ -16738,7 +18289,14 @@
         "pos": [
           "adv"
         ],
-        "note": "with neg. sentence"
+        "note": "with neg. sentence",
+        "glosses_vi": [
+          "không nhất thiết",
+          "không phải lúc nào",
+          "không hoàn toàn",
+          "không phải tất cả"
+        ],
+        "note_vi": "dùng trong câu phủ định"
       }
     ],
     "examples": [
@@ -16746,13 +18304,15 @@
         "ja": "金持ちが必ずしも幸福とは限らない。",
         "furigana": "{金持|かねも}ちが{必|かなら}ずしも{幸福|こうふく}とは{限|かぎ}らない。",
         "en": "The rich are not always happy.",
-        "tatoeba_id": 179680
+        "tatoeba_id": 179680,
+        "vi": "Người giàu không nhất thiết là người hạnh phúc."
       },
       {
         "ja": "人は必ずしも見かけ通りではない。",
         "furigana": "{人|ひと}は{必|かなら}ずしも{見|み}かけ{通|どお}りではない。",
         "en": "A man is not always what he seems.",
-        "tatoeba_id": 144443
+        "tatoeba_id": 144443,
+        "vi": "Con người không nhất thiết như vẻ ngoài của họ."
       }
     ]
   },
@@ -16789,6 +18349,13 @@
         ],
         "misc": [
           "uk"
+        ],
+        "glosses_vi": [
+          "đáng kể",
+          "khá",
+          "khá nhiều",
+          "tương đối",
+          "khá"
         ]
       }
     ],
@@ -16797,14 +18364,21 @@
         "ja": "彼女はかなりの洋服を持っている。",
         "furigana": "{彼女|かのじょ}はかなりの{洋服|ようふく}を{持|も}っている。",
         "en": "She has quite a lot of clothes.",
-        "tatoeba_id": 93031
+        "tatoeba_id": 93031,
+        "vi": "Cô ấy có khá nhiều quần áo."
       },
       {
         "ja": "この大学はかなり生徒数が少ない。",
         "furigana": "この{大学|だいがく}はかなり{生徒数|せいとすう}が{少|すく}ない。",
         "en": "There is a fairly small number of students at this university.",
-        "tatoeba_id": 220661
+        "tatoeba_id": 220661,
+        "vi": "Số lượng sinh viên của trường này khá ít."
       }
+    ],
+    "meanings_vi": [
+      "khá",
+      "đáng kể",
+      "khá nhiều"
     ]
   },
   {
@@ -16827,6 +18401,9 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "tiền"
         ]
       },
       {
@@ -16835,6 +18412,9 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "kim loại"
         ]
       }
     ],
@@ -16843,14 +18423,19 @@
         "ja": "母は子供たちに金をわけてやった。",
         "furigana": "{母|はは}は{子供|こども}たちに{金|かね}をわけてやった。",
         "en": "The mother divided the money among her children.",
-        "tatoeba_id": 82995
+        "tatoeba_id": 82995,
+        "vi": "Người mẹ chia tiền cho các con."
       },
       {
         "ja": "彼女にだまされてその金を渡した。",
         "furigana": "{彼女|かのじょ}にだまされてその{金|かね}を{渡|わた}した。",
         "en": "She fooled me into giving her the money.",
-        "tatoeba_id": 95037
+        "tatoeba_id": 95037,
+        "vi": "Cô ấy đã lừa tôi đưa tiền cho cô ta."
       }
+    ],
+    "meanings_vi": [
+      "tiền"
     ]
   },
   {
@@ -16874,6 +18459,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "người giàu",
+          "người giàu có"
         ]
       }
     ],
@@ -16882,14 +18471,19 @@
         "ja": "金持ちが必ずしも幸福とは限らない。",
         "furigana": "{金持|かねも}ちが{必|かなら}ずしも{幸福|こうふく}とは{限|かぎ}らない。",
         "en": "The rich are not always happy.",
-        "tatoeba_id": 179680
+        "tatoeba_id": 179680,
+        "vi": "Người giàu không nhất thiết là người hạnh phúc."
       },
       {
         "ja": "彼女は金持ちなのに幸せではない。",
         "furigana": "{彼女|かのじょ}は{金持|かねも}ちなのに{幸|しあわ}せではない。",
         "en": "For all her riches, she's not happy.",
-        "tatoeba_id": 90396
+        "tatoeba_id": 90396,
+        "vi": "Dù giàu có, cô ấy vẫn không hạnh phúc."
       }
+    ],
+    "meanings_vi": [
+      "người giàu"
     ]
   },
   {
@@ -16919,6 +18513,12 @@
         "pos": [
           "adj-na",
           "n"
+        ],
+        "glosses_vi": [
+          "có thể",
+          "tiềm năng",
+          "khả thi",
+          "có thể thực hiện"
         ]
       }
     ],
@@ -16927,14 +18527,21 @@
         "ja": "男の子へのしつけは可能である。",
         "furigana": "{男|おとこ}の{子|こ}へのしつけは{可能|かのう}である。",
         "en": "Boys can be trained to behave.",
-        "tatoeba_id": 127251
+        "tatoeba_id": 127251,
+        "vi": "Trẻ con trai có thể được dạy cách cư xử."
       },
       {
         "ja": "彼がその川を泳いでわたるのは可能だ。",
         "furigana": "{彼|かれ}がその{川|かわ}を{泳|およ}いでわたるのは{可能|かのう}だ。",
         "en": "It is possible for him to swim across the river.",
-        "tatoeba_id": 120888
+        "tatoeba_id": 120888,
+        "vi": "Anh ấy có thể bơi qua sông."
       }
+    ],
+    "meanings_vi": [
+      "có thể",
+      "khả thi",
+      "khả năng"
     ]
   },
   {
@@ -16962,6 +18569,10 @@
         "pos": [
           "n",
           "ctr"
+        ],
+        "glosses_vi": [
+          "cổ phiếu",
+          "cổ phần"
         ]
       },
       {
@@ -16971,7 +18582,11 @@
         "pos": [
           "n"
         ],
-        "note": "orig. meaning"
+        "note": "orig. meaning",
+        "glosses_vi": [
+          "gốc cây / thân gốc"
+        ],
+        "note_vi": "nghĩa ban đầu"
       },
       {
         "glosses": [
@@ -16981,6 +18596,10 @@
         "pos": [
           "n",
           "ctr"
+        ],
+        "glosses_vi": [
+          "(cụm) rễ",
+          "cây có rễ hoặc thân"
         ]
       },
       {
@@ -16990,6 +18609,9 @@
         "pos": [
           "n",
           "ctr"
+        ],
+        "glosses_vi": [
+          "chủng (vi khuẩn)"
         ]
       },
       {
@@ -17005,7 +18627,8 @@
         "misc": [
           "abbr"
         ],
-        "note": "in company names; written as (株) or ㈱"
+        "note": "in company names; written as (株) or ㈱",
+        "note_vi": "trong tên công ty; viết là (株) hoặc ㈱"
       },
       {
         "glosses": [
@@ -17015,6 +18638,10 @@
         "pos": [
           "n",
           "n-suf"
+        ],
+        "glosses_vi": [
+          "uy tín (kinh doanh)",
+          "đặc quyền đi kèm vai trò"
         ]
       },
       {
@@ -17026,6 +18653,11 @@
         "pos": [
           "n",
           "n-suf"
+        ],
+        "glosses_vi": [
+          "danh tiếng",
+          "vị thế",
+          "được yêu thích"
         ]
       },
       {
@@ -17035,7 +18667,11 @@
         "pos": [
           "n"
         ],
-        "note": "usu. as お株"
+        "note": "usu. as お株",
+        "glosses_vi": [
+          "thế mạnh"
+        ],
+        "note_vi": "thường dùng dạng お株"
       }
     ],
     "examples": [
@@ -17043,13 +18679,20 @@
         "ja": "彼は大金を株に投資した。",
         "furigana": "{彼|かれ}は{大金|たいきん}を{株|かぶ}に{投資|とうし}した。",
         "en": "He invested a lot of money in stocks.",
-        "tatoeba_id": 102421
+        "tatoeba_id": 102421,
+        "vi": "Anh ấy đầu tư một số vốn lớn vào cổ phiếu."
       },
       {
         "ja": "学生間では彼の株が急に上がった。",
         "en": "His stock with the students has soared.",
-        "tatoeba_id": 184225
+        "tatoeba_id": 184225,
+        "vi": "Giá cổ phiếu của anh ấy trong mắt các sinh viên đã tăng vọt."
       }
+    ],
+    "meanings_vi": [
+      "cổ phần",
+      "cổ phiếu",
+      "gốc cây"
     ]
   },
   {
@@ -17084,6 +18727,13 @@
         ],
         "misc": [
           "uk"
+        ],
+        "glosses_vi": [
+          "đội (lên đầu)",
+          "mặc",
+          "đeo",
+          "kéo qua đầu",
+          "đội lên làm đầu"
         ]
       },
       {
@@ -17114,6 +18764,12 @@
         ],
         "misc": [
           "uk"
+        ],
+        "glosses_vi": [
+          "gánh (nợ, lỗi)",
+          "nhận lỗi",
+          "chịu trách nhiệm",
+          "gánh vác"
         ]
       },
       {
@@ -17123,6 +18779,9 @@
         "pos": [
           "v5r",
           "vt"
+        ],
+        "glosses_vi": [
+          "chồng chéo (âm thanh / màu sắc)"
         ]
       },
       {
@@ -17133,6 +18792,10 @@
         "pos": [
           "v5r",
           "vt"
+        ],
+        "glosses_vi": [
+          "giống",
+          "trùng lặp"
         ]
       },
       {
@@ -17143,7 +18806,11 @@
           "v5r",
           "vi"
         ],
-        "note": "of film"
+        "note": "of film",
+        "glosses_vi": [
+          "bị phơi sáng / bị mờ (do quá liều)"
+        ],
+        "note_vi": "khi nói về phim"
       },
       {
         "glosses": [
@@ -17154,7 +18821,12 @@
           "v5r",
           "vi"
         ],
-        "note": "of a play, etc."
+        "note": "of a play, etc.",
+        "glosses_vi": [
+          "đóng",
+          "kết thúc"
+        ],
+        "note_vi": "khi nói về phim"
       },
       {
         "glosses": [
@@ -17165,7 +18837,8 @@
           "v5r",
           "vi"
         ],
-        "note": "of a play, etc."
+        "note": "of a play, etc.",
+        "note_vi": "khi nói về phim"
       },
       {
         "glosses": [
@@ -17180,7 +18853,13 @@
         "misc": [
           "arch"
         ],
-        "note": "of a play, etc."
+        "note": "of a play, etc.",
+        "glosses_vi": [
+          "lúng túng",
+          "bị lỗ",
+          "thất bại"
+        ],
+        "note_vi": "khi nói về phim"
       },
       {
         "glosses": [
@@ -17192,6 +18871,9 @@
         ],
         "misc": [
           "arch"
+        ],
+        "glosses_vi": [
+          "bị lừa"
         ]
       }
     ],
@@ -17200,13 +18882,15 @@
         "ja": "その機械はほこりをかぶっていた。",
         "furigana": "その{機械|きかい}はほこりをかぶっていた。",
         "en": "The machine was coated with dust.",
-        "tatoeba_id": 211546
+        "tatoeba_id": 211546,
+        "vi": "Máy đã bị phủ đầy bụi."
       },
       {
         "ja": "教室では帽子を被るべきではない。",
         "furigana": "{教室|きょうしつ}では{帽子|ぼうし}を{被|かぶ}るべきではない。",
         "en": "Your hat should not be worn in the classroom.",
-        "tatoeba_id": 180184
+        "tatoeba_id": 180184,
+        "vi": "Trong lớp học, không nên đội mũ."
       }
     ]
   },
@@ -17241,6 +18925,12 @@
           "vs",
           "vt",
           "vi"
+        ],
+        "glosses_vi": [
+          "chịu đựng",
+          "kiên nhẫn",
+          "bền chí",
+          "chấp nhận"
         ]
       },
       {
@@ -17252,6 +18942,10 @@
           "n",
           "vs",
           "vi"
+        ],
+        "glosses_vi": [
+          "tự kiểm soát",
+          "tự kiềm chế"
         ]
       }
     ],
@@ -17260,14 +18954,21 @@
         "ja": "彼は怒りを我慢して仕事を続けた。",
         "furigana": "{彼|かれ}は{怒|いか}りを{我慢|がまん}して{仕事|しごと}を{続|つづ}けた。",
         "en": "He swallowed his anger and went on working.",
-        "tatoeba_id": 101812
+        "tatoeba_id": 101812,
+        "vi": "Anh ấy nuốt giận và tiếp tục làm việc."
       },
       {
         "ja": "この寒さは我慢出来ないな。",
         "furigana": "この{寒|さむ}さは{我慢|がまん}{出来|でき}ないな。",
         "en": "I can't put up with this cold.",
-        "tatoeba_id": 222583
+        "tatoeba_id": 222583,
+        "vi": "Tôi không chịu nổi cái lạnh này."
       }
+    ],
+    "meanings_vi": [
+      "kiên nhẫn",
+      "chịu đựng",
+      "lòng kiên trì"
     ]
   },
   {
@@ -17309,6 +19010,12 @@
         ],
         "misc": [
           "sl"
+        ],
+        "glosses_vi": [
+          "cao cấp / siêu đỉnh",
+          "không thể tin nổi",
+          "tuyệt vời",
+          "thật tuyệt"
         ]
       },
       {
@@ -17321,6 +19028,9 @@
         "misc": [
           "hon",
           "arch"
+        ],
+        "glosses_vi": [
+          "Hoàng đế (Nhật)"
         ]
       },
       {
@@ -17332,6 +19042,9 @@
         ],
         "misc": [
           "arch"
+        ],
+        "glosses_vi": [
+          "sấm"
         ]
       }
     ],
@@ -17340,14 +19053,19 @@
         "ja": "人間は神ほど万能ではない。",
         "furigana": "{人間|にんげん}は{神|かみ}ほど{万能|ばんのう}ではない。",
         "en": "Man is not as almighty as God.",
-        "tatoeba_id": 144266
+        "tatoeba_id": 144266,
+        "vi": "Con người không toàn năng như Thần."
       },
       {
         "ja": "彼らは神の手の中にいるのである。",
         "furigana": "{彼|かれ}らは{神|かみ}の{手|て}の{中|なか}にいるのである。",
         "en": "They are in the hands of the gods.",
-        "tatoeba_id": 96778
+        "tatoeba_id": 96778,
+        "vi": "Họ đang ở trong tay các vị thần."
       }
+    ],
+    "meanings_vi": [
+      "thần"
     ]
   },
   {
@@ -17372,6 +19090,11 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "tia chớp",
+          "sấm",
+          "tia sét"
         ]
       },
       {
@@ -17381,6 +19104,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "thần sấm",
+          "thần sét"
         ]
       },
       {
@@ -17390,6 +19117,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "giận dữ",
+          "cơn giận"
         ]
       }
     ],
@@ -17397,14 +19128,19 @@
       {
         "ja": "子供達は雷におびえた。",
         "en": "The thunder scared the children.",
-        "tatoeba_id": 168404
+        "tatoeba_id": 168404,
+        "vi": "Trời sấm làm các đứa trẻ hoảng sợ."
       },
       {
         "ja": "私はその家に雷が落ちるのを見た。",
         "furigana": "{私|わたし}はその{家|いえ}に{雷|かみなり}が{落|お}ちるのを{見|み}た。",
         "en": "I saw the house struck by lightning.",
-        "tatoeba_id": 160274
+        "tatoeba_id": 160274,
+        "vi": "Tôi thấy sét đánh trúng ngôi nhà."
       }
+    ],
+    "meanings_vi": [
+      "sấm"
     ]
   },
   {
@@ -17430,6 +19166,10 @@
         "pos": [
           "exp",
           "n"
+        ],
+        "glosses_vi": [
+          "tóc (trên đầu)",
+          "một sợi tóc"
         ]
       }
     ],
@@ -17438,14 +19178,19 @@
         "ja": "どこで髪の毛を切ったの。",
         "furigana": "どこで{髪|かみ}の{毛|け}を{切|き}ったの。",
         "en": "Where did you get your hair cut?",
-        "tatoeba_id": 200948
+        "tatoeba_id": 200948,
+        "vi": "Bạn đã cắt tóc ở đâu?"
       },
       {
         "ja": "髪の毛を切ってもらった方がいい。",
         "furigana": "{髪|かみ}の{毛|け}を{切|き}ってもらった{方|ほう}がいい。",
         "en": "You had better have your hair cut.",
-        "tatoeba_id": 121293
+        "tatoeba_id": 121293,
+        "vi": "Tốt nhất bạn nên cắt tóc."
       }
+    ],
+    "meanings_vi": [
+      "tóc (trên đầu)"
     ]
   },
   {
@@ -17472,6 +19217,11 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "môn (ở trường)",
+          "chương trình",
+          "khóa học"
         ]
       },
       {
@@ -17482,6 +19232,11 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "mục",
+          "phần",
+          "mục nhập"
         ]
       }
     ],
@@ -17489,13 +19244,15 @@
       {
         "ja": "どの科目が一番好きですか。",
         "en": "Which subject do you like best?",
-        "tatoeba_id": 200339
+        "tatoeba_id": 200339,
+        "vi": "Bạn thích môn nào nhất?"
       },
       {
         "ja": "学校ではどんな科目を勉強しますか。",
         "furigana": "{学校|がっこう}ではどんな{科目|かもく}を{勉強|べんきょう}しますか。",
         "en": "What subjects do you study at school?",
-        "tatoeba_id": 184483
+        "tatoeba_id": 184483,
+        "vi": "Các bạn học những môn nào ở trường?"
       }
     ]
   },
@@ -17533,6 +19290,13 @@
         ],
         "misc": [
           "uk"
+        ],
+        "glosses_vi": [
+          "có thể",
+          "có lẽ",
+          "chắc hẳn",
+          "có thể xảy ra",
+          "khả năng"
         ]
       }
     ],
@@ -17541,12 +19305,14 @@
         "ja": "雨が降るかもしれない。",
         "furigana": "{雨|あめ}が{降|ふ}るかもしれない。",
         "en": "It may rain.",
-        "tatoeba_id": 189732
+        "tatoeba_id": 189732,
+        "vi": "Có thể trời mưa."
       },
       {
         "ja": "あなたの言うことは正しいかもしれない。",
         "en": "You could be right, I suppose.",
-        "tatoeba_id": 233344
+        "tatoeba_id": 233344,
+        "vi": "Có lẽ bạn nói đúng."
       }
     ]
   },
@@ -17570,6 +19336,9 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "thứ Ba"
         ]
       }
     ],
@@ -17578,14 +19347,19 @@
         "ja": "火曜の朝までにすべて終えなければならないのです。",
         "furigana": "{火曜|かよう}の{朝|あさ}までにすべて{終|お}えなければならないのです。",
         "en": "We must finish everything before Tuesday morning.",
-        "tatoeba_id": 186649
+        "tatoeba_id": 186649,
+        "vi": "Chúng ta phải hoàn thành mọi thứ trước sáng thứ Ba."
       },
       {
         "ja": "来週の月曜と火曜は連休だ。",
         "furigana": "{来週|らいしゅう}の{月曜|げつよう}と{火曜|かよう}は{連休|れんきゅう}だ。",
         "en": "Next Monday and Tuesday are consecutive holidays.",
-        "tatoeba_id": 75673
+        "tatoeba_id": 75673,
+        "vi": "Thứ Hai và thứ Ba tuần tới là hai ngày liên tiếp được nghỉ."
       }
+    ],
+    "meanings_vi": [
+      "(viết tắt) thứ Ba"
     ]
   },
   {
@@ -17612,6 +19386,10 @@
         "pos": [
           "n",
           "adj-no"
+        ],
+        "glosses_vi": [
+          "trống rỗng",
+          "tình trạng trống rỗng"
         ]
       },
       {
@@ -17622,6 +19400,11 @@
         ],
         "pos": [
           "pref"
+        ],
+        "glosses_vi": [
+          "không mang gì",
+          "không vướng bận",
+          "tay không"
         ]
       },
       {
@@ -17643,14 +19426,20 @@
         "ja": "ほとんど空なのでガソリンを入れなくてはなりません。",
         "furigana": "ほとんど{空|から}なのでガソリンを{入|い}れなくてはなりません。",
         "en": "I need to put some gas in the car, as it's almost empty.",
-        "tatoeba_id": 196121
+        "tatoeba_id": 196121,
+        "vi": "Xe gần hết xăng nên tôi phải đổ thêm."
       },
       {
         "ja": "その箱は空であることがわかった。",
         "furigana": "その{箱|はこ}は{空|から}であることがわかった。",
         "en": "I found the box empty.",
-        "tatoeba_id": 207209
+        "tatoeba_id": 207209,
+        "vi": "Tôi thấy chiếc hộp trống rỗng."
       }
+    ],
+    "meanings_vi": [
+      "sự trống rỗng",
+      "trống rỗng"
     ]
   },
   {
@@ -17692,14 +19481,21 @@
         "ja": "彼らはジャックの髪の刈り方をひやかした。",
         "furigana": "{彼|かれ}らはジャックの{髪|かみ}の{刈|か}り{方|かた}をひやかした。",
         "en": "They made fun of Jack's haircut.",
-        "tatoeba_id": 98045
+        "tatoeba_id": 98045,
+        "vi": "Họ trêu chọc kiểu tóc của Jack."
       },
       {
         "ja": "私は散髪屋で髪を刈ってもらった。",
         "furigana": "{私|わたし}は{散髪屋|さんぱつや}で{髪|かみ}を{刈|か}ってもらった。",
         "en": "I had my hair cut at the barber's.",
-        "tatoeba_id": 156648
+        "tatoeba_id": 156648,
+        "vi": "Tôi đã cắt tóc ở tiệm."
       }
+    ],
+    "meanings_vi": [
+      "cắt (tóc)",
+      "cắt cỏ",
+      "thu hoạch"
     ]
   },
   {
@@ -17724,6 +19520,10 @@
         ],
         "pos": [
           "n"
+        ],
+        "glosses_vi": [
+          "con sông",
+          "dòng suối"
         ]
       },
       {
@@ -17734,20 +19534,27 @@
         "pos": [
           "suf"
         ],
-        "note": "suffix used with the names of rivers"
+        "note": "suffix used with the names of rivers",
+        "note_vi": "hậu tố dùng trong tên sông"
       }
     ],
     "examples": [
       {
         "ja": "セーヌ川はパリを流れている。",
         "en": "The Seine flows through Paris.",
-        "tatoeba_id": 214064
+        "tatoeba_id": 214064,
+        "vi": "Sông Seine chảy qua Paris."
       },
       {
         "ja": "この河はニューオリンズまで続いている。",
         "en": "This river flows all the way to New Orleans.",
-        "tatoeba_id": 222752
+        "tatoeba_id": 222752,
+        "vi": "Con sông này chảy suốt đến New Orleans."
       }
+    ],
+    "meanings_vi": [
+      "con sông",
+      "dòng sông"
     ]
   },
   {

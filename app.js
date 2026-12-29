@@ -5,6 +5,85 @@ const levels = [
   { id: "N2", label: "Trên trung cấp", note: "TRÊN TRUNG CẤP" },
   { id: "N1", label: "Cao cấp", note: "CAO CẤP" },
 ];
+const partOfSpeechLabels = {
+  "adj-f": { en: "noun or verb used adjectivally", vi: "Danh từ hoặc động từ dùng như tính từ" },
+  "adj-i": { en: "i-adjective", vi: "Tính từ đuôi い" },
+  "adj-ix": { en: "special i-adjective", vi: "Tính từ đuôi い đặc biệt" },
+  "adj-ku": { en: "archaic ku-adjective", vi: "Tính từ ku cổ" },
+  "adj-na": { en: "na-adjective", vi: "Tính từ đuôi な" },
+  "adj-nari": { en: "archaic nari-adjective", vi: "Tính từ nari cổ" },
+  "adj-no": { en: "noun used adjectivally", vi: "Danh từ dùng như tính từ" },
+  "adj-pn": { en: "pre-noun adjectival", vi: "Từ bổ nghĩa đứng trước danh từ" },
+  "adj-t": { en: "taru-adjective", vi: "Tính từ taru" },
+  adv: { en: "adverb", vi: "Trạng từ" },
+  "adv-to": { en: "adverb taking と", vi: "Trạng từ đi với と" },
+  aux: { en: "auxiliary", vi: "Từ phụ trợ" },
+  "aux-adj": { en: "auxiliary adjective", vi: "Tính từ trợ động" },
+  "aux-v": { en: "auxiliary verb", vi: "Trợ động từ" },
+  conj: { en: "conjunction", vi: "Liên từ" },
+  ctr: { en: "counter", vi: "Từ đếm" },
+  exp: { en: "expression", vi: "Cụm từ / cách diễn đạt" },
+  int: { en: "interjection", vi: "Thán từ" },
+  n: { en: "noun", vi: "Danh từ" },
+  "n-pref": { en: "noun used as a prefix", vi: "Danh từ dùng làm tiền tố" },
+  "n-suf": { en: "noun used as a suffix", vi: "Danh từ dùng làm hậu tố" },
+  num: { en: "numeric", vi: "Từ chỉ số" },
+  pn: { en: "pronoun", vi: "Đại từ" },
+  pref: { en: "prefix", vi: "Tiền tố" },
+  prt: { en: "particle", vi: "Trợ từ" },
+  suf: { en: "suffix", vi: "Hậu tố" },
+  unc: { en: "unclassified", vi: "Chưa phân loại" },
+  v1: { en: "ichidan verb", vi: "Động từ Ichidan (nhóm 1)" },
+  "v1-s": { en: "special ichidan verb (くれる)", vi: "Động từ Ichidan đặc biệt (くれる)" },
+  v5aru: { en: "special godan verb ending in ある", vi: "Động từ Godan đặc biệt đuôi ある" },
+  v5b: { en: "godan verb ending in ぶ", vi: "Động từ Godan đuôi ぶ" },
+  v5g: { en: "godan verb ending in ぐ", vi: "Động từ Godan đuôi ぐ" },
+  v5k: { en: "godan verb ending in く", vi: "Động từ Godan đuôi く" },
+  "v5k-s": { en: "special godan verb ending in く", vi: "Động từ Godan đặc biệt đuôi く" },
+  v5m: { en: "godan verb ending in む", vi: "Động từ Godan đuôi む" },
+  v5n: { en: "godan verb ending in ぬ", vi: "Động từ Godan đuôi ぬ" },
+  v5r: { en: "godan verb ending in る", vi: "Động từ Godan đuôi る" },
+  "v5r-i": { en: "irregular godan verb ending in る", vi: "Động từ Godan bất quy tắc đuôi る" },
+  v5s: { en: "godan verb ending in す", vi: "Động từ Godan đuôi す" },
+  v5t: { en: "godan verb ending in つ", vi: "Động từ Godan đuôi つ" },
+  v5u: { en: "godan verb ending in う", vi: "Động từ Godan đuôi う" },
+  "v5u-s": { en: "special godan verb ending in う", vi: "Động từ Godan đặc biệt đuôi う" },
+  vi: { en: "intransitive verb", vi: "Nội động từ" },
+  vk: { en: "irregular kuru verb", vi: "Động từ kuru (くる) bất quy tắc" },
+  vs: { en: "suru verb", vi: "Động từ suru (する)" },
+  "vs-i": { en: "suru verb (included)", vi: "Động từ suru (bao gồm する)" },
+  "vs-s": { en: "special suru verb", vi: "Động từ suru đặc biệt" },
+  vt: { en: "transitive verb", vi: "Ngoại động từ" },
+  vz: { en: "zuru verb", vi: "Động từ zuru (ずる)" },
+};
+const miscLabels = {
+  abbr: { en: "abbreviation", vi: "Viết tắt" },
+  arch: { en: "archaic", vi: "Cổ" },
+  chn: { en: "children's language", vi: "Ngôn ngữ trẻ em" },
+  col: { en: "colloquial", vi: "Khẩu ngữ" },
+  dated: { en: "dated", vi: "Lỗi thời" },
+  derog: { en: "derogatory", vi: "Mang tính miệt thị" },
+  euph: { en: "euphemistic", vi: "Nói giảm, nói tránh" },
+  fam: { en: "familiar", vi: "Thân mật" },
+  fem: { en: "female term", vi: "Cách nói của nữ giới" },
+  form: { en: "formal", vi: "Trang trọng" },
+  hist: { en: "historical", vi: "Thuộc lịch sử" },
+  hon: { en: "honorific", vi: "Kính ngữ" },
+  hum: { en: "humble", vi: "Khiêm nhường ngữ" },
+  id: { en: "idiomatic", vi: "Cách nói thành ngữ" },
+  joc: { en: "jocular", vi: "Đùa vui" },
+  male: { en: "male term", vi: "Cách nói của nam giới" },
+  "net-sl": { en: "Internet slang", vi: "Tiếng lóng trên mạng" },
+  obs: { en: "obsolete", vi: "Không còn dùng" },
+  "on-mim": { en: "onomatopoeic or mimetic", vi: "Từ tượng thanh / tượng hình" },
+  poet: { en: "poetic", vi: "Thi ca" },
+  pol: { en: "polite", vi: "Lịch sự" },
+  rare: { en: "rare", vi: "Hiếm dùng" },
+  sens: { en: "sensitive", vi: "Nhạy cảm" },
+  sl: { en: "slang", vi: "Tiếng lóng" },
+  uk: { en: "usually written in kana", vi: "Thường viết bằng kana" },
+  yoji: { en: "four-character idiom", vi: "Thành ngữ bốn chữ" },
+};
 const pageSize = 24;
 const elements = {
   levels: document.querySelector("#level-list"),
@@ -95,8 +174,29 @@ updateBackToTop();
 
 function renderLanguageControls() {
   const examples = state.words.flatMap((word) => word.examples ?? []);
-  const translatedCount = examples.filter((example) => typeof example.vi === "string" && example.vi.trim()).length;
-  state.vietnameseAvailable = examples.length > 0 && translatedCount === examples.length;
+  const meanings = state.words.flatMap((word) => word.meanings ?? []);
+  const senses = state.words.flatMap((word) => word.senses ?? []);
+  const glosses = senses.flatMap((sense) => sense.glosses ?? []);
+  const notes = senses.filter((sense) => sense.note);
+  const translatedExamples = examples.filter((example) => isTranslation(example.en, example.vi)).length;
+  const translatedMeanings = state.words.reduce(
+    (total, word) => total + (Array.isArray(word.meanings_vi)
+      ? word.meanings_vi.filter((value, index) => isTranslation(word.meanings[index], value)).length
+      : 0),
+    0,
+  );
+  const translatedGlosses = senses.reduce(
+    (total, sense) => total + (Array.isArray(sense.glosses_vi)
+      ? sense.glosses_vi.filter((value, index) => isTranslation(sense.glosses[index], value)).length
+      : 0),
+    0,
+  );
+  const translatedNotes = notes.filter((sense) => isTranslation(sense.note, sense.note_vi)).length;
+  state.vietnameseAvailable = examples.length > 0
+    && examples.every((example) => isTranslation(example.en, example.vi))
+    && state.words.every((word) => hasAlignedTranslations(word.meanings, word.meanings_vi)
+      && (word.senses ?? []).every((sense) => hasAlignedTranslations(sense.glosses, sense.glosses_vi)
+        && (!sense.note || isTranslation(sense.note, sense.note_vi))));
   const showingVietnamese = state.language === "vi" && state.vietnameseAvailable;
   elements.languageVi.disabled = !state.vietnameseAvailable;
   elements.languageVi.setAttribute("aria-pressed", String(showingVietnamese));
@@ -104,7 +204,7 @@ function renderLanguageControls() {
   elements.languageStatus.hidden = !state.words.length || state.vietnameseAvailable;
   elements.languageStatus.textContent = elements.languageStatus.hidden
     ? ""
-    : `Bản dịch tiếng Việt của ${state.level}: ${translatedCount}/${examples.length} câu; câu ví dụ hiển thị bằng tiếng Anh cho đến khi hoàn tất.`;
+    : `Bản dịch ${state.level}: ví dụ ${translatedExamples}/${examples.length} · nghĩa từ ${translatedMeanings}/${meanings.length} · nghĩa chi tiết ${translatedGlosses}/${glosses.length} · ghi chú ${translatedNotes}/${notes.length}. Nội dung hiển thị bằng tiếng Anh cho đến khi hoàn tất.`;
 }
 
 function selectLanguage(language) {
@@ -128,6 +228,41 @@ function makeElement(tag, className, text) {
   if (className) element.className = className;
   if (text !== undefined) element.textContent = text;
   return element;
+}
+
+function hasText(value) {
+  return typeof value === "string"
+    && value.trim().length > 0
+    && value.trim().toLocaleLowerCase() !== "không rõ nghĩa";
+}
+
+function isTranslation(source, translated) {
+  if (!hasText(translated)) return false;
+  const original = typeof source === "string" ? source.trim() : "";
+  const result = translated.trim();
+  return original !== result || !/\s/.test(original);
+}
+
+function hasAlignedTranslations(source, translated) {
+  return Array.isArray(source)
+    && Array.isArray(translated)
+    && source.length === translated.length
+    && translated.every((value, index) => isTranslation(source[index], value));
+}
+
+function localizedTag(code, labels, language) {
+  return labels[code]?.[language] ?? code;
+}
+
+function appendTagRow(container, className, label, values, labels, language) {
+  if (!values?.length) return;
+  const row = makeElement("div", className);
+  row.lang = language;
+  row.append(makeElement("span", "metadata-label", label));
+  for (const value of values) {
+    row.append(makeElement("span", "metadata-tag", localizedTag(value, labels, language)));
+  }
+  container.append(row);
 }
 
 function renderLevels() {
@@ -184,6 +319,7 @@ async function loadLevel() {
     const words = await response.json();
     if (!Array.isArray(words)) throw new Error(`Dữ liệu ${state.level} không đúng định dạng.`);
     if (requestId !== state.requestId) return;
+    state.searchIndex = createSearchIndex(words);
     state.words = words;
     renderLanguageControls();
     renderWords();
@@ -198,10 +334,31 @@ async function loadLevel() {
   }
 }
 
+function createSearchIndex(words) {
+  const index = new WeakMap();
+  for (const word of words) {
+    const senseText = (word.senses ?? []).flatMap((sense) => [
+      ...(sense.glosses ?? []),
+      ...(sense.glosses_vi ?? []),
+      sense.note ?? "",
+      sense.note_vi ?? "",
+    ]);
+    const searchable = [
+      word.word,
+      word.reading,
+      word.romaji,
+      ...(word.meanings ?? []),
+      ...(word.meanings_vi ?? []),
+      ...senseText,
+    ].join(" ").toLocaleLowerCase();
+    index.set(word, searchable);
+  }
+  return index;
+}
+
 function matchesSearch(word, query) {
   if (!query) return true;
-  const searchable = [word.word, word.reading, word.romaji, ...word.meanings].join(" ").toLocaleLowerCase();
-  return searchable.includes(query);
+  return state.searchIndex.get(word)?.includes(query) ?? false;
 }
 
 function renderFurigana(container, source) {
@@ -224,10 +381,62 @@ function createWordCard(word, translationLanguage) {
   const titleLine = makeElement("div", "word-title-line");
   titleLine.append(makeElement("span", "word-title", word.word), makeElement("span", "word-romaji", word.romaji ?? ""));
   heading.append(titleLine, makeElement("div", "word-reading", word.reading));
+  appendTagRow(
+    heading,
+    "word-pos",
+    translationLanguage === "vi" ? "Từ loại" : "Part of speech",
+    word.pos,
+    partOfSpeechLabels,
+    translationLanguage,
+  );
   top.append(heading, makeElement("span", "word-badge", word.level));
-  const meanings = makeElement("p", "word-meanings", word.meanings.join(" · "));
-  meanings.lang = "en";
+  const meaningValues = translationLanguage === "vi" ? word.meanings_vi : word.meanings;
+  const meanings = makeElement("p", "word-meanings", meaningValues.join(" · "));
+  meanings.lang = translationLanguage;
   card.append(top, meanings);
+
+  if (word.senses?.length) {
+    const details = makeElement("details", "word-senses");
+    const summary = makeElement("summary", "", translationLanguage === "vi" ? "Chi tiết từng nghĩa" : "Sense details");
+    summary.lang = translationLanguage;
+    details.append(summary);
+    const senseList = makeElement("ol", "sense-list");
+    for (const sense of word.senses) {
+      const senseItem = makeElement("li", "sense-item");
+      const glossValues = translationLanguage === "vi" ? sense.glosses_vi : sense.glosses;
+      const glosses = makeElement("p", "sense-glosses", (glossValues ?? []).join(" · "));
+      glosses.lang = translationLanguage;
+      senseItem.append(glosses);
+      appendTagRow(
+        senseItem,
+        "sense-tags",
+        translationLanguage === "vi" ? "Từ loại" : "Part of speech",
+        sense.pos,
+        partOfSpeechLabels,
+        translationLanguage,
+      );
+      appendTagRow(
+        senseItem,
+        "sense-tags",
+        translationLanguage === "vi" ? "Sắc thái" : "Usage",
+        sense.misc,
+        miscLabels,
+        translationLanguage,
+      );
+      if (sense.note) {
+        const note = makeElement(
+          "p",
+          "sense-note",
+          translationLanguage === "vi" ? sense.note_vi : sense.note,
+        );
+        note.lang = translationLanguage;
+        senseItem.append(note);
+      }
+      senseList.append(senseItem);
+    }
+    details.append(senseList);
+    card.append(details);
+  }
 
   if (word.examples?.length) {
     const examples = makeElement("div", "examples");
