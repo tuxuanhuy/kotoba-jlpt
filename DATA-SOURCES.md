@@ -1,59 +1,71 @@
-# NOTICE — Data Sources & Attribution
+# Data sources, licences, and attribution
 
-OpenJLPT is a **derived work**. It is assembled from the open sources below, plus original
-content written for the project (the grammar dataset and the corrections file). Because it
-incorporates data licensed under **CC BY-SA 4.0** (a share-alike license), the entire
-OpenJLPT dataset is released under **CC BY-SA 4.0** (see `LICENSE`).
+Kotoba contains separate works under separate licences. The MIT licence in `LICENSE` covers the
+website's application code only; it does not relicense the vocabulary data, third-party fonts, or
+the shuffle icon.
 
-If you use OpenJLPT, you must:
+## Vocabulary data
 
-1. Give appropriate credit to OpenJLPT **and** the upstream sources listed here.
-2. Provide a link to the CC BY-SA 4.0 license.
-3. Distribute any derivative dataset under CC BY-SA 4.0 (ShareAlike).
+The files in `data/` are a vocabulary-data snapshot derived from
+[OpenJLPT](https://github.com/evanclan/OpenJLPT), licensed under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The source commit and download
+date are recorded in [`data/manifest.json`](./data/manifest.json). The full CC BY-SA 4.0 legal
+code is included in [`LICENSE-DATA.txt`](./LICENSE-DATA.txt). This licence applies to the
+OpenJLPT-derived dataset and does not replace licences on identifiable upstream works.
+Kotoba's recorded changes include AI-generated Vietnamese `vi` fields. When redistributing this
+dataset or an adaptation, credit OpenJLPT and the applicable upstream sources, link the relevant
+licences, identify changes, and follow the ShareAlike and other source-specific terms.
 
-A line like this is enough:
+| Source | Use in Kotoba | Licence and attribution |
+|---|---|---|
+| [OpenJLPT](https://github.com/evanclan/OpenJLPT) | Curated vocabulary records and the upstream dataset structure | CC BY-SA 4.0; the exact source revision is pinned in `data/manifest.json` and its [source notice](https://github.com/evanclan/OpenJLPT/blob/cc55e75f14e911fa2ad6eb4d6fdfdf93e8779c40/NOTICE.md). |
+| [JMdict / EDRDG](https://www.edrdg.org/jmdict/j_jmdict.html) | Dictionary entry IDs and parts of speech; verification/correction of readings, forms, and glosses | CC BY-SA 4.0 under the [EDRDG licence](https://www.edrdg.org/edrdg/licence.html). |
+| [Jonathan Waller's JLPT resources](https://www.tanos.co.uk/jlpt/) | Community N5–N1 vocabulary-level assignments and English gloss data as identified by OpenJLPT | OpenJLPT identifies this source as CC BY; its notice does not specify a version. |
+| [Tatoeba](https://tatoeba.org) | Japanese example sentences and their English translations | CC BY 2.0 FR. Each example retains its `tatoeba_id`; the site links that ID to the Tatoeba record and contributor information. See the [licence](https://creativecommons.org/licenses/by/2.0/fr/). |
 
-> Contains data from [OpenJLPT](https://github.com/evanclan/OpenJLPT) (CC BY-SA 4.0), which uses
-> JMdict and KANJIDIC2 (EDRDG), Jonathan Waller's JLPT lists, and Tatoeba.
+Kotoba uses the vocabulary portion of OpenJLPT. It does not include the upstream project's
+KANJIDIC2 kanji dataset, KanjiVG diagrams, grammar dataset, or corrections files.
 
-## Sources
+## JLPT level note
 
-| Source | Used for | License | Link |
-|---|---|---|---|
-| **Jonathan Waller's JLPT Resources** (tanos.co.uk) | The **N5–N1 level assignments** for vocabulary and kanji, plus the English glosses for vocabulary. A verbatim snapshot is in `sources/waller/`. | CC BY | https://www.tanos.co.uk/jlpt/ |
-| **JMdict** — Electronic Dictionary Research and Development Group (EDRDG) | Vocabulary `jmdict_id` and `pos`, verification and repair of readings, spellings and truncated glosses | CC BY-SA 4.0 | https://www.edrdg.org/jmdict/j_jmdict.html |
-| **KANJIDIC2** — EDRDG | Kanji readings, meanings, stroke counts, grade, frequency, radical and name readings | CC BY-SA 4.0 | https://www.edrdg.org/wiki/KANJIDIC_Project.html |
-| **Tatoeba** | Vocabulary example sentences (Japanese + English), found via Tatoeba's Japanese word index (the Tanaka Corpus "B lines") | CC BY 2.0 FR | https://tatoeba.org |
-| **KanjiVG** (website only) | Stroke-order diagrams shown on the website's kanji pages; not included in the dataset | CC BY-SA 3.0 | https://kanjivg.tagaini.net/ |
-| **OpenJLPT contributors** | Grammar points (explanations and example sentences), `sources/corrections/` | CC BY-SA 4.0 | this repository |
+The Japan Foundation / JLPT organisation does not publish official N5–N1 vocabulary lists.
+These vocabulary levels are community-based approximations, not official exam guidance.
 
-The EDRDG files (JMdict, KANJIDIC2) are the property of the Electronic Dictionary Research and
-Development Group, and are used in conformance with the Group's
-[licence](https://www.edrdg.org/edrdg/licence.html).
+### Vietnamese translations
 
-Vietnamese example translations, dictionary meanings, sense glosses and notes in Kotoba's
-`vi` fields are original translations by Kotoba contributors. They are distributed with this
-derived dataset under CC BY-SA 4.0. English example translations remain attributed to the
-Tatoeba source records. Part-of-speech and usage labels are localized in the interface while
-their source codes remain unchanged in the dictionary data.
+Vietnamese `vi` fields are project translations generated with AI and are distributed
+as part of the OpenJLPT-derived dataset under CC BY-SA 4.0 where that licence applies. AI
+generation alone does not make a translation copyright-free or remove rights in the source text:
+a translation of a Tatoeba sentence or dictionary text can be an adaptation. The applicable
+upstream licences permit adaptations subject to their terms; Kotoba preserves the Tatoeba IDs
+and links to the original records, and identifies Vietnamese example translations in the
+interface. Each upstream work remains subject to its own licence.
 
-Example sentences from [Tatoeba](https://tatoeba.org) are licensed
-[CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). Each carries its Tatoeba
-sentence ID (`tatoeba_id`), which links to the sentence and its contributors at
-`https://tatoeba.org/sentences/show/<id>`. Combining CC BY material into this CC BY-SA 4.0
-dataset is permitted, and attribution to Tatoeba is given here.
+The site footer links to this notice. Tatoeba source links shown with examples point to the
+sentence records, where contributor attribution is available. Kotoba is not endorsed by JLPT,
+EDRDG, Tatoeba, or OpenJLPT.
 
-## Important note on JLPT levels
+## Website code, fonts, and icon
 
-The Japan Foundation / JLPT organisation does **not** publish official N5–N1 vocabulary, kanji
-or grammar lists. Vocabulary and kanji levels come from **Jonathan Waller's community-standard
-lists**, which are widely used and reliable, but they are *unofficial approximations* of the
-real (undisclosed) test content. KANJIDIC2's own `jlpt` field refers to the **pre-2010
-four-level system (1–4)** and is intentionally **not** used for level assignment. Grammar
-levels follow the consensus of common JLPT preparation materials.
+- **Application code** (`index.html`, `app.js`, and `styles.css`): MIT; see `LICENSE`.
+- **DM Sans** and **Noto Sans JP**: loaded from Google Fonts at runtime, not bundled in this
+  repository. The font software is licensed under the SIL Open Font License 1.1 ([DM Sans
+  licence](https://raw.githubusercontent.com/google/fonts/main/ofl/dmsans/OFL.txt);
+  [Noto Sans JP licence](https://raw.githubusercontent.com/google/fonts/main/ofl/notosansjp/OFL.txt)).
+- **`shuffle.png`**: rasterized from Font Awesome Free 6.7.2's
+  [`shuffle` solid icon](https://github.com/FortAwesome/Font-Awesome/blob/6.7.2/svgs/solid/shuffle.svg)
+  by Fonticons, Inc.; licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  The PNG was exported with Inkscape.
+
+The page's inline interface SVGs are part of the MIT-licensed application code. No other
+third-party images or JavaScript libraries are bundled.
 
 ## Data freshness
 
-Per the EDRDG license, projects redistributing this data should keep it reasonably current.
-OpenJLPT rebuilds from upstream monthly (`.github/workflows/update-data.yml`), and
-`data/json/meta.json` records the upstream versions used.
+The current snapshot date and OpenJLPT source revision are in `data/manifest.json`. EDRDG
+requires dictionary data in software and online services to be kept current, with a procedure
+for checking for newer releases at least monthly; see its
+[licence terms](https://www.edrdg.org/edrdg/licence.html). This repository does not automatically
+sync upstream data. Maintainers must check OpenJLPT/JMdict at least monthly, update the snapshot
+and manifest when a newer release is available, preserve the source-specific attributions and
+translation alignment, and run `node scripts/validate-data.mjs` before publishing.

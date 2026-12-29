@@ -377,7 +377,8 @@ h1 span { color: var(--green); }
 .example-ja ruby { ruby-position: over; }
 .example-ja rt { color: var(--muted); font-family: "Noto Sans JP", sans-serif; font-size: 9px; }
 .example-translation { margin: 2px 0 0; color: var(--muted); font-size: 14px; line-height: 1.55; }
-.example-source, .furigana-note { display: inline-block; margin-top: 5px; color: var(--muted); font-size: 9px; }
+.example-source, .translation-note, .furigana-note { display: inline-block; margin-top: 5px; color: var(--muted); font-size: 9px; }
+.translation-note { font-size: 11px; }
 .example-source { text-decoration-color: var(--line); text-underline-offset: 2px; }
 .furigana-note { margin-left: 9px; }
 .no-examples { margin: 14px 0 0; padding-top: 12px; border-top: 1px solid var(--line-soft); color: var(--muted); font-size: 15px; }

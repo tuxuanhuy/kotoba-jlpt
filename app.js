@@ -202,10 +202,12 @@ function renderLanguageControls() {
   elements.languageVi.disabled = !state.vietnameseAvailable;
   elements.languageVi.setAttribute("aria-pressed", String(showingVietnamese));
   elements.languageEn.setAttribute("aria-pressed", String(!showingVietnamese));
-  elements.languageStatus.hidden = !state.words.length || state.vietnameseAvailable;
+  elements.languageStatus.hidden = !state.words.length || (state.vietnameseAvailable && !showingVietnamese);
   elements.languageStatus.textContent = elements.languageStatus.hidden
     ? ""
-    : `Bản dịch ${state.level}: ví dụ ${translatedExamples}/${examples.length} · nghĩa từ ${translatedMeanings}/${meanings.length} · nghĩa chi tiết ${translatedGlosses}/${glosses.length} · ghi chú ${translatedNotes}/${notes.length}. Nội dung hiển thị bằng tiếng Anh cho đến khi hoàn tất.`;
+    : showingVietnamese
+      ? "Bản dịch tiếng Việt được tạo bằng AI; nội dung gốc và giấy phép được nêu trong mục Nguồn & giấy phép."
+      : `Bản dịch ${state.level}: ví dụ ${translatedExamples}/${examples.length} · nghĩa từ ${translatedMeanings}/${meanings.length} · nghĩa chi tiết ${translatedGlosses}/${glosses.length} · ghi chú ${translatedNotes}/${notes.length}. Nội dung hiển thị bằng tiếng Anh cho đến khi hoàn tất.`;
 }
 
 function selectLanguage(language) {
@@ -471,6 +473,11 @@ function createWordCard(word, translationLanguage) {
       citation.target = "_blank";
       citation.rel = "noreferrer";
       example.append(citation);
+      if (translationLanguage === "vi") {
+        const translationNotice = makeElement("span", "translation-note", "Bản dịch tiếng Việt được tạo bằng AI.");
+        translationNotice.lang = "vi";
+        example.append(translationNotice);
+      }
       if (!item.furigana) example.append(makeElement("span", "furigana-note", "Phiên âm chưa có trong dữ liệu nguồn."));
       examples.append(example);
     }

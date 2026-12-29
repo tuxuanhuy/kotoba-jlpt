@@ -34,8 +34,8 @@ Push this repository to GitHub with the default branch named `main`. In **Settin
 
 ## Data sources and licensing
 
-The vocabulary is based on [OpenJLPT](https://github.com/evanclan/OpenJLPT), which reconciles word entries with the [JMdict project](https://www.edrdg.org/jmdict/j_jmdict.html), uses community JLPT level lists, and includes example sentences from [Tatoeba](https://tatoeba.org). The vocabulary dataset and its derivatives are distributed under **CC BY-SA 4.0**; see [DATA-SOURCES.md](./DATA-SOURCES.md) and [LICENSE-DATA.txt](./LICENSE-DATA.txt) for required attribution and license terms.
+The vocabulary is based on [OpenJLPT](https://github.com/evanclan/OpenJLPT), which reconciles word entries with the [JMdict project](https://www.edrdg.org/jmdict/j_jmdict.html), uses community JLPT level lists, and includes example sentences from [Tatoeba](https://tatoeba.org). The OpenJLPT-derived vocabulary dataset is distributed under **CC BY-SA 4.0**; individual Tatoeba examples retain their original **CC BY 2.0 FR** terms. See [DATA-SOURCES.md](./DATA-SOURCES.md) and [LICENSE-DATA.txt](./LICENSE-DATA.txt) for source-specific attribution and licence terms.
 
 JLPT does not publish an official N5–N1 vocabulary list. The level labels are community-based approximations, not official exam guidance. This project does not claim endorsement by JLPT, EDRDG, Tatoeba, or OpenJLPT.
 
-The website's application code is MIT-licensed; see [LICENSE](./LICENSE).
+The website's application code is MIT-licensed; see [LICENSE](./LICENSE). Third-party fonts and the shuffle icon have separate licences documented in [DATA-SOURCES.md](./DATA-SOURCES.md).
