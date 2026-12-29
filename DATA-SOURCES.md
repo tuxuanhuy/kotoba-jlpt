@@ -16,12 +16,12 @@ Kotoba's recorded changes include AI-generated Vietnamese `vi` fields. When redi
 dataset or an adaptation, credit OpenJLPT and the applicable upstream sources, link the relevant
 licences, identify changes, and follow the ShareAlike and other source-specific terms.
 
-| Source | Use in Kotoba | Licence and attribution |
+| Source | Use in Kotoba | Copyright and licence |
 |---|---|---|
-| [OpenJLPT](https://github.com/evanclan/OpenJLPT) | Curated vocabulary records and the upstream dataset structure | CC BY-SA 4.0; the exact source revision is pinned in `data/manifest.json` and its [source notice](https://github.com/evanclan/OpenJLPT/blob/cc55e75f14e911fa2ad6eb4d6fdfdf93e8779c40/NOTICE.md). |
-| [JMdict / EDRDG](https://www.edrdg.org/jmdict/j_jmdict.html) | Dictionary entry IDs and parts of speech; verification/correction of readings, forms, and glosses | CC BY-SA 4.0 under the [EDRDG licence](https://www.edrdg.org/edrdg/licence.html). |
-| [Jonathan Waller's JLPT resources](https://www.tanos.co.uk/jlpt/) | Community N5–N1 vocabulary-level assignments and English gloss data as identified by OpenJLPT | OpenJLPT identifies this source as CC BY; its notice does not specify a version. |
-| [Tatoeba](https://tatoeba.org) | Japanese example sentences and their English translations | CC BY 2.0 FR. Each example retains its `tatoeba_id`; the site links that ID to the Tatoeba record and contributor information. See the [licence](https://creativecommons.org/licenses/by/2.0/fr/). |
+| [OpenJLPT](https://github.com/evanclan/OpenJLPT) | Curated vocabulary records and the upstream dataset structure | OpenJLPT contributors; CC BY-SA 4.0. The exact source revision is pinned in `data/manifest.json` and its [source notice](https://github.com/evanclan/OpenJLPT/blob/cc55e75f14e911fa2ad6eb4d6fdfdf93e8779c40/NOTICE.md). |
+| [JMdict / EDRDG](https://www.edrdg.org/jmdict/j_jmdict.html) | Dictionary entry IDs and parts of speech; verification/correction of readings, forms, and glosses | Copyright © James William Breen and the Electronic Dictionary Research and Development Group; CC BY-SA 4.0 under the [EDRDG licence](https://www.edrdg.org/edrdg/licence.html). |
+| [Jonathan Waller's JLPT resources](https://www.tanos.co.uk/jlpt/) | Community N5–N1 vocabulary-level assignments and English gloss data as identified by OpenJLPT | Attribution: Jonathan Waller. OpenJLPT identifies this source as CC BY but does not specify a version; the project relies on OpenJLPT's published licensing notice. |
+| [Tatoeba](https://tatoeba.org) | Japanese example sentences and their English translations | Copyright remains with the individual contributors; CC BY 2.0 FR. Each example retains its `tatoeba_id`; the site links that ID to the Tatoeba record and contributor information. See the [licence](https://creativecommons.org/licenses/by/2.0/fr/). |
 
 Kotoba uses the vocabulary portion of OpenJLPT. It does not include the upstream project's
 KANJIDIC2 kanji dataset, KanjiVG diagrams, grammar dataset, or corrections files.
@@ -48,17 +48,22 @@ EDRDG, Tatoeba, or OpenJLPT.
 ## Website code, fonts, and icon
 
 - **Application code** (`index.html`, `app.js`, and `styles.css`): MIT; see `LICENSE`.
-- **DM Sans** and **Noto Sans JP**: loaded from Google Fonts at runtime, not bundled in this
-  repository. The font software is licensed under the SIL Open Font License 1.1 ([DM Sans
-  licence](https://raw.githubusercontent.com/google/fonts/main/ofl/dmsans/OFL.txt);
+- **DM Sans**: Copyright © 2014 The DM Sans Project Authors. **Noto Sans JP**: Copyright
+  © 2014–2021 Adobe. Both are loaded from Google Fonts at runtime, not bundled in this repository,
+  and are licensed under the SIL Open Font License 1.1 ([DM Sans licence](https://raw.githubusercontent.com/google/fonts/main/ofl/dmsans/OFL.txt);
   [Noto Sans JP licence](https://raw.githubusercontent.com/google/fonts/main/ofl/notosansjp/OFL.txt)).
 - **`shuffle.png`**: rasterized from Font Awesome Free 6.7.2's
   [`shuffle` solid icon](https://github.com/FortAwesome/Font-Awesome/blob/6.7.2/svgs/solid/shuffle.svg)
-  by Fonticons, Inc.; licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-  The PNG was exported with Inkscape.
+  by Fonticons, Inc. (Copyright © 2024 Fonticons, Inc.); licensed under
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The PNG was exported with Inkscape.
 
 The page's inline interface SVGs are part of the MIT-licensed application code. No other
 third-party images or JavaScript libraries are bundled.
+
+The site footer links to this notice. The repository includes the MIT code licence and the full CC BY-SA 4.0 data licence. The
+remaining licence texts are linked above. Font binaries are served by Google Fonts and are not
+bundled here; the Font Awesome icon is bundled as `shuffle.png` under its separately noted
+CC BY 4.0 licence.
 
 ## Data freshness
 
